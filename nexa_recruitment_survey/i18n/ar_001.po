@@ -1,0 +1,273 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_recruitment_survey
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-09 08:30+0000\n"
+"PO-Revision-Date: 2025-09-09 08:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "<strong>Applied Position:</strong>"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "<strong>Company:</strong>"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "<strong>Current Stage:</strong>"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "<strong>Email:</strong>"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "<strong>Name:</strong>"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "<strong>Phone:</strong>"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Answers"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model,name:nexa_recruitment_survey.model_hr_applicant
+#: model:ir.model.fields,field_description:nexa_recruitment_survey.field_survey_user_input__applicant_id
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Applicant"
+msgstr "المتقدم للوظيفة "
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "Candidate Information"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Completed"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,field_description:nexa_recruitment_survey.field_hr_applicant__completed_surveys_count
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_hr_applicant_form_inherit_survey
+msgid "Completed Surveys"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Date Answer"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "DateTime Answer"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Free Text Answer"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.survey_fill_header_inherit_recruitment
+msgid "Interview Information"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.actions.act_window,name:nexa_recruitment_survey.action_survey_user_input_interview
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_hr_applicant_form_inherit_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Interview Results"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/hr_applicant.py:0
+msgid "Interview Results - %s"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/hr_applicant.py:0
+msgid "Interview Survey"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.actions.act_window,help:nexa_recruitment_survey.action_survey_user_input_interview
+msgid ""
+"Interview results will appear here once the applicant completes surveys."
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.actions.act_window,help:nexa_recruitment_survey.action_survey_user_input_interview
+msgid "No interview results found for this applicant."
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/hr_applicant.py:0
+msgid "No survey is configured for the current stage."
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Number Answer"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,help:nexa_recruitment_survey.field_hr_applicant__completed_surveys_count
+msgid "Number of completed surveys for this applicant"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Passed"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Question"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model,name:nexa_recruitment_survey.model_hr_recruitment_stage
+msgid "Recruitment Stages"
+msgstr "مراحل التوظيف "
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,field_description:nexa_recruitment_survey.field_hr_recruitment_stage__recruitment_survey_id
+msgid "Recruitment Survey"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,help:nexa_recruitment_survey.field_survey_user_input__applicant_id
+msgid "Related applicant for recruitment surveys"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Score"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Score %"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,help:nexa_recruitment_survey.field_hr_recruitment_stage__recruitment_survey_id
+msgid "Select a recruitment survey to be linked to this stage"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Selected Option"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,field_description:nexa_recruitment_survey.field_hr_applicant__stage_survey_id
+msgid "Stage Survey"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_hr_applicant_form_inherit_survey
+msgid "Start Survey"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Started"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Status"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_tree_interview
+msgid "Survey"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/survey_user_input.py:0
+msgid "Survey \"%s\" has been completed with a score of %s%%"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Survey Answers"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_hr_recruitment_stage_form_inherit_survey
+msgid "Survey Settings"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model,name:nexa_recruitment_survey.model_survey_user_input
+msgid "Survey User Input"
+msgstr "مُدخلات مستخدم الاستطلاع"
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/hr_applicant.py:0
+msgid "Survey is not active."
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/hr_applicant.py:0
+msgid "Survey is not properly configured."
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model:ir.model.fields,help:nexa_recruitment_survey.field_hr_applicant__stage_survey_id
+msgid "Survey linked to the current stage"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/hr_applicant.py:0
+msgid "Survey must be configured for recruitment type."
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#. odoo-python
+#: code:addons/nexa_recruitment_survey/models/survey_user_input.py:0
+msgid "Survey: %s"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "Text Answer"
+msgstr ""
+
+#. module: nexa_recruitment_survey
+#: model_terms:ir.ui.view,arch_db:nexa_recruitment_survey.view_survey_user_input_form_interview
+msgid "View Survey"
+msgstr ""

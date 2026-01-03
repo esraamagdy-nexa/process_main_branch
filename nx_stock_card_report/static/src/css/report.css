@@ -1,0 +1,86 @@
+.act_as_table {
+    display: table !important;
+    background-color: white;
+}
+.act_as_row {
+    display: table-row !important;
+    page-break-inside: avoid;
+}
+.act_as_cell {
+    display: table-cell !important;
+    page-break-inside: avoid;
+}
+.act_as_thead {
+    display: table-header-group !important;
+}
+.act_as_row.labels {
+    background-color: #f0f0f0 !important;
+}
+.data_table {
+    width: 100% !important;
+    border-left: 0px;
+    border-right: 0px;
+    text-align: center;
+    font-size: 12px;
+    padding-right: 0;
+    padding-left: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-collapse: collapse;
+}
+.data_table .act_as_cell {
+    border: 1px solid lightGrey;
+    text-align: center;
+    padding: 2px 4px;
+}
+.data_table .act_as_cell {
+    word-wrap: break-word;
+}
+.data_table .act_as_row.labels {
+    font-weight: bold;
+}
+.act_as_cell.left {
+    text-align: left;
+}
+.act_as_cell.right {
+    text-align: right;
+}
+.custom_footer {
+    font-size: 7px !important;
+}
+.button_row {
+    padding-bottom: 10px;
+}
+.o_stock_card_reports_page {
+    padding-top: 10px;
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    font-family: Helvetica, Arial;
+}
+
+/* Ensure PDF page container doesn't shrink content */
+.page {
+    width: 100%;
+}
+
+/* RTL Support */
+[dir="rtl"] .act_as_cell.left {
+    text-align: right;
+}
+
+[dir="rtl"] .act_as_cell.right {
+    text-align: left;
+}
+
+[dir="rtl"] .text-right {
+    text-align: right !important;
+}
+
+[dir="rtl"] .data_table .act_as_cell {
+    text-align: center;
+}
+
+[dir="rtl"] .act_as_row.labels {
+    font-weight: bold;
+}

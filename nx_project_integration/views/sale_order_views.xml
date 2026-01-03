@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Sales Order Form View - Add project_id after partner_id if it exists -->
+        <record id="view_order_form_project_integration" model="ir.ui.view">
+            <field name="name">sale.order.form.project.integration</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale.view_order_form"/>
+            <field name="arch" type="xml">
+                <!-- Add project_id after partner_id if it exists -->
+                <xpath expr="//field[@name='partner_id'][@widget='res_partner_many2one']" position="after">
+                    <field name="project_id" string="Project" context="{'default_allow_billable': True}"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

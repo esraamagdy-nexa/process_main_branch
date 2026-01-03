@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <!-- Extend Kanban View -->
+    <record id="view_purchase_order_type_kanban_rental" model="ir.ui.view">
+        <field name="name">view.purchase.order.type.kanban.rental</field>
+        <field name="model">purchase.order.type</field>
+        <field name="inherit_id" ref="purchase_order_type_dashboard.view_purchase_order_type_kanban"/>
+        <field name="arch" type="xml">
+            <field name="invoice_status_ti_po_count" position="after">
+                <field name="is_lease_agreement" />
+                <field name="invoice_status_rental_po_count" />
+            </field>
+
+            <div class="col-6 o_kanban_primary_right" position="attributes">
+                <attribute name="t-if">!record.is_lease_agreement.raw_value</attribute>
+            </div>
+
+            <div class="col-6 o_kanban_primary_right" position="after">
+                <div class="col-6 o_kanban_primary_right"
+                     t-if="record.is_lease_agreement.raw_value">
+                    <div class="row" name="rental_data">
+                        <div class="col-8" title="Number of Rental Purchase Orders">
+                            <a name="%(purchase_order_type_dashboard.action_purchase_order_from_dashboard)d"
+                               type="action" context="{'search_default_invoice_status_rental': 1}">
+                                Confirmed Rental PO
+                            </a>
+                        </div>
+                        <div class="col-4">
+                            <t t-esc="record.invoice_status_rental_po_count.value"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </field>
+    </record>
+
+    <!-- Extend Search View -->
+    <record id="purchase_order_view_search_rental" model="ir.ui.view">
+        <field name="name">purchase.order.view.search.rental</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase_order_type_dashboard.purchase_order_view_search"/>
+        <field name="arch" type="xml">
+            <filter name="invoice_status_no" position="after">
+                <filter name="invoice_status_rental" string="Rental" domain="[('invoice_status', '=', 'rental')]"/>
+            </filter>
+        </field>
+    </record>
+</odoo>

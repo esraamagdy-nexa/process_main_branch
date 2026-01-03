@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Extend the return slip report to include detailed information -->
+    <template id="report_return_slip_custom" inherit_id="stock.report_return_slip" priority="20">
+        
+        <!-- Remove demo text from address span -->
+        <xpath expr="//div[@class='row mt8']/div[@class='col-8']/span[@t-field]" position="replace">
+            <span t-field="(o if o.picking_type_code == 'incoming' else o.location_id.warehouse_id).partner_id"
+                t-options='{"widget": "contact", "fields": ["address", "name"], "no_marker": True}'/>
+        </xpath>
+        
+        <!-- Add additional information after the return address -->
+        <xpath expr="//div[@class='row mt8']/div[@class='col-8']/span[@t-field]" position="after">
+            
+            <!-- Return Information Section -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <hr/>
+                    <h5>Return Information</h5>
+                </div>
+            </div>
+            
+            <div class="row mt-2">
+                <div class="col-6">
+                    <table class="table table-sm table-borderless">
+                        <tr t-if="o.project_id">
+                            <td width="40%"><strong>Project:</strong></td>
+                            <td><span t-field="o.project_id.name"/></td>
+                        </tr>
+                        <tr t-if="o.user_id">
+                            <td><strong>Responsible:</strong></td>
+                            <td><span t-field="o.user_id.name"/></td>
+                        </tr>
+                        <tr t-if="o.origin">
+                            <td><strong>Source Document:</strong></td>
+                            <td><span t-field="o.origin"/></td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="col-6">
+                    <table class="table table-sm table-borderless">
+                        <tr t-if="o.location_id">
+                            <td width="40%"><strong>Receive From:</strong></td>
+                            <td><span t-field="o.location_id.complete_name"/></td>
+                        </tr>
+                        <tr t-if="o.location_dest_id">
+                            <td><strong>Destination Location:</strong></td>
+                            <td><span t-field="o.location_dest_id.complete_name"/></td>
+                        </tr>
+                        <tr t-if="o.partner_id">
+                            <td><strong>Partner:</strong></td>
+                            <td><span t-field="o.partner_id.name"/></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Status:</strong></td>
+                            <td>
+                                <span t-if="o.state == 'draft'" class="text-muted">Draft</span>
+                                <span t-elif="o.state == 'waiting'" class="text-muted">Waiting</span>
+                                <span t-elif="o.state == 'confirmed'" class="text-success">Confirmed</span>
+                                <span t-elif="o.state == 'assigned'">Ready</span>
+                                <span t-elif="o.state == 'done'" class="text-success">Done</span>
+                                <span t-else="" class="text-danger">Cancelled</span>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+        </xpath>
+        
+        <!-- Add Operations Returned section before the oe_structure at the end -->
+        <xpath expr="//div[@class='page']/div[@class='oe_structure'][last()]" position="before">
+            
+            <!-- Operations Returned Section -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <hr/>
+                    <h5>Operations Returned</h5>
+                </div>
+            </div>
+            
+            <div class="row mt-2">
+                <div class="col-12">
+                    <table class="table table-sm table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th class="text-center" style="width: 5%;">#</th>
+                                <th style="width: 35%;">Product</th>
+                                <th class="text-center" style="width: 10%;">Quantity</th>
+                                <th class="text-center" style="width: 10%;">UoM</th>
+                                <th style="width: 18%;">From Location</th>
+                                <th style="width: 18%;">To Location</th>
+                                <th class="text-center" style="width: 4%;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="o.move_ids_without_package" t-as="move">
+                                <td class="text-center">
+                                    <span t-esc="move_index + 1"/>
+                                </td>
+                                <td>
+                                    <strong><span t-field="move.product_id.display_name"/></strong>
+                                    <div t-if="move.description_picking" class="text-muted small">
+                                        <span t-field="move.description_picking"/>
+                                    </div>
+                                </td>
+                                <td class="text-center">
+                                    <span t-field="move.quantity"/>
+                                </td>
+                                <td class="text-center">
+                                    <span t-field="move.product_uom.name"/>
+                                </td>
+                                <td>
+                                    <span t-field="move.location_id.complete_name"/>
+                                </td>
+                                <td>
+                                    <span t-field="move.location_dest_id.complete_name"/>
+                                </td>
+                                <td class="text-center">
+                                    <span t-if="move.state == 'done'" class="text-success">✓</span>
+                                    <span t-elif="move.state == 'cancel'" class="text-danger">✗</span>
+                                    <span t-else="" class="text-warning">○</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Original Operation Reference Section -->
+            <div class="row mt-4" t-if="o.backorder_id">
+                <div class="col-12">
+                    <hr/>
+                    <h5>Original Operation Reference</h5>
+                </div>
+            </div>
+            
+            <div class="row mt-2" t-if="o.backorder_id">
+                <div class="col-6">
+                    <table class="table table-sm table-borderless">
+                        <tr>
+                            <td width="40%"><strong>Original Operation:</strong></td>
+                            <td><span t-field="o.backorder_id.name"/></td>
+                        </tr>
+                        <tr t-if="o.backorder_id.partner_id">
+                            <td><strong>Original Partner:</strong></td>
+                            <td><span t-field="o.backorder_id.partner_id.name"/></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Notes Section -->
+            <div class="row mt-4" t-if="o.note">
+                <div class="col-12">
+                    <hr/>
+                    <h5>Notes</h5>
+                    <p t-field="o.note"/>
+                </div>
+            </div>
+            
+            <!-- Signature Section
+            <div class="row mt-5" style="page-break-inside: avoid;">
+                <div class="col-12">
+                    <hr/>
+                </div>
+            </div>
+            
+            <div class="row mt-3">
+                <div class="col-6">
+                    <strong>Prepared By:</strong><br/>
+                    <span t-field="o.user_id.name" t-if="o.user_id"/><br/>
+                    <span t-field="o.write_date" t-options="{'widget': 'datetime'}"/>
+                </div>
+                <div class="col-6">
+                    <strong>Received By:</strong><br/><br/>
+                    Signature: ____________________<br/><br/>
+                    Date: ____________________
+                </div>
+            </div> -->
+            
+        </xpath>
+        
+    </template>
+</odoo>
+

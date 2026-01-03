@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Sale Order Form View Extension - Add Tender Smart Button -->
+    <record id="view_sale_order_form_tender_button" model="ir.ui.view">
+        <field name="name">sale.order.form.tender.button</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_tender" type="object" class="oe_stat_button" icon="fa-file-text-o" invisible="not tender_id">
+                    <div class="o_field_widget o_stat_info">
+                        <span class="o_stat_text">Tender</span>
+                    </div>
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>
+

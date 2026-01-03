@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Tender Dashboard View -->
+    <record id="view_tender_dashboard" model="ir.ui.view">
+        <field name="name">tender.dashboard</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <kanban string="Tender Dashboard" quick_create="false" class="o_kanban_small_column" sample="1">
+                <field name="state"/>
+                <field name="client"/>
+                <field name="total_amount"/>
+                <field name="issue_date"/>
+                <field name="validity_date"/>
+                <progressbar field="state" colors='{"draft": "secondary", "estimation": "warning", "review": "info", "confirmed": "success"}'/>
+                <templates>
+                    <t t-name="card">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <div class="oe_kanban_content">
+                                <div class="o_kanban_record_top">
+                                    <div class="o_kanban_record_headings">
+                                        <strong class="o_kanban_record_title">
+                                            <field name="estimate_name"/>
+                                        </strong>
+                                        <div class="o_kanban_record_subtitle">
+                                            <field name="project"/>
+                                        </div>
+                                    </div>
+                                    <div class="o_kanban_record_top_right">
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_body">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <i class="fa fa-building" title="Client"/> <field name="client"/>
+                                        </div>
+                                        <div class="col-6">
+                                            <i class="fa fa-map-marker" title="Location"/> <field name="project_location"/>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-2">
+                                        <div class="col-6">
+                                            <i class="fa fa-calendar" title="Issue Date"/> <field name="issue_date" widget="date"/>
+                                        </div>
+                                        <div class="col-6">
+                                            <i class="fa fa-money" title="Total Amount"/> <field name="total_amount" widget="monetary"/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_bottom">
+                                    <div class="oe_kanban_bottom_left">
+                                        <field name="state"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <!-- Tender Dashboard Action -->
+    <record id="action_tender_dashboard" model="ir.actions.act_window">
+        <field name="name">Tender Dashboard</field>
+        <field name="res_model">tender</field>
+        <field name="view_mode">kanban,list,calendar,graph,pivot,form</field>
+        <field name="view_id" ref="view_tender_dashboard"/>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Welcome to the Tender Dashboard!
+            </p>
+            <p>
+                This dashboard provides a comprehensive overview of all your tenders.
+                Use the different views to analyze and manage your tender portfolio:
+            </p>
+            <ul>
+                <li><strong>Kanban:</strong> Visual overview of tender status and progress</li>
+                <li><strong>List:</strong> Detailed table view with all tender information</li>
+                <li><strong>Calendar:</strong> Timeline view of tender dates and deadlines</li>
+                <li><strong>Graph:</strong> Analytics and trends of your tender data</li>
+                <li><strong>Pivot:</strong> Advanced analysis and reporting capabilities</li>
+            </ul>
+        </field>
+    </record>
+
+    <!-- Menu Item for Dashboard -->
+    <menuitem id="menu_tender_dashboard"
+              name="Dashboard"
+              parent="menu_tenders_root"
+              action="action_tender_dashboard"
+              sequence="1"/>
+
+    <!-- Tender Analytics Dashboard -->
+    <record id="view_tender_analytics" model="ir.ui.view">
+        <field name="name">tender.analytics</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <graph string="Tender Analytics" type="bar" stacked="0" sample="1">
+                <field name="state" type="row"/>
+                <field name="total_amount" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- Tender Analytics Action -->
+    <record id="action_tender_analytics" model="ir.actions.act_window">
+        <field name="name">Tender Analytics</field>
+        <field name="res_model">tender</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="view_id" ref="view_tender_analytics"/>
+        <field name="context">{'search_default_this_year': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No analytics data available!
+            </p>
+            <p>
+                This view provides detailed analytics and insights about your tender performance.
+                Analyze trends, compare different tender types, and track your success rates.
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Item for Analytics -->
+    <!-- <menuitem id="menu_tender_analytics"
+              name="Analytics"
+              parent="menu_tenders_root"
+              action="action_tender_analytics"
+              sequence="25"/> -->
+
+</odoo>

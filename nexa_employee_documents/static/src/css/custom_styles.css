@@ -1,0 +1,13 @@
+.equal-width-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.equal-width-table th,
+.equal-width-table td {
+  width: 25%; /* Adjust this value if your table has more or fewer columns */
+  text-align: left;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Survey User Input Tree View for Interview Results -->
+        <record id="view_survey_user_input_tree_interview" model="ir.ui.view">
+            <field name="name">survey.user.input.tree.interview</field>
+            <field name="model">survey.user_input</field>
+            <field name="arch" type="xml">
+                <list string="Interview Results" decoration-success="state == 'done'" decoration-muted="state == 'new'">
+                    <field name="survey_id" string="Survey"/>
+                    <field name="applicant_id" string="Applicant" optional="show"/>
+                    <field name="create_date" string="Started" widget="datetime"/>
+                    <field name="write_date" string="Completed" widget="datetime"/>
+                    <field name="state" string="Status"/>
+                    <field name="scoring_percentage" string="Score %" widget="progressbar"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- Survey User Input Form View for Interview Results -->
+        <record id="view_survey_user_input_form_interview" model="ir.ui.view">
+            <field name="name">survey.user.input.form.interview</field>
+            <field name="model">survey.user_input</field>
+            <field name="arch" type="xml">
+                <form string="Interview Results">
+                    <header>
+                        <button name="action_view_survey" type="object" string="View Survey" class="btn-primary" 
+                                invisible="not survey_id"/>
+                        <field name="state" widget="statusbar" statusbar_visible="new,in_progress,done"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="survey_id" readonly="1"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="applicant_id" readonly="1"/>
+                                <field name="create_date" string="Started" readonly="1"/>
+                                <field name="write_date" string="Completed" readonly="1"/>
+                            </group>
+                            <group>
+                                <field name="scoring_percentage" string="Score" widget="progressbar" readonly="1"/>
+                                <field name="scoring_success" string="Passed" readonly="1"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Answers" name="answers">
+                                <field name="user_input_line_ids" readonly="1">
+                                    <list string="Survey Answers">
+                                        <field name="question_id" string="Question"/>
+                                        <field name="answer_type"/>
+                                        <field name="value_char_box" string="Text Answer"/>
+                                        <field name="value_numerical_box" string="Number Answer"/>
+                                        <field name="value_date" string="Date Answer"/>
+                                        <field name="value_datetime" string="DateTime Answer"/>
+                                        <field name="value_text_box" string="Free Text Answer"/>
+                                        <field name="suggested_answer_id" string="Selected Option"/>
+                                        <field name="answer_score" string="Score"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Action for Interview Results -->
+        <record id="action_survey_user_input_interview" model="ir.actions.act_window">
+            <field name="name">Interview Results</field>
+            <field name="res_model">survey.user_input</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_survey_user_input_tree_interview"/>
+            <field name="search_view_id" ref="survey.survey_user_input_view_search"/>
+            <field name="context">{'search_default_applicant_id': active_id, 'search_default_completed': 1}</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    No interview results found for this applicant.
+                </p>
+                <p>
+                    Interview results will appear here once the applicant completes surveys.
+                </p>
+            </field>
+        </record>
+    </data>
+</odoo>

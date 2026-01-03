@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <!-- Multi-Company Rules -->
+        <record id="clearance_plan_company_rule" model="ir.rule">
+            <field name="name">Clearance Plan: Multi-Company</field>
+            <field name="model_id" ref="model_hr_clearance_plan"/>
+            <field name="domain_force">['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+            <field name="global" eval="True"/>
+        </record>
+
+        <record id="clearance_item_company_rule" model="ir.rule">
+            <field name="name">Clearance Item: Multi-Company</field>
+            <field name="model_id" ref="model_hr_clearance_item"/>
+            <field name="domain_force">[('plan_id.company_id', 'in', company_ids)]</field>
+            <field name="global" eval="True"/>
+        </record>
+
+        <record id="clearance_request_company_rule" model="ir.rule">
+            <field name="name">Clearance Request: Multi-Company</field>
+            <field name="model_id" ref="model_hr_clearance_request"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+            <field name="global" eval="True"/>
+        </record>
+
+        <record id="clearance_line_company_rule" model="ir.rule">
+            <field name="name">Clearance Line: Multi-Company</field>
+            <field name="model_id" ref="model_hr_clearance_line"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+            <field name="global" eval="True"/>
+        </record>
+
+    </data>
+</odoo>

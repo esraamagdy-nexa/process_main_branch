@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Project Form View Extension - Add Tender Smart Button -->
+    <record id="view_project_form_tender_button" model="ir.ui.view">
+        <field name="name">project.project.form.tender.button</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_tender" type="object" class="oe_stat_button" icon="fa-file-text-o" invisible="not tender_id">
+                    <div class="o_field_widget o_stat_info">
+                        <span class="o_stat_text">Tender</span>
+                    </div>
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>
+

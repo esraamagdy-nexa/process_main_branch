@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <!-- Paper Format for Asset Labels - Following HR Employee Badge pattern -->
+        <record id="paperformat_asset_label" model="report.paperformat">
+            <field name="name">Asset Label</field>
+            <field name="default" eval="False"/>
+            <field name="disable_shrinking" eval="True"/>
+            <field name="dpi">96</field>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">5</field>
+            <field name="margin_bottom">0</field>
+            <field name="margin_left">0</field>
+            <field name="margin_right">0</field>
+        </record>
+        
+        <!-- Asset Label Report -->
+        <record id="action_asset_label_report" model="ir.actions.report">
+            <field name="name">Asset Label</field>
+            <field name="model">account.asset</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">nexa_asset_tracking.asset_label_report</field>
+            <field name="report_file">nexa_asset_tracking.asset_label_report</field>
+            <field name="paperformat_id" ref="paperformat_asset_label"/>
+            <field name="print_report_name">'Asset Label - %s' % (object.name).replace('/', '')</field>
+            <field name="binding_model_id" ref="account_asset.model_account_asset"/>
+            <field name="binding_type">report</field>
+        </record>
+
+        <template id="asset_label_report">
+            <t t-call="web.basic_layout">
+                <div class="page">
+                    <div class="oe_structure"></div>
+                    
+                    <!-- Try docs first, then context -->
+                    <t t-if="docs">
+                        <t t-foreach="docs" t-as="asset">
+                            <t t-call="nexa_asset_tracking.asset_label_document"/>
+                        </t>
+                    </t>
+                    <t t-elif="context and context.get('active_ids')">
+                        <t t-foreach="context.get('active_ids')" t-as="asset_id">
+                            <t t-set="asset" t-value="env['account.asset'].browse(asset_id)"/>
+                            <t t-call="nexa_asset_tracking.asset_label_document"/>
+                        </t>
+                    </t>
+                    <t t-else="">
+                        <div style="color: red; font-size: 14pt; text-align: center; padding: 20pt;">
+                            No assets found to print labels for.
+                        </div>
+                    </t>
+                    
+                    <div class="oe_structure"></div>
+                </div>
+            </t>
+        </template>
+
+        <template id="asset_label_document">
+            <!-- Asset Label Container - Following the specified format -->
+            <div t-att-style="'display: inline-block; page-break-inside: avoid; ' + 
+                               (context and context.get('report_data', {}).get('format') == 'dymo' and 'width: 100pt; height: 50pt;' or
+                                context and context.get('report_data', {}).get('format') == '2x7' and 'width: 200pt; height: 120pt;' or
+                                context and context.get('report_data', {}).get('format') == '4x7' and 'width: 243pt; height: 140pt;' or
+                                context and context.get('report_data', {}).get('format') == '4x12' and 'width: 243pt; height: 180pt;' or
+                                'width: 243pt; height: 153pt;') + 
+                               ' border: 2pt solid #dc3545; border-radius: 8pt; margin: 5pt; padding: 0pt; background: white;'">
+                <div class="oe_structure"></div>
+                
+                <!-- Header Section with light purple background -->
+                <div style="width: 100%; height: 25%; background-color: #e6e6fa; border-radius: 6pt 6pt 0pt 0pt; padding: 4pt;">
+                    <div style="font-size: 12pt; font-weight: bold; color: #2c3e50; text-align: center;">
+                        <span t-out="asset.name"/>
+                    </div>
+                </div>
+                
+                <!-- Main Content Section -->
+                <div style="width: 100%; height: 75%; padding: 8pt; display: flex; flex-direction: column; justify-content: space-between;">
+                    <!-- Barcode Number (Above Barcode) -->
+                    <div style="text-align: center; margin-bottom: 4pt;">
+                        <div style="font-size: 10pt; color: #495057; font-family: monospace;">
+                            <span t-out="asset.barcode or 'No Barcode'"/>
+                        </div>
+                    </div>
+                    
+                    <!-- Barcode Image -->
+                    <div style="text-align: center; margin-bottom: 4pt;">
+                        <t t-if="asset.barcode">
+                            <div t-field="asset.barcode" t-options="{'widget': 'barcode', 'width': 600, 'height': 120, 'img_style': 'max-width:100%;', 'img_align': 'center'}"/>
+                        </t>
+                    </div>
+                    
+                    <!-- Serial Number (Below Barcode) -->
+                    <div style="text-align: center;">
+                        <div style="font-size: 10pt; color: #495057; font-family: monospace;">
+                            <span t-out="asset.serial_number or 'No Serial'"/>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="oe_structure"></div>
+            </div>
+            
+            <!-- Extra Content Outside and Under the Red Box -->
+            <t t-if="context and context.get('report_data', {}).get('extra_content')">
+                <div style="text-align: center; margin-top: 8pt; margin-bottom: 8pt;">
+                    <div style="font-size: 8pt; color: #666; font-style: italic;">
+                        <span t-esc="context.get('report_data', {}).get('extra_content')"/>
+                    </div>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo> 

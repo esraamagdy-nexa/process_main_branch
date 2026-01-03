@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hr_employee_loan_portal,access_hr_employee_loan_portal,nexa_hr_loan_management.model_hr_employee_loan,base.group_portal,1,1,1,1
+access_hr_loan_type_portal,access_hr_loan_type_portal,nexa_hr_loan_management.model_hr_loan_type,base.group_portal,1,0,0,0
+access_hr_loan_installment_portal,access_hr_loan_installment_portal,nexa_hr_loan_management.model_hr_loan_installment,base.group_portal,1,0,0,0
+access_hr_employee_portal_loan,access_hr_employee_portal_loan,hr.model_hr_employee,base.group_portal,1,0,0,0
+access_hr_contract_portal_loan,access_hr_contract_portal_loan,hr_contract.model_hr_contract,base.group_portal,1,0,0,0

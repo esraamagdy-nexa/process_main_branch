@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="experience_certificate_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div class="row">
+                            <div class="col-6" style="text-align: left;">
+                                <span>Kuwait in :</span>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <span>الكويت في:</span>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 40px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <h3 style="border-bottom: 2px solid #000; display: inline-block; padding-bottom: 5px;">
+                                    Experience Certificate
+                                </h3>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <h3 style="border-bottom: 2px solid #000; display: inline-block; padding-bottom: 5px;">
+                                    شهادة خبرة
+                                </h3>
+                            </div>
+                        </div>
+
+                        <div style="margin: 40px 0;">
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>We hereby certify that</span>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span>تشهد إدارة هذه الشركة بأن</span>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>holding</span>
+                                    <t t-esc="o.employee_id.country_id.name"/>
+                                    <span>nationality was working in our company</span>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <t t-esc="o.employee_id.country_id.name"/>
+                                    <span>الجنسية، قد عمل</span>
+                                    <span>لدينا في الفترات التالية:</span>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>during the following period From</span>
+                                    <t t-esc="o.employee_id.contract_id.date_start"/>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span> من</span>
+                                    <t t-esc="o.employee_id.contract_id.date_start"/>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>To </span>
+                                    <t t-esc="o.employee_id.contract_id.date_end"/>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span> إلى</span>
+                                    <t t-esc="o.employee_id.contract_id.date_end"/>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>as a </span>
+                                    <t t-esc="o.job_id.name"/>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span>بوظيفة </span>
+                                    <t t-esc="o.job_id.name"/>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>with monthly salary amounted</span>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span>و كان آخر راتب شهرياً مبلغ وقدره</span>
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    (
+                                    <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                    <span>K.D</span>
+                                    <span>Only Zero K.D and Zero Fils</span>
+                                    )
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    (
+                                    <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                    <span>د.ك فقط لا غير</span>
+                                    )
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: left;">
+                                    <span>(And received all his claims and dues for the same period).</span>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span>(علما بأنه قد تم صرف كافة مستحقاته عن تلك الفترة )</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-top: 100px;">
+                            <div class="col-6" style="text-align: center;">
+                                <div style="border-bottom: 1px solid #000; width: 200px; margin: 0 auto;"></div>
+                            </div>
+                            <div class="col-6" style="text-align: center;">
+                                <div style="border-bottom: 1px solid #000; width: 200px; margin: 0 auto;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

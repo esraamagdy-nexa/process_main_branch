@@ -1,0 +1,162 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_stock_keeper_location
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-24 13:10+0000\n"
+"PO-Revision-Date: 2025-08-24 13:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid "Delivery must have a source location specified."
+msgstr "يجب تحديد موقع المصدر للتسليم."
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model.fields,field_description:nexa_stock_keeper_location.field_stock_picking__dest_stock_keeper_ids
+#: model_terms:ir.ui.view,arch_db:nexa_stock_keeper_location.view_picking_form_inherit_stock_keeper
+msgid "Destination Stock Keepers"
+msgstr "أمناء مخازن الوجهة"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid "Internal Transfer must have a destination location specified."
+msgstr "يجب تحديد موقع وجهة للتحويل الداخلي."
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model,name:nexa_stock_keeper_location.model_stock_location
+msgid "Inventory Locations"
+msgstr "مواقع المخزون"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"No Stock Keepers are assigned to the destination location \"%s\".\n"
+"Please assign Stock Keepers to this location before validating Internal Transfers."
+msgstr ""
+"لم يتم تعيين أي أمناء مخازن لموقع الوجهة \"%s\".\n"
+"يرجى تعيين أمناء مخازن لهذا الموقع قبل تأكيد التحويلات الداخلية."
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"No Stock Keepers are assigned to the destination location \"%s\".\n"
+"Please assign Stock Keepers to this location before validating Receipts."
+msgstr ""
+"لم يتم تعيين أي أمناء مخازن لموقع الوجهة \"%s\".\n"
+"يرجى تعيين أمناء مخازن لهذا الموقع قبل تأكيد الاستلامات."
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"No Stock Keepers are assigned to the source location \"%s\".\n"
+"Please assign Stock Keepers to this location before validating Deliveries."
+msgstr ""
+"لم يتم تعيين أي أمناء مخازن لموقع المصدر \"%s\".\n"
+"يرجى تعيين أمناء مخازن لهذا الموقع قبل تأكيد التسليمات."
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid "Receipt must have a destination location specified."
+msgstr "يجب تحديد موقع وجهة للاستلام."
+
+#. module: nexa_stock_keeper_location
+#: model_terms:ir.ui.view,arch_db:nexa_stock_keeper_location.view_location_form_inherit_stock_keeper
+msgid "Select Stock Keepers..."
+msgstr "اختر أمناء المخازن..."
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model.fields,field_description:nexa_stock_keeper_location.field_stock_picking__source_stock_keeper_ids
+#: model_terms:ir.ui.view,arch_db:nexa_stock_keeper_location.view_picking_form_inherit_stock_keeper
+msgid "Source Stock Keepers"
+msgstr "أمناء مخازن المصدر"
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model.fields,field_description:nexa_stock_keeper_location.field_stock_location__stock_keeper_ids
+msgid "Stock Keepers"
+msgstr "أمناء المخازن"
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model.fields,help:nexa_stock_keeper_location.field_stock_picking__dest_stock_keeper_ids
+msgid "Stock Keepers assigned to the destination location"
+msgstr "أمناء المخازن المعينون في موقع الوجهة"
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model.fields,help:nexa_stock_keeper_location.field_stock_picking__source_stock_keeper_ids
+msgid "Stock Keepers assigned to the source location"
+msgstr "أمناء المخازن المعينون في موقع المصدر"
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model,name:nexa_stock_keeper_location.model_stock_picking
+msgid "Transfer"
+msgstr "تحويل "
+
+#. module: nexa_stock_keeper_location
+#: model:ir.model.fields,help:nexa_stock_keeper_location.field_stock_location__stock_keeper_ids
+msgid ""
+"Users who are authorized to validate Internal Transfers to this location"
+msgstr "المستخدمون المصرح لهم بتأكيد التحويلات الداخلية إلى هذا الموقع"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"You are not authorized to validate this Delivery.\n"
+"Only Stock Keepers assigned to the source location \"%s\" can validate this delivery.\n"
+"Assigned Stock Keepers: %s"
+msgstr ""
+"أنت غير مصرح لك بتأكيد هذا التسليم.\n"
+"فقط أمناء المخازن المعينون لموقع المصدر \"%s\" يمكنهم تأكيد هذا التسليم.\n"
+"أمناء المخازن المعينون: %s"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"You are not authorized to validate this Internal Transfer.\n"
+"Only Stock Keepers assigned to the destination location \"%s\" can validate this transfer.\n"
+"Assigned Stock Keepers: %s"
+msgstr ""
+"أنت غير مصرح لك بتأكيد هذا التحويل الداخلي.\n"
+"فقط أمناء المخازن المعينون لموقع الوجهة \"%s\" يمكنهم تأكيد هذا التحويل.\n"
+"أمناء المخازن المعينون: %s"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"You are not authorized to validate this Receipt.\n"
+"Only Stock Keepers assigned to the destination location \"%s\" can validate this receipt.\n"
+"Assigned Stock Keepers: %s"
+msgstr ""
+"أنت غير مصرح لك بتأكيد هذا الاستلام.\n"
+"فقط أمناء المخازن المعينون لموقع الوجهة \"%s\" يمكنهم تأكيد هذا الاستلام.\n"
+"أمناء المخازن المعينون: %s"
+
+#. module: nexa_stock_keeper_location
+#. odoo-python
+#: code:addons/nexa_stock_keeper_location/models/stock_picking.py:0
+msgid ""
+"Received quantity cannot exceed demand quantity.\n"
+"Product: %s\n"
+"Demand Quantity: %s %s\n"
+"Received Quantity: %s %s"
+msgstr ""
+"لا يمكن أن تتجاوز الكمية المستلمة الكمية المطلوبة.\n"
+"المنتج: %s\n"
+"الكمية المطلوبة: %s %s\n"
+"الكمية المستلمة: %s %s"

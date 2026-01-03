@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="loan_application_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div style="text-align: center; margin-bottom: 12px;">
+                            <h3 style="margin: 3px 0; direction: rtl;">طلـــب سلفة</h3>
+                            <h4 style="margin: 3px 0;">Loan Application</h4>
+                        </div>
+
+                        <table class="table table-bordered" style="width: 100%; border-collapse: collapse; margin-bottom: 8px;">
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px; width: 20%;">File No</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"><t t-esc="o.barcode"/></td>
+                                <td style="border: 1px solid #000; padding: 6px; width: 20%; text-align: right; direction: rtl;">رقم الموظف</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Staff Name</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"><t t-esc="o.employee_id.name"/></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">اسم الموظف</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Job Title</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"><t t-esc="o.job_id.name"/></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">المسمى الوظيفي</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Installments</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">عدد الاقساط</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Loan Amount</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">القرض المطلوب</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Employee Signature</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">توقيع الموظف</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Manager Signature</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">توقيع مدير الادارة</td>
+                            </tr>
+                        </table>
+
+                        <div style="text-align: center; margin: 8px 0; padding: 6px; border-top: 1px solid #000; border-bottom: 1px solid #000;">
+                            <p style="margin: 3px 0; direction: rtl;">لاستخدام دائرة الموارد البشرية</p>
+                            <p style="margin: 3px 0; text-decoration: underline;">HR Department Use</p>
+                        </div>
+
+                        <table class="table table-bordered" style="width: 100%; border-collapse: collapse; margin-bottom: 8px;">
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px; width: 20%;">Join Date</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; width: 20%; text-align: right; direction: rtl;">تاريخ التعيين</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Salary</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"><t t-esc="'%.2f' % o.employee_id.contract_id.wage"/> KD</td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">الراتب</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Previous Loan Date</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">تاريخ القرض السابق</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Amount Previous Loan</td>
+                                <td colspan="2" style="border: 1px solid #000; padding: 6px; text-align: center;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">قيمة القرض السابق</td>
+                            </tr>
+                        </table>
+
+                        <table class="table table-bordered" style="width: 100%; border-collapse: collapse; margin-bottom: 12px;">
+                            <tr>
+                                <td style="border: 1px solid #000; padding: 6px;">Remarks :</td>
+                                <td style="border: 1px solid #000; padding: 6px; width: 70%;"></td>
+                                <td style="border: 1px solid #000; padding: 6px; text-align: right; direction: rtl;">ملاحظـــات :</td>
+                            </tr>
+                        </table>
+
+                        <div class="row" style="margin-bottom: 12px;">
+                            <div class="col-6" style="text-align: center;">
+                                <p style="margin: 3px 0; direction: rtl;">المدير المالي</p>
+                                <p style="margin: 3px 0;">Financial Manager</p>
+                                <div style="border-bottom: 1px solid #000; width: 150px; margin: 20px auto 0 auto;"></div>
+                            </div>
+                            <div class="col-6" style="text-align: center;">
+                                <p style="margin: 3px 0; direction: rtl;">إعداد</p>
+                                <p style="margin: 3px 0;">Prepared By</p>
+                                <div style="border-bottom: 1px solid #000; width: 150px; margin: 20px auto 0 auto;"></div>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 12px;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Management Decision :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span>قرار الإدارة :</span>
+                                </div>
+                            </div>
+                            <div style="border-bottom: 1px solid #ccc; margin: 8px 0; padding-bottom: 15px;"></div>
+                            <div style="border-bottom: 1px solid #ccc; margin: 8px 0; padding-bottom: 15px;"></div>
+                        </div>
+
+                        <div style="text-align: center; margin-top: 12px;">
+                            <p style="margin: 3px 0; direction: rtl;">موافقة الإدارة</p>
+                            <p style="margin: 3px 0;">Management Approval:</p>
+                            <div style="border-bottom: 1px solid #000; width: 200px; margin: 20px auto 0 auto;"></div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>
+

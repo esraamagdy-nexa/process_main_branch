@@ -1,0 +1,63 @@
+/* RTL Support for Delivery Slip Report Extended */
+
+/* RTL Layout for Arabic */
+[dir="rtl"] .delivery-slip-additional-info {
+    direction: rtl;
+    text-align: right;
+}
+
+[dir="rtl"] .delivery-slip-additional-info h5 {
+    text-align: right;
+    direction: rtl;
+}
+
+[dir="rtl"] .delivery-slip-additional-info table {
+    direction: rtl;
+    text-align: right;
+}
+
+[dir="rtl"] .delivery-slip-additional-info td {
+    text-align: right;
+    direction: rtl;
+}
+
+[dir="rtl"] .delivery-slip-additional-info strong {
+    text-align: right;
+    direction: rtl;
+}
+
+/* RTL Column Layout */
+[dir="rtl"] .delivery-slip-additional-info .col-6 {
+    text-align: right;
+    direction: rtl;
+}
+
+/* RTL Table Styling */
+[dir="rtl"] .delivery-slip-additional-info .table-borderless td {
+    text-align: right;
+    direction: rtl;
+    padding-right: 0;
+    padding-left: 15px;
+}
+
+/* RTL Text Alignment */
+[dir="rtl"] .delivery-slip-additional-info .text-right {
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+/* RTL Row Layout */
+[dir="rtl"] .delivery-slip-additional-info .row {
+    direction: rtl;
+}
+
+/* RTL Margin Adjustments */
+[dir="rtl"] .delivery-slip-additional-info .mt-4,
+[dir="rtl"] .delivery-slip-additional-info .mt-2 {
+    direction: rtl;
+}
+
+/* RTL HR Styling */
+[dir="rtl"] .delivery-slip-additional-info hr {
+    direction: rtl;
+}

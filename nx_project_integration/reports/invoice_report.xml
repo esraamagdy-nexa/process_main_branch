@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Invoice Report Template (Customer Invoice and Vendor Bill) -->
+        <template id="report_invoice_document_project_integration" inherit_id="account.report_invoice_document">
+            <!-- Update the t-if condition to include project_id -->
+            <xpath expr="//div[@id='informations']" position="attributes">
+                <attribute name="t-if">o.invoice_date or (o.invoice_date_due and o.move_type == 'out_invoice' and o.state == 'posted') or o.delivery_date or o.invoice_origin or o.partner_id.ref or o.ref or o.invoice_incoterm_id or o.project_id</attribute>
+            </xpath>
+            <!-- Add project field to informations section -->
+            <xpath expr="//div[@id='informations']" position="inside">
+                <div class="col" t-if="o.project_id" name="project">
+                    <strong>Project</strong>
+                    <div t-out="o.project_id.sudo().name if o.project_id else ''"/>
+                </div>
+            </xpath>
+        </template>
+
+        <!-- Arabic/English Invoice Report Template (l10n_gcc_invoice) -->
+        <template id="arabic_english_invoice_project_integration" inherit_id="l10n_gcc_invoice.arabic_english_invoice">
+            <!-- Update the t-if condition to include project_id -->
+            <xpath expr="//div[@id='informations']" position="attributes">
+                <attribute name="t-if">o.invoice_date or (o.invoice_date_due and o.move_type == 'out_invoice' and o.state == 'posted') or o.invoice_origin or o.partner_id.ref or o.ref or o.project_id</attribute>
+            </xpath>
+            <!-- Add project field to informations section with bilingual format -->
+            <xpath expr="//div[@id='informations']" position="inside">
+                <div class="row" t-if="o.project_id" name="project">
+                    <div class="col-2 offset-6">
+                        <strong style="white-space:nowrap">Project:
+                        </strong>
+                    </div>
+                    <div class="col-2">
+                        <span t-out="o.project_id.sudo().name if o.project_id else ''"/>
+                    </div>
+                    <div class="col-2 text-end">
+                        <strong style="white-space:nowrap">:
+                            المشروع
+                        </strong>
+                    </div>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

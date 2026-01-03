@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Sales Order and Quotation Report Template -->
+        <template id="report_saleorder_document_project_integration" inherit_id="sale.report_saleorder_document">
+            <!-- Add project to information section -->
+            <xpath expr="//div[@id='informations']" position="inside">
+                <div t-if="doc.project_id" class="col">
+                    <strong>Project</strong>
+                    <div t-out="doc.project_id.sudo().name if doc.project_id else ''"/>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

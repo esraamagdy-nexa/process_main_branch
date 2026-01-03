@@ -1,0 +1,14 @@
+<odoo>
+
+    <menuitem id="self_services_root" name="Self Services"
+              web_icon="nexa_self_service_base,static/description/icon.png"
+              groups="nexa_self_service_base.group_self_service"/>
+
+    <menuitem id="menu_self_service_loan_requests" name="Loan Requests"
+              parent="nexa_self_service_base.self_services_root" action="nexa_hr_loan_management.action_employee_loan"
+              sequence="10"/>
+
+    <menuitem id="menu_self_service_time_off" name="Time Off" parent="nexa_self_service_base.self_services_root"
+              action="hr_holidays.hr_leave_action_action_approve_department" sequence="20"/>
+
+</odoo>

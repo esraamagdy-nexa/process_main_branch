@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_appointment_letter_report" model="ir.actions.report">
+        <field name="name">Appointment Letter</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.appointment_letter_report</field>
+        <field name="print_report_name">'Appointment Letter - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_commencement_advice_report" model="ir.actions.report">
+        <field name="name">Work Commencement Advice</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.work_commencement_advice_report</field>
+        <field name="print_report_name">'Work Commencement - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_acknowledgment_report" model="ir.actions.report">
+        <field name="name">Acknowledgment</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.acknowledgment_report</field>
+        <field name="print_report_name">'Acknowledgment - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_penalty_notice_report" model="ir.actions.report">
+        <field name="name">Penalty Notice</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.penalty_notice_report</field>
+        <field name="print_report_name">'Penalty Notice - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_warning_letter_report" model="ir.actions.report">
+        <field name="name">Warning Letter</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.warning_letter_report</field>
+        <field name="print_report_name">'Warning Letter - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_warning_letter_deduction_report" model="ir.actions.report">
+        <field name="name">Warning Letter with Deduction</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.warning_letter_with_deduction_report</field>
+        <field name="print_report_name">'Warning Letter Deduction - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_final_warning_termination_report" model="ir.actions.report">
+        <field name="name">Final Warning with Termination</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.final_warning_termination_report</field>
+        <field name="print_report_name">'Final Warning Termination - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_to_whom_it_may_concern_report" model="ir.actions.report">
+        <field name="name">To Whom It May Concern</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.to_whom_it_may_concern_report</field>
+        <field name="print_report_name">'To Whom It May Concern - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_experience_certificate_report" model="ir.actions.report">
+        <field name="name">Experience Certificate</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.experience_certificate_report</field>
+        <field name="print_report_name">'Experience Certificate - %s' % (object.employee_id.name)</field>
+        <field name="binding_model_id" ref="model_administration_reports_wizard"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_vacation_request_report" model="ir.actions.report">
+        <field name="name">Vacation Request</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.vacation_request_report</field>
+        <field name="print_report_name">'Vacation Request - %s' % (object.employee_id.name)</field>
+        <field name="binding_model_id" ref="model_administration_reports_wizard"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_salary_continuity_certificate_report" model="ir.actions.report">
+        <field name="name">Salary Continuity Certificate</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.salary_continuity_certificate_report</field>
+        <field name="print_report_name">'Salary Continuity Certificate - %s' % (object.employee_id.name)</field>
+        <field name="binding_model_id" ref="model_administration_reports_wizard"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_business_trip_application_report" model="ir.actions.report">
+        <field name="name">Business Trip Application</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.business_trip_application_report</field>
+        <field name="print_report_name">'Business Trip Application - %s' % (object.employee_id.name)</field>
+        <field name="binding_model_id" ref="model_administration_reports_wizard"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_business_trip_form_report" model="ir.actions.report">
+        <field name="name">Business Trip Form</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.business_trip_form_report</field>
+        <field name="print_report_name">'Business Trip Form - %s' % (object.employee_id.name)</field>
+        <field name="binding_model_id" ref="model_administration_reports_wizard"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_return_vacation_report" model="ir.actions.report">
+        <field name="name">Return from Vacation Declaration</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.return_vacation_report</field>
+        <field name="print_report_name">'Return from Vacation - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_annual_leave_summary_report" model="ir.actions.report">
+        <field name="name">Annual Leave Summary</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.annual_leave_summary_report</field>
+        <field name="print_report_name">'Annual Leave Summary - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_sick_leave_summary_report" model="ir.actions.report">
+        <field name="name">Sick Leave Summary</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.sick_leave_summary_report</field>
+        <field name="print_report_name">'Sick Leave Summary - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_loan_application_report" model="ir.actions.report">
+        <field name="name">Loan Application</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.loan_application_report</field>
+        <field name="print_report_name">'Loan Application - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_asset_receipt_report" model="ir.actions.report">
+        <field name="name">Asset Receipt Form</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.asset_receipt_report</field>
+        <field name="print_report_name">'Asset Receipt - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_vehicle_receipt_report" model="ir.actions.report">
+        <field name="name">Vehicle Receipt Declaration</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.vehicle_receipt_report</field>
+        <field name="print_report_name">'Vehicle Receipt - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_resignation_acceptance_report" model="ir.actions.report">
+        <field name="name">Resignation Acceptance</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.resignation_acceptance_report</field>
+        <field name="print_report_name">'Resignation Acceptance - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_end_of_service_report" model="ir.actions.report">
+        <field name="name">End of Service</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.end_of_service_report</field>
+        <field name="print_report_name">'End of Service - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_notice_period_exemption_report" model="ir.actions.report">
+        <field name="name">Notice Period Exemption</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.notice_period_exemption_report</field>
+        <field name="print_report_name">'Notice Period Exemption - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_clearance_form_report" model="ir.actions.report">
+        <field name="name">Clearance Form</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.clearance_form_report</field>
+        <field name="print_report_name">'Clearance Form - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_salary_transfer_report" model="ir.actions.report">
+        <field name="name">Salary Transfer Form</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.salary_transfer_report</field>
+        <field name="print_report_name">'Salary Transfer Form - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_special_working_hours_policy_report" model="ir.actions.report">
+        <field name="name">Special Working Hours Policy</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.special_working_hours_policy_report</field>
+        <field name="print_report_name">'Private Sector Annex - %s' % (object.employee_id.name)</field>
+    </record>
+
+    <record id="action_penalties_table_report" model="ir.actions.report">
+        <field name="name">Penalties and Violations Table</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.penalties_table_report</field>
+        <field name="print_report_name">'Penalties Table - %s' % (object.employee_id.name)</field>
+    </record>
+
+       <record id="action_comprehensive_penalties_report" model="ir.actions.report">
+        <field name="name">Comprehensive Penalties and Violations</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_administration_reports.comprehensive_penalties_report</field>
+        <field name="print_report_name">'Comprehensive Penalties Report - %s' % (object.employee_id.name)</field>
+    </record>
+
+</odoo>

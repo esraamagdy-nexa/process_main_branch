@@ -1,0 +1,977 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_hr_employee_clearance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-12 07:58+0000\n"
+"PO-Revision-Date: 2025-11-12 10:23+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.8\n"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.actions.report,print_report_name:nx_hr_employee_clearance.action_clearance_request_en_report
+msgid "'Clearance Request - %s' % (object.name)"
+msgstr "'طلب تصفية - %s' % (اسم الكائن)"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.actions.report,print_report_name:nx_hr_employee_clearance.action_clearance_request_ar_report
+msgid "'طلب تصفية الموظف - %s' % (object.name)"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Confirmed Date:</strong>"
+msgstr "<strong>تاريخ التأكيد:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Department:</strong>"
+msgstr "<strong>القسم:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Description:</strong>"
+msgstr "<strong>القسم:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Employee Name:</strong>"
+msgstr "<strong>اسم الموظف:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Job Title:</strong>"
+msgstr "<strong>المسمى الوظيفي:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Last Working Date:</strong>"
+msgstr "<strong>تاريخ آخر عمل:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Reason:</strong>"
+msgstr "<strong>السبب:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Request Date:</strong>"
+msgstr "<strong>تاريخ الطلب:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Requested By:</strong>"
+msgstr "<strong>تم الطلب بواسطة:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "<strong>Status:</strong>"
+msgstr "<strong>الحالة:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>آخر يوم عمل:</strong>"
+msgstr "<strong>الحالة:</strong>"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>اسم الموظف:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>الحالة:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>السبب:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>القسم:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>المسمى الوظيفي:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>تاريخ الطلب:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>تم الإكمال في:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>مقدم الطلب:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "<strong>وصف السبب:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_needaction
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_needaction
+msgid "Action Needed"
+msgstr "الإجراء مطلوب"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_exception_decoration
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_state
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_type_icon
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "رمز نوع النشاط"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_request.py:0
+msgid "All items must be approved before completion."
+msgstr "يجب الموافقة على جميع العناصر قبل الانتهاء منها."
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Approval"
+msgstr "موافقة"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Approve"
+msgstr "يعتمد"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_line__state__approved
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Approved"
+msgstr "موافقة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__approved_by
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Approved By"
+msgstr "تمت الموافقة عليه بواسطة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__approved_date
+msgid "Approved Date"
+msgstr "التاريخ المعتمد"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Are you sure you want to approve this clearance item?"
+msgstr "هل أنت متأكد أنك تريد الموافقة على هذا العنصر المصرح به؟"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Are you sure you want to reject this clearance item?"
+msgstr "هل أنت متأكد أنك تريد رفض هذا العنصر المخفض؟"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_item__item_type__asset_return
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_line__item_type__asset_return
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Asset Return"
+msgstr "استراجع الاصل"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_line.py:0
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_plan.py:0
+msgid "At least one responsible user must be assigned."
+msgstr "يجب تعيين مستخدم مسؤول واحد على الأقل."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_attachment_count
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Attachments"
+msgstr "المرفقات"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Cancel"
+msgstr "يلغي"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_request__state__cancelled
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Cancelled"
+msgstr "تم الإلغاء"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_employee_form_clearance
+msgid "Clearance"
+msgstr "التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__attachment_ids
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Clearance Attachments"
+msgstr "مرفقات التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_employee__clearance_count
+msgid "Clearance Count"
+msgstr "عدد التخليص"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model,name:nx_hr_employee_clearance.model_hr_clearance_item
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__item_id
+msgid "Clearance Item"
+msgstr "عدد التصفقيات"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_request.py:0
+msgid "Clearance Item: %s"
+msgstr "عنصر التصفية: %s"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__item_ids
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_plan_form
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Clearance Items"
+msgstr "عناصر التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model,name:nx_hr_employee_clearance.model_hr_clearance_line
+msgid "Clearance Line"
+msgstr "خط التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__line_ids
+msgid "Clearance Lines"
+msgstr "خطوط التصفيات"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__plan_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__plan_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_plan_form
+msgid "Clearance Plan"
+msgstr "خطة التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.actions.act_window,name:nx_hr_employee_clearance.action_clearance_plan
+#: model:ir.ui.menu,name:nx_hr_employee_clearance.menu_clearance_plans
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_plan_tree
+msgid "Clearance Plans"
+msgstr "خطط التصفيات"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__clearance_reason_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Clearance Reason"
+msgstr "سبب التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__request_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Clearance Request"
+msgstr "طلب التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.actions.report,name:nx_hr_employee_clearance.action_clearance_request_ar_report
+msgid "Clearance Request Report (AR)"
+msgstr "تقرير طلب التصفية (AR)"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.actions.report,name:nx_hr_employee_clearance.action_clearance_request_en_report
+msgid "Clearance Request Report (EN)"
+msgstr "تقرير طلب التصفية (EN)"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.actions.act_window,name:nx_hr_employee_clearance.action_clearance_request
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_employee__clearance_request_ids
+#: model:ir.ui.menu,name:nx_hr_employee_clearance.menu_clearance_requests
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_tree
+msgid "Clearance Requests"
+msgstr "طلبات التصفية"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_employee.py:0
+msgid "Clearance Requests for %s"
+msgstr "طلبات التصفية لـ %s"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_employee_form_clearance
+msgid "Clearances"
+msgstr "التصفيات"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__company_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__company_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__company_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Complete Clearance"
+msgstr "اكمال التصفية "
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_request__state__done
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Completed"
+msgstr "مكتمل"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__completed_items
+msgid "Completed Items"
+msgstr "العناصر المكتملة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__confirmed_date
+msgid "Confirmed Date"
+msgstr "التاريخ المؤكد"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_employee.py:0
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_employee_form_clearance
+msgid "Create Clearance Request"
+msgstr "إنشاء طلب التخليص"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.actions.act_window,help:nx_hr_employee_clearance.action_clearance_plan
+msgid "Create a clearance plan!"
+msgstr "إنشاء خطة التصفية!"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.actions.act_window,help:nx_hr_employee_clearance.action_clearance_request
+msgid "Create a clearance requests!"
+msgstr "إنشاء طلبات التصفية!"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__create_uid
+msgid "Created by"
+msgstr "تم إنشاؤها بواسطة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__create_date
+msgid "Created on"
+msgstr "تم الإنشاء بتاريخ"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__department_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Department"
+msgstr "قسم"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__description
+msgid "Description"
+msgstr "وصف"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_plan_form
+msgid "Description of this clearance plan..."
+msgstr "وصف خطة التصفية هذه..."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Document"
+msgstr "وثيقة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_item__item_type__document
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_line__item_type__document
+msgid "Document Submission"
+msgstr "تقديم الوثيقة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_request__state__draft
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model,name:nx_hr_employee_clearance.model_hr_employee
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.ui.menu,name:nx_hr_employee_clearance.menu_hr_clearance
+msgid "Employee Clearance"
+msgstr "تصفيات معاملات الموظفين"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model,name:nx_hr_employee_clearance.model_hr_clearance_plan
+msgid "Employee Clearance Plan"
+msgstr "خطة تصفية الموظفين"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model,name:nx_hr_employee_clearance.model_hr_clearance_request
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Employee Clearance Request"
+msgstr "طلب تصفية معاملات موظف"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_follower_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_partner_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__activity_type_icon
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة الخط الرائعة مثل fa-tasks"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_item__item_type__approval
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_line__item_type__approval
+msgid "General Approval"
+msgstr "موافقة عامة"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Group By"
+msgstr "المجموعة حسب"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__has_message
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__id
+msgid "ID"
+msgstr "بطاقة تعريف"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_exception_icon
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_exception_icon
+msgid "Icon"
+msgstr "رمز"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__activity_exception_icon
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثناء."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__message_needaction
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديد هذا المربع، فإن الرسائل الجديدة تتطلب اهتمامك."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__message_has_error
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__message_has_sms_error
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__message_has_error
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديد هذا المربع، فقد يكون هناك خطأ في التسليم في بعض الرسائل."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_request__state__in_progress
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "In Progress"
+msgstr "في تَقَدم"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_is_follower
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_is_follower
+msgid "Is Follower"
+msgstr "هو تابع"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Item"
+msgstr "عنصر"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__name
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__name
+msgid "Item Name"
+msgstr "اسم العنصر"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__item_type
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__item_type
+msgid "Item Type"
+msgstr "نوع العنصر"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__job_id
+msgid "Job Title"
+msgstr "مسمى وظيفي"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث بتاريخ"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__last_working_date
+msgid "Last Working Date"
+msgstr "تاريخ العمل الأخير"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_request.py:0
+msgid "Last Working Date must be in the future."
+msgstr "يجب أن يكون تاريخ العمل الأخير في المستقبل."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_has_error
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_ids
+msgid "Messages"
+msgstr "رسائل"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__my_activity_date_deadline
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_request.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_calendar_event_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "تقويم النشاط التالي حتى"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_date_deadline
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_summary
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_type_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__notes
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__notes
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Notes"
+msgstr "ملحوظات"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_needaction_counter
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_has_error_counter
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__message_needaction_counter
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب اتخاذ إجراء"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__message_has_error_counter
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_line.py:0
+msgid "Only assigned users can approve."
+msgstr "يمكن فقط للمستخدمين المعينين الموافقة."
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_line.py:0
+msgid "Only assigned users can reject."
+msgstr "يمكن فقط للمستخدمين المعينين الرفض."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_line__state__pending
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Plan"
+msgstr "يخطط"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__name
+msgid "Plan Name"
+msgstr "اسم الخطة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__progress
+msgid "Progress (%)"
+msgstr "تقدم (٪)"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__rating_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__clearance_reason
+msgid "Reason Description"
+msgstr "وصف السبب"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__name
+msgid "Reference"
+msgstr "مرجع"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Reject"
+msgstr "يرفض"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields.selection,name:nx_hr_employee_clearance.selection__hr_clearance_line__state__rejected
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__rejection_reason
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_line.py:0
+msgid "Rejection reason is required."
+msgstr "يجب ذكر سبب الرفض."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__request_date
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Request Date"
+msgstr "تاريخ الطلب"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__request_state
+msgid "Request State"
+msgstr "حالة الطلب "
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__requested_by
+msgid "Requested By"
+msgstr "طلب بواسطة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__department_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__department_id
+msgid "Responsible Department"
+msgstr "القسم المسؤول"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__activity_user_id
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__activity_user_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_item__user_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__user_ids
+msgid "Responsible Users"
+msgstr "المستخدمون المسؤولون"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Rest To Draft"
+msgstr " تحويل للمسودة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__message_has_sms_error
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "Start Clearance"
+msgstr "بدء التصفية"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_line__state
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__state
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_search
+msgid "Status"
+msgstr "حالة"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__activity_state
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد انقضى\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"المخطط له: أنشطة مستقبلية."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__total_items
+msgid "Total Items"
+msgstr "إجمالي العناصر"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_en_template
+msgid "Type"
+msgstr "يكتب"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__activity_exception_decoration
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي المسجل."
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_plan__website_message_ids
+#: model:ir.model.fields,field_description:nx_hr_employee_clearance.field_hr_clearance_request__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: nx_hr_employee_clearance
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_plan__website_message_ids
+#: model:ir.model.fields,help:nx_hr_employee_clearance.field_hr_clearance_request__website_message_ids
+msgid "Website communication history"
+msgstr "تاريخ اتصالات الموقع"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_line.py:0
+msgid "You cannot add lines when the request is not in draft state."
+msgstr "لا يمكنك إضافة أسطر عندما لا يكون الطلب في حالة المسودة"
+
+#. module: nx_hr_employee_clearance
+#. odoo-python
+#: code:addons/nx_hr_employee_clearance/models/hr_clearance_line.py:0
+msgid "You cannot delete lines when the request is not in draft state."
+msgstr "لا يمكنك حذف الأسطر عندما لا يكون الطلب في حالة المسودة."
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.view_hr_clearance_request_form
+msgid "icon=\"fa-check\"/&gt;"
+msgstr "الرمز=\"fa-check\"/&gt;"
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "إرجاع الأصول"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "الحالة"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "العنصر"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "القسم"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "المستخدم المسؤول"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "المستندات"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "الملاحظات"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "النوع"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "تم الموافقة بواسطة"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "سبب التصفية"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "سبب الرفض"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "طلب تصفية موظف"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "عناصر التصفية"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "قيد التنفيذ"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "مرفوض"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "مسودة"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "معلق"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "مكتمل"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "ملغي"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "موافق عليه"
+msgstr ""
+
+#. module: nx_hr_employee_clearance
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_clearance.clearance_request_ar_template
+msgid "موافقة"
+msgstr ""

@@ -1,0 +1,133 @@
+<odoo>
+    <template id="report_journal_entries_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>
+                            <span>Journal Entry</span>
+                            <span t-if="o.name != '/'" t-field="o.name"/>
+                        </h2>
+
+                        <div class="row">
+                            <div class="col-4" t-if="o.journal_id">
+                                <strong>Journal:</strong>
+                                <span t-field="o.journal_id.name"/>
+                            </div>
+                            <div class="col-4">
+                                <strong>Status:</strong>
+                                <span t-field="o.state"/>
+                            </div>
+                            <div class="col-4" t-if="o.date">
+                                <strong>Date:</strong>
+                                <span t-field="o.date"/>
+                            </div>
+                        </div>
+                        <br/>
+                        <div class="row">
+                            <div class="col-4" t-if="o.partner_id">
+                                <strong>Partner:</strong>
+                                <span t-field="o.partner_id.name"/>
+                            </div>
+                            <div class="col-4" t-if="o.ref">
+                                <strong>Reference:</strong>
+                                <span t-field="o.ref"/>
+                            </div>
+                            <div class="col-4">
+                            </div>
+                        </div>
+                        <br/>
+
+                        <div class="row">
+                            <div class="col-3">
+                                <span style=";color:#4A1031" class="o_bold">
+                                    <strong>Total:</strong>
+                                </span>
+                                <span t-field="o.amount_total_signed" style=";color:#4A1031" class="o_bold"/>
+                            </div>
+                            <div class="col-3"/>
+                            <div class="col-3"/>
+                            <div class="col-3"/>
+                        </div>
+
+
+                        <table width="100%" class="table" style="text-align: center; border: 1px solid black;">
+                            <thead>
+                                <tr style="font-size:15px; background-color:#99968e">
+                                    <th class="text-center">Account</th>
+                                    <th class="text-center" t-if="o.line_ids.filtered(lambda l: l.partner_id.name)">
+                                        Partner
+                                    </th>
+                                    <th class="text-center" t-if="o.line_ids.filtered(lambda l: l.name)">Label</th>
+                                    <th class="text-center"
+                                        t-if="o.line_ids.filtered(lambda l: l.analytic_distribution)">Analytic
+                                    </th>
+                                    <th class="text-center" t-if="o.line_ids.filtered(lambda l: l.tax_ids)">Taxes</th>
+                                    <th class="text-center">Debit</th>
+                                    <th class="text-center">Credit</th>
+                                </tr>
+                            </thead>
+                            <tbody style=";color:#4A1031" class="consumed_tbody">
+                                <t t-foreach="o.line_ids" t-as="line">
+                                    <tr>
+                                        <td>
+                                            <span style=";color:#630000" t-field="line.account_id.name"/>
+                                        </td>
+                                        <td t-if="o.line_ids.filtered(lambda l: l.partner_id.name)">
+                                            <span style=";color:#630000" t-field="line.partner_id.name"
+                                                  t-if="line.partner_id.name"/>
+                                        </td>
+                                        <td t-if="o.line_ids.filtered(lambda l: l.name)">
+                                            <span style=";color:#630000" t-field="line.name" t-if="line.name"/>
+                                        </td>
+                                        <td t-if="o.line_ids.filtered(lambda l: l.analytic_distribution)">
+                                            <span style=";color:#630000" t-if="line.analytic_distribution">
+                                                <div t-foreach="line.analytic_distribution" t-as="distribution">
+                                                    <t t-esc="line.env['account.analytic.account'].browse(int(distribution))[0].name"/>
+                                                    :
+                                                    <t t-esc="line.analytic_distribution.get(distribution)"/>
+                                                </div>
+                                            </span>
+                                        </td>
+                                        <td t-if="o.line_ids.filtered(lambda l: l.tax_ids)">
+                                            <span style=";color:#630000" t-field="line.tax_ids" t-if="line.tax_ids"/>
+                                        </td>
+                                        <td>
+                                            <span style=";color:#630000" t-field="line.debit"/>
+                                        </td>
+                                        <td>
+                                            <span style=";color:#630000" t-field="line.credit"/>
+                                        </td>
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+                        <br/>
+                        <br/>
+
+                        <div class="row">
+                            <div class="col-4">
+                                <center>Created By:</center>
+                                <br/>
+                                <center>
+                                    <span t-field="o.create_uid.name"/>
+                                </center>
+                            </div>
+                            <div class="col-4">
+                                <center>Audit By</center>
+                                <br/>
+                                <center>--------------------------------------</center>
+                            </div>
+                            <div class="col-4">
+                                <center>Approved By</center>
+                                <br/>
+                                <center>--------------------------------------</center>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

@@ -1,0 +1,170 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_purchase_request_extend
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-24 22:48+0000\n"
+"PO-Revision-Date: 2025-08-09 16:20+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.6\n"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+#: model:ir.model.fields,help:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__rfq_picking_type_id
+msgid "Choose A picking Type for the RFQ"
+msgstr "اختيار مكان الاستلام امر شراء"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+#: model:ir.model.fields,help:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__transfer_picking_type_id
+msgid "Choose A picking Type for the Transfer"
+msgstr "اختبار مكان استلام التحويل"
+
+#. module: nx_purchase_request_extend
+#: model_terms:ir.ui.view,arch_db:nx_purchase_request_extend.view_purchase_request_line_make_purchase_order_extend
+msgid "Create RFQ/Transfer"
+msgstr "انشاء طلب عرض اسعار ‫/‬ تحويل"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__create_rfq
+msgid "Create RFQ?"
+msgstr "انشاء طلب شراء"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+msgid "Enter a positive quantity."
+msgstr "كمية المتاحة"
+
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__error_message
+msgid "Error Message"
+msgstr "رسالة خطا"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+#: model:ir.model.fields,help:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__create_rfq
+msgid "If true it will create RFQ, if not it will create Internal Transfer"
+msgstr ""
+"اذا كان غير متاح سوف يتم انشاء طلب شراء اذا متاح سوف يتم انشاء تحويل"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+msgid "Internal Transfer"
+msgstr "تحويل داخلي"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__transfer_picking_type_id
+msgid "Internal Transfer Picking type"
+msgstr "مكان التحويل الداخلي"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+msgid ""
+"Location doesn't have enought Quantity to fulfil this request please "
+"consider creating RFQ"
+msgstr ""
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+msgid "Location have surplus quantity. please consider creating transfer"
+msgstr ""
+
+#. module: nx_purchase_request_extend
+#: model:ir.model,name:nx_purchase_request_extend.model_purchase_request_line_make_purchase_order
+msgid "Purchase Request Line Make Purchase Order"
+msgstr "طلبات المواد مرتبط باوامر شراء"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+msgid "RFQ"
+msgstr "طلبات شراء"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__rfq_picking_type_id
+msgid "RFQ Picking type"
+msgstr ""
+
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__show_error
+msgid "Show Error"
+msgstr "رسالة الخطا"
+
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__supplier_id
+msgid "Supplier"
+msgstr "المورد"
+
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request__project_id
+msgid "Project"
+msgstr "المشروع"
+
+# Translation for rfq_picking_type_id field in purchase.request.line.make.purchase.order model
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request_line_make_purchase_order__rfq_picking_type_id
+msgid "RFQ Picking type"
+msgstr "نوع الاستلام لطلب عرض الأسعار"
+
+#. module: nx_purchase_request_extend
+#. odoo-python
+#: code:addons/nx_purchase_request_extend/wizard/purchase_request_line_make_purchase_order.py:0
+msgid "The purchase has already been created for this line."
+msgstr "تم إنشاء أمر الشراء بالفعل لهذا البند"
+
+#. module: nx_purchase_request_extend
+#: model_terms:ir.ui.view,arch_db:nx_purchase_request_extend.view_project_form_inherit
+msgid "Stock Pickings"
+msgstr "عمليات المخزون"
+
+#. module: nx_purchase_request_extend
+#: model_terms:ir.ui.view,arch_db:nx_purchase_request_extend.view_project_form_inherit
+msgid "RFQs/POs"
+msgstr "طلبات عرض الأسعار/أوامر الشراء"
+
+#. module: nx_purchase_request_extend
+#: model_terms:ir.ui.view,arch_db:nx_purchase_request_extend.view_project_form_inherit
+msgid "Purchase Requests"
+msgstr "طلبات الشراء"
+
+
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request__buyer_id
+msgid "Buyer"
+msgstr "المشترى"
+
+#. module: nx_purchase_request_extend
+#: model:ir.model.fields,field_description:nx_purchase_request_extend.field_purchase_request__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: nx_purchase_request_extend
+#: model_terms:ir.ui.view,arch_db:nx_purchase_request_extend.purchase_order_form_inherit
+msgid "MRF"
+msgstr "طلبات شراء المواد"
+
+#. module: nx_purchase_request_extend
+#: model_terms:ir.ui.view,arch_db:nx_purchase_request_extend.purchase_order_form_inherit
+msgid "MRF Lines"
+msgstr "تفاصيل طلبات الشراء المواد"

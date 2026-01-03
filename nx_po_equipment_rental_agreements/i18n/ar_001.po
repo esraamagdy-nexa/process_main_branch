@@ -1,0 +1,340 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_po_equipment_rental_agreements
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-28 11:33+0000\n"
+"PO-Revision-Date: 2025-10-28 15:27+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : "
+"n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.8\n"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__actual_billing_start_date
+msgid "Actual First Bill Start Date"
+msgstr "تاريخ بدء الفاتورة الفعلي"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__billing_frequency__annually
+msgid "Annually"
+msgstr "سنويا"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__average_monthly_amount
+msgid "Average Monthly Payment"
+msgstr "متوسط الدفع الشهري"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__billing_frequency
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_search_inherit_rental
+msgid "Billing Frequency"
+msgstr "تكرار الفواتير"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__billing_start_date
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_search_inherit_rental
+msgid "Billing Start Date"
+msgstr "تاريخ بدء العقد"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__invoice_status
+msgid "Billing Status"
+msgstr "حالة الفاتورة"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Billing frequency is required for lease agreements."
+msgstr "مطلوب تكرار الفوترة لعقود الإيجار."
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Billing start date is required for lease agreements."
+msgstr "تاريخ بدء الفوترة مطلوب لعقود الإيجار."
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__bills_created
+msgid "Bills Created"
+msgstr "الفواتير تم انشاءها "
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Cannot create bill, a bill already exists for this period"
+msgstr "لا يمكن إنشاء فاتورة، هناك فاتورة موجودة بالفعل لهذه الفترة"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Cannot create bill. No quantity has been received yet."
+msgstr "لا يمكن انشاء فاتورة لا يوجد كمية مستلمة"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Cannot create bills after rental end date (%s)."
+msgstr "لا يمكن إنشاء فواتير بعد تاريخ انتهاء الإيجار (%s)."
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__rental_bill_status__completed
+msgid "Completed"
+msgstr "مكتمل"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.view_purchase_order_type_kanban_rental
+msgid "Confirmed Rental PO"
+msgstr "تأكيد امر الايجار"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.actions.server,name:nx_po_equipment_rental_agreements.ir_cron_create_rental_bills_ir_actions_server
+msgid "Create Due Rental Vendor Bills"
+msgstr "انشاء فواتير الايجار المستحقة"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_form_inherit_rental
+msgid "Create Next Rental Bill"
+msgstr "انشاء الفاتورة التالية"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/stock_picking.py:0
+msgid "Custom Date is required for lease agreement pickings."
+msgstr "يجب تحديد تاريخ الاستلام \\ الاستراجع لاختيار اتفاقية الشراء"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/stock_picking.py:0
+msgid ""
+"Custom Date must be after %(last_bill)s. This period is already billed for "
+"PO %(po)s"
+msgstr ""
+"يجب أن يكون التاريخ المخصص بعد %(last_bill)s. تم بالفعل إصدار فاتورة لهذه "
+"الفترة لأمر الشراء %(po)s"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/stock_picking.py:0
+msgid "Custom Date must be on or after %(start)s for PO %(po)s"
+msgstr ""
+"يجب أن يكون التاريخ المخصص لاستلام او الاستراجع في أو بعد %(start)s لأمر "
+"الشراء %(po)s"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_form_inherit_rental
+msgid "Days"
+msgstr "الايام"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__is_lease_agreement
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order_type__is_lease_agreement
+msgid "Is Lease Agreement"
+msgstr "اتفاق ايجار ؟"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_account_bank_statement_line__is_rental_bill
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_account_move__is_rental_bill
+msgid "Is Rental Bill"
+msgstr "فاتورة ايجار ؟"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model,name:nx_po_equipment_rental_agreements.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model,name:nx_po_equipment_rental_agreements.model_account_move_line
+msgid "Journal Item"
+msgstr "عنصر اليومية"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__last_bill_date
+msgid "Last Bill Date"
+msgstr "اخر تاريخ فاتورة"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_tree_inherit_rental
+msgid "Lease"
+msgstr "الايجار"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_form_inherit_rental
+msgid "Lease Agreement Configuration"
+msgstr "تكوين اتفاقية الايجار"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.view_purchase_order_type_search_rental
+msgid "Lease Agreements"
+msgstr "اتفاقيات الايجار"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__billing_frequency__monthly
+msgid "Monthly"
+msgstr "شهري"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__next_bill_date
+msgid "Next Bill Date"
+msgstr "تاريخ الفاتورة التالية"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "No billable items found for this period."
+msgstr "لا يوجد بنود قابلة للفواتير لهذه الفترة"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "No vendor bill is due for this order."
+msgstr "لا يوجد فواتير مستحقة للطلب لهذه الفترة"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__rental_bill_status__nothing_to_bill
+msgid "Nothing to Bill"
+msgstr "لا يوجد شيء قابل للفوترة "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order_line__rental_days
+msgid "Number of Days"
+msgstr "عدد الايام"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.view_purchase_order_type_kanban_rental
+msgid "Number of Rental Purchase Orders"
+msgstr "عدد أوامر شراء الايجار"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__rental_bill_status__pending
+msgid "Pending Billing"
+msgstr "فواتير معلقة "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model,name:nx_po_equipment_rental_agreements.model_purchase_order
+msgid "Purchase Order"
+msgstr "أمر شراء"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model,name:nx_po_equipment_rental_agreements.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "بند أمر الشراء"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__billing_frequency__quarterly
+msgid "Quarterly"
+msgstr "ربع سنوي"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order_type__invoice_status_rental_po_count
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__invoice_status__rental
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_view_search_rental
+msgid "Rental"
+msgstr "ايجار"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Rental Bill - %s (%s to %s)"
+msgstr "فاتورة إيجار - %s (%s إلى %s)"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__rental_bill_status
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_search_inherit_rental
+msgid "Rental Bill Status"
+msgstr "حالة الفاتورة"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_stock_picking__custom_date
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.view_picking_search_inherit_rental
+msgid "Rental Date"
+msgstr "تاريخ الايجار "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_account_move_line__rental_days
+msgid "Rental Days"
+msgstr "أيام الايجار "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order__rental_end_date
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.purchase_order_search_inherit_rental
+msgid "Rental End Date"
+msgstr " تاريخ نهاية الايجار "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_account_bank_statement_line__rental_period_end
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_account_move__rental_period_end
+msgid "Rental Period End"
+msgstr "نهاية فترة الايجار "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_account_move_line__rental_unit_price
+msgid "Rental Price"
+msgstr "سعر الايجار "
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order_line.py:0
+msgid ""
+"Rental days (%s) cannot exceed contract duration (%s days).\n"
+"Product: %s"
+msgstr ""
+"أيام الإيجار (%s) لا يجوز أن تتجاوز مدة العقد (%s يومًا).\n"
+"المنتج: %s"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Rental end date cannot be before billing start date."
+msgstr "لا يمكن ان يكون تاريخ انتهاء الايجار قبل تاريخ بدء الفاتورة"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "Rental vendor bill created for period %s to %s"
+msgstr "فواتير ايجار المورد لهذه الفترة %s الي %s "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields,field_description:nx_po_equipment_rental_agreements.field_purchase_order_line__returned_qty
+msgid "Returned Quantity"
+msgstr "الكميات المرتجعة "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model.fields.selection,name:nx_po_equipment_rental_agreements.selection__purchase_order__billing_frequency__semi_annually
+msgid "Semi-Annually"
+msgstr "نصف سنوي"
+
+#. module: nx_po_equipment_rental_agreements
+#: model_terms:ir.ui.view,arch_db:nx_po_equipment_rental_agreements.view_purchase_order_type_search_rental
+msgid "Standard Types"
+msgstr "النوع القياسي"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order.py:0
+msgid "The next vendor bill is not due yet."
+msgstr "الفاتورة القادمة للمورد لم تستحق بعد"
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model,name:nx_po_equipment_rental_agreements.model_stock_picking
+msgid "Transfer"
+msgstr "تحويل "
+
+#. module: nx_po_equipment_rental_agreements
+#: model:ir.model,name:nx_po_equipment_rental_agreements.model_purchase_order_type
+msgid "Type of purchase order"
+msgstr "نوع أمر الشراء"
+
+#. module: nx_po_equipment_rental_agreements
+#. odoo-python
+#: code:addons/nx_po_equipment_rental_agreements/models/purchase_order_line.py:0
+msgid "Unit Price = %s days × %s/Price (%s to %s)"
+msgstr "سعر الوحدة = %s يوم × %s/السعر (%s إلى %s)"

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- HR Termination Request Action Report (EN) -->
+    <record id="action_termination_request_en_report" model="ir.actions.report">
+        <field name="name">Termination Report (EN)</field>
+        <field name="model">hr.termination</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_hr_employee_termination.termination_request_en_template</field>
+        <field name="report_file">nx_hr_employee_termination.termination_request_en_template</field>
+        <field name="binding_model_id" ref="model_hr_termination"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'Termination Report - %s' % object.name</field>
+    </record>
+
+    <!-- HR Termination Request Action Report (AR) -->
+    <record id="action_termination_request_ar_report" model="ir.actions.report">
+        <field name="name">Termination Report (AR)</field>
+        <field name="model">hr.termination</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_hr_employee_termination.termination_request_ar_template</field>
+        <field name="report_file">nx_hr_employee_termination.termination_request_ar_template</field>
+        <field name="binding_model_id" ref="model_hr_termination"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'تقرير إنهاء الخدمة - %s' % object.name</field>
+    </record>
+
+</odoo>

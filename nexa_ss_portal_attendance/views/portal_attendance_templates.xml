@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Portal Card for Attendance -->
+    <template id="portal_card_attendance" name="Portal Card Attendance">
+        <div class="col-lg-6 col-xl-4 o_portal_my_doc_container">
+            <a href="/my/attendance" class="o_portal_my_card d-block text-decoration-none">
+                <div class="card h-100">
+                    <div class="card-body d-flex align-items-center gap-3">
+                        <i class="fa fa-clock-o fa-2x text-muted"/>
+                        <div class="flex-grow-1">
+                            <h5 class="card-title mb-1">
+                                <t t-esc="attendance_title"/>
+                            </h5>
+                            <p class="card-text text-muted small mb-0">
+                                <t t-esc="attendance_text"/>
+                            </p>
+                        </div>
+                        <span t-if="attendance_count" class="badge rounded-pill bg-primary">
+                            <t t-esc="attendance_count"/>
+                        </span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </template>
+
+    <!-- Add to Portal Home -->
+    <template id="portal_my_attendance_menu" name="Portal Home: Attendance Menu"
+              inherit_id="nexa_self_service_base.portal_my_hr_home">
+        <xpath expr="//div[hasclass('o_portal_category')]" position="inside">
+            <t t-if="request.env.user.portal_employee_id">
+                <t t-call="nexa_ss_portal_attendance.portal_card_attendance">
+                    <t t-set="title" t-value="attendance_title"/>
+                    <t t-set="text" t-value="attendance_text"/>
+                    <t t-set="url" t-value="'/my/attendance'"/>
+                </t>
+            </t>
+        </xpath>
+    </template>
+
+    <!-- Main Attendance Page -->
+    <template id="portal_my_attendance" name="Portal: My Attendance">
+        <t t-call="portal.portal_layout">
+            <div class="container mt-4">
+                <div class="row mb-4">
+                    <div class="col-12">
+                        <h2>My Attendance</h2>
+                    </div>
+                </div>
+
+                <t t-if="portal_attendance_success">
+                    <div class="alert alert-success alert-dismissible fade show" role="alert">
+                        <i class="fa fa-check-circle me-2"/>
+                        <t t-esc="portal_attendance_success"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <t t-if="portal_attendance_error">
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        <i class="fa fa-exclamation-circle me-2"/>
+                        <t t-esc="portal_attendance_error"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <!-- Check In/Out Card -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-9 col-md-8">
+                        <div class="card shadow-sm" style="border-radius: 15px;">
+                            <div class="card-body text-center py-5 px-4">
+                                <div class="mb-3 text-muted" t-if="not current_attendance">
+                                    <small>Welcome</small>
+                                </div>
+                                <h2 class="mb-4">
+                                    <t t-esc="request.env.user.portal_employee_id.name"/>
+                                </h2>
+
+                                <t t-if="current_attendance">
+                                    <!-- Checked In -->
+                                    <div class="alert alert-light mb-3" style="background-color: #D6EAF8;">
+                                        <p class="mb-0">
+                                            <strong>Checked in at</strong>
+                                            <br/>
+                                            <span style="font-size: 1.1em;">
+                                                <t t-out="current_attendance.check_in"
+                                                   t-options="{'widget': 'datetime', 'format': 'yyyy/MM/dd hh:mm:ss a'}"/>
+                                            </span>
+                                        </p>
+                                    </div>
+
+                                    <div class="alert alert-light mb-3" style="background-color: #D6EAF8;">
+                                        <p class="mb-0">
+                                            <strong>Current Project:</strong>
+                                            <br/>
+                                            <span style="font-size: 1.1em;">
+                                                <i class="fa fa-briefcase me-1"/>
+                                                <t t-esc="current_attendance.sudo().project_id.name"/>
+                                            </span>
+                                        </p>
+                                    </div>
+
+                                    <div class="alert alert-light mb-4" style="background-color: #D6EAF8;">
+                                        <p class="mb-0">
+                                            <strong>Working Hours:</strong>
+                                            <br/>
+                                            <span style="font-size: 1.5em; font-weight: bold;" id="hours_counter">
+                                                00:00:00
+                                            </span>
+                                        </p>
+                                    </div>
+
+                                    <input type="hidden" id="checkin_timestamp"
+                                           t-att-value="int(current_attendance.check_in.timestamp())"/>
+
+                                    <form action="/my/attendance/checkout" method="post" id="checkoutForm">
+                                        <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                                        <input type="hidden" name="latitude" id="checkout_latitude"/>
+                                        <input type="hidden" name="longitude" id="checkout_longitude"/>
+                                        <button type="submit" class="btn btn-lg px-5 py-3 text-white"
+                                                style="background-color: #6B5B6E; border-radius: 30px; min-width: 200px;">
+                                            Check Out
+                                        </button>
+                                    </form>
+                                </t>
+
+                                <t t-else="">
+                                    <!-- Checked In -->
+                                    <div class="alert alert-light mb-3" style="background-color: #D6EAF8;">
+                                        <p class="mb-0">
+                                            <strong>Last Check out</strong>
+                                            <br/>
+                                            <t t-set="last_attendance" t-value="request.env['hr.attendance'].search([
+                                                ('employee_id', '=', request.env.user.portal_employee_id.id),
+                                                ('check_out', '!=', False)
+                                            ], order='check_out desc', limit=1)"/>
+                                            <span style="font-size: 1.1em;">
+                                                <t t-if="last_attendance">
+                                                    <t t-out="last_attendance.check_out"
+                                                       t-options="{'widget': 'datetime', 'format': 'yyyy/MM/dd hh:mm:ss a'}"/>
+                                                </t>
+                                                <t t-else="">No previous check-out</t>
+                                            </span>
+                                        </p>
+                                    </div>
+
+                                    <form action="/my/attendance/checkin" method="post" id="checkinForm">
+                                        <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                                        <input type="hidden" name="latitude" id="checkin_latitude"/>
+                                        <input type="hidden" name="longitude" id="checkin_longitude"/>
+                                        <div class="mb-4">
+                                            <label for="project_id" class="form-label">
+                                                Select Project
+                                                <span class="text-danger">*</span>
+                                            </label>
+                                            <select name="project_id" id="project_id" class="form-select"
+                                                    required="required">
+                                                <option value="">-- Choose Project --</option>
+                                                <t t-foreach="projects" t-as="project">
+                                                    <option t-att-value="project.id">
+                                                        <t t-esc="project.name"/>
+                                                    </option>
+                                                </t>
+                                            </select>
+                                        </div>
+                                        <button type="submit" class="btn btn-lg px-5 py-3 text-white"
+                                                style="background-color: #6B5B6E; border-radius: 30px; min-width: 200px;">
+                                            Check In
+                                        </button>
+                                    </form>
+                                </t>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attendance History -->
+                <div class="card shadow-sm">
+                    <div class="card-header bg-light">
+                        <h4 class="mb-0">
+                            <i class="fa fa-history me-2"/>Attendance History
+                        </h4>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Project</th>
+                                        <th>Check In</th>
+                                        <th>Check Out</th>
+                                        <th>Worked Hours</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr t-foreach="attendances" t-as="att"
+                                        t-att-onclick="'window.location.href=\'/my/attendance/%d\'' % att.id"
+                                        style="cursor: pointer;">
+                                        <td>
+                                            <t t-esc="att.check_in.strftime('%Y/%m/%d')"/>
+                                        </td>
+                                        <td>
+                                            <i class="fa fa-briefcase text-primary me-1"/>
+                                            <t t-esc="att.sudo().project_id.name if att.sudo().project_id else 'N/A'"/>
+                                        </td>
+                                        <td>
+                                            <i class="fa fa-sign-in text-success me-1"/>
+                                            <t t-out="att.check_in"
+                                               t-options="{'widget': 'datetime', 'format': 'hh:mm:ss a'}"/>
+                                        </td>
+                                        <td>
+                                            <t t-if="att.check_out">
+                                                <i class="fa fa-sign-out text-danger me-1"/>
+                                                <t t-out="att.check_out"
+                                                   t-options="{'widget': 'datetime', 'format': 'hh:mm:ss a'}"/>
+                                            </t>
+                                            <t t-else="">
+                                                <span class="badge bg-warning">
+                                                    <i class="fa fa-clock-o"/>Active
+                                                </span>
+                                            </t>
+                                        </td>
+                                        <td>
+                                            <t t-if="att.check_out">
+                                                <strong>
+                                                    <t t-esc="'%02d:%02d' % (int(att.worked_hours), int((att.worked_hours % 1) * 60))"/>
+                                                </strong>
+                                            </t>
+                                            <t t-else="">--</t>
+                                        </td>
+                                    </tr>
+                                    <tr t-if="not attendances">
+                                        <td colspan="5" class="text-center text-muted py-4">
+                                            <i class="fa fa-inbox fa-3x mb-3 d-block"/>
+                                            No attendance records found.
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div t-if="pager and pager.get('page_count', 0) &gt; 1" class="o_portal_pager text-center mt-4">
+                    <t t-call="portal.pager"/>
+                </div>
+            </div>
+
+            <!-- JavaScript -->
+            <script type="text/javascript">
+                document.addEventListener('DOMContentLoaded', function() {
+                    // Update working hours counter every second
+                    const counter = document.getElementById('hours_counter');
+                    const timestamp = document.getElementById('checkin_timestamp');
+
+                    if (counter &amp;&amp; timestamp) {
+                        const startTime = parseInt(timestamp.value) * 1000;
+
+                        setInterval(() => {
+                            const elapsed = Date.now() - startTime;
+                            const h = Math.floor(elapsed / 3600000);
+                            const m = Math.floor((elapsed % 3600000) / 60000);
+                            const s = Math.floor((elapsed % 60000) / 1000);
+                            counter.textContent = String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+                        }, 1000);
+                    }
+
+                    // Handle check-in/check-out forms
+                    document.querySelectorAll('#checkinForm, #checkoutForm').forEach(form => {
+                        form.addEventListener('submit', function(e) {
+                            e.preventDefault();
+
+                            const btn = this.querySelector('button[type="submit"]');
+                            btn.disabled = true;
+                            btn.textContent = 'Processing...';
+
+                            const prefix = this.id === 'checkinForm' ? 'checkin' : 'checkout';
+
+                            // Request GPS when Check In or Out
+                            if (navigator.geolocation) {
+                                navigator.geolocation.getCurrentPosition(
+                                    position => {
+                                        document.getElementById(prefix + '_latitude').value = position.coords.latitude;
+                                        document.getElementById(prefix + '_longitude').value = position.coords.longitude;
+                                        this.submit();
+                                    },
+                                    error => {
+                                        console.log('GPS not available:', error.message);
+                                        this.submit();
+                                    },
+                                    { enableHighAccuracy: true, timeout: 10000 }
+                                );
+                            } else {
+                                this.submit();
+                            }
+                        });
+                    });
+                });
+            </script>
+        </t>
+    </template>
+
+    <!-- Attendance Detail View -->
+    <template id="portal_my_attendance_detail" name="Portal: Attendance Detail">
+        <t t-call="portal.portal_layout">
+            <div class="container mt-4">
+                <div class="row mb-3">
+                    <div class="col-12">
+                        <a href="/my/attendance" class="btn btn-secondary">
+                            <i class="fa fa-arrow-left me-2"/>Back to Attendance
+                        </a>
+                    </div>
+                </div>
+
+                <h2 class="mb-4">Attendance Details</h2>
+
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">
+                            <i class="fa fa-calendar me-2"/>
+                            <t t-esc="attendance.check_in.strftime('%A, %B %d, %Y')"/>
+                        </h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- Check In -->
+                            <div class="col-md-6 mb-4">
+                                <h5 class="text-success mb-3">
+                                    <i class="fa fa-sign-in me-2"/>Check In
+                                </h5>
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <th style="width: 40%;">Time:</th>
+                                        <td>
+                                            <strong>
+                                                <t t-out="attendance.check_in"
+                                                   t-options="{'widget': 'datetime', 'format': 'hh:mm:ss a'}"/>
+                                            </strong>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>Date:</th>
+                                        <td>
+                                            <t t-esc="attendance.check_in.strftime('%Y/%m/%d')"/>
+                                        </td>
+                                    </tr>
+
+                                </table>
+                            </div>
+
+                            <!-- Check Out -->
+                            <div class="col-md-6 mb-4">
+                                <h5 class="text-danger mb-3">
+                                    <i class="fa fa-sign-out me-2"/>Check Out
+                                </h5>
+                                <t t-if="attendance.check_out">
+                                    <table class="table table-sm table-borderless">
+                                        <tr>
+                                            <th style="width: 40%;">Time:</th>
+                                            <td>
+                                                <strong>
+                                                    <t t-out="attendance.check_out"
+                                                       t-options="{'widget': 'datetime', 'format': 'hh:mm:ss a'}"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Date:</th>
+                                            <td>
+                                                <t t-esc="attendance.check_out.strftime('%Y/%m/%d')"/>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </t>
+                                <div t-else="" class="alert alert-warning">
+                                    <i class="fa fa-clock-o me-2"/>Still checked in
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Total Hours -->
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <div class="alert alert-info">
+                                    <div class="row align-items-center">
+                                        <div class="col-md-8">
+                                            <h5 class="alert-heading mb-0">
+                                                <i class="fa fa-clock-o me-2"/>Total Worked Hours
+                                            </h5>
+                                        </div>
+                                        <div class="col-md-4 text-md-end">
+                                            <p class="mb-0" style="font-size: 1.8em;">
+                                                <strong>
+                                                    <t t-if="attendance.check_out">
+                                                        <t t-esc="'%02d:%02d' % (int(attendance.worked_hours), int((attendance.worked_hours % 1) * 60))"/>
+                                                    </t>
+                                                    <span t-else="" class="badge bg-warning">Ongoing</span>
+                                                </strong>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

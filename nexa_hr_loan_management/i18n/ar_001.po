@@ -1,0 +1,849 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_hr_loan_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-09 09:37+0000\n"
+"PO-Revision-Date: 2025-12-09 11:45+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.8\n"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "<span class=\"o_stat_text\">Total Unpaid</span>"
+msgstr "<span class=\"o_stat_text\">إجمالي المبلغ غير المدفوع</span>"
+
+#. module: nexa_hr_loan_management
+#: model:ir.module.category,description:nexa_hr_loan_management.category_loan_management
+msgid "Access Rights for Loan Management Process"
+msgstr "حقوق الوصول إلى عملية إدارة القروض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_needaction
+msgid "Action Needed"
+msgstr "الإجراء مطلوب"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__active
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Active"
+msgstr "نشيط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_ids
+msgid "Activities"
+msgstr "أنشطة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "رمز نوع النشاط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__amount
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__deduction_type__amount
+msgid "Amount"
+msgstr "كمية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__analytic_distribution
+msgid "Analytic Distribution"
+msgstr "التوزيع التحليلي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__analytic_precision
+msgid "Analytic Precision"
+msgstr "الدقة التحليلية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__status__approved
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_search
+msgid "Approved"
+msgstr "موافقة"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Are you sure you want to cancel this loan request?"
+msgstr "هل أنت متأكد أنك تريد إلغاء طلب القرض هذا؟"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid ""
+"Are you sure you want to create this register payment for the rest of the "
+"installments?"
+msgstr "هل أنت متأكد أنك تريد إنشاء هذا السجل للدفع لبقية الأقساط؟"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Are you sure you want to postpone the next installments?"
+msgstr "هل أنت متأكد أنك تريد تأجيل الأقساط القادمة؟"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Can only postpone payments for approved loans."
+msgstr "لا يمكن تأجيل سداد أقساط القروض المعتمدة إلا."
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Cancel"
+msgstr "يلغي"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_hr_loan_cancel_wizard_form
+msgid "Cancel Loan"
+msgstr "إلغاء القرض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__status__cancel
+msgid "Canceled"
+msgstr "تم الإلغاء"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__canceled_by
+msgid "Canceled By"
+msgstr "تم الإلغاء بواسطة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__canceled_date
+msgid "Cancellation Date"
+msgstr "تاريخ الإلغاء"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__cancel_reason
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__cancel_reason
+msgid "Cancellation Reason"
+msgstr "سبب الإلغاء"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/wizard/hr_loan_cancel_wizard.py:0
+msgid "Cancellation reason is required."
+msgstr "يجب ذكر سبب الإلغاء."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid ""
+"Cannot postpone: last installment would be on %s, which is after contract "
+"end date (%s)."
+msgstr ""
+"لا يمكن التأجيل: سيكون القسط الأخير في %s، وهو بعد تاريخ انتهاء العقد (%s)."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Cannot submit loan without installment lines."
+msgstr "لا يمكن تقديم القرض بدون خطوط التقسيط."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__cleared
+msgid "Cleared"
+msgstr "مسح"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__company_id
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__company_id
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Company"
+msgstr "شركة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.ui.menu,name:nexa_hr_loan_management.menu_loan_configration
+msgid "Configration"
+msgstr "إعدادات"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.actions.act_window,help:nexa_hr_loan_management.action_employee_loan
+msgid "Create your first employee loan request"
+msgstr "قم بإنشاء طلب قرض الموظف الأول الخاص بك"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.actions.act_window,help:nexa_hr_loan_management.action_loan_type
+msgid "Create your first loan type"
+msgstr "قم بإنشاء نوع القرض الأول الخاص بك"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__create_uid
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__create_uid
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__create_uid
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__create_uid
+msgid "Created by"
+msgstr "تم إنشاؤها بواسطة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__create_date
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__create_date
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__create_date
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__create_date
+msgid "Created on"
+msgstr "تم الإنشاء بتاريخ"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__deduction_amount
+msgid "Deduction Amount"
+msgstr "مبلغ الخصم"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Deduction Amount/Percentage must be greater than 0."
+msgstr "يجب أن يكون مبلغ الخصم/النسبة المئوية أكبر من 0"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__deduction_start_date
+msgid "Deduction Start Date"
+msgstr "تاريخ بدء الخصم"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__deduction_type
+msgid "Deduction Type"
+msgstr "نوع الخصم"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__department_id
+msgid "Department"
+msgstr "قسم"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_hr_loan_cancel_wizard_form
+msgid "Discard"
+msgstr "الغاء التغيرات"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__display_name
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__display_name
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__display_name
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__status__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__employee_id
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_search
+msgid "Employee"
+msgstr "موظف"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Employee '%s' does not have an active contract."
+msgstr "الموظف '%s' ليس لديه عقد نشط."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model,name:nexa_hr_loan_management.model_hr_employee_loan
+msgid "Employee Loan"
+msgstr "قرض الموظف"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Employee Loan Requests"
+msgstr "طلبات قروض الموظفين"
+
+#. module: nexa_hr_loan_management
+#: model:ir.actions.act_window,name:nexa_hr_loan_management.action_employee_loan
+msgid "Employee Loans"
+msgstr "قروض الموظفين"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_hr_loan_cancel_wizard_form
+msgid "Enter the reason for cancellation..."
+msgstr "أدخل سبب الإلغاء..."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__status__first_approve
+#: model:res.groups,name:nexa_hr_loan_management.group_loan_first_approve
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "First Approve"
+msgstr "الموافقة الاولي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة الخط الرائعة مثل fa-tasks"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Full Payment - Loan %s"
+msgstr "الدفع الكامل - نسبة القرض %s"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_search
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Group By"
+msgstr "المجموعة حسب"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__id
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__id
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__id
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__id
+msgid "ID"
+msgstr "بطاقة تعريف"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_exception_icon
+msgid "Icon"
+msgstr "رمز"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثناء."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديد هذا المربع، فإن الرسائل الجديدة تتطلب اهتمامك."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__message_has_error
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديد هذا المربع، فقد يكون هناك خطأ في التسليم في بعض الرسائل."
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Inactive"
+msgstr "غير نشط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__installment_number
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_loan_type__type__installment
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Installment"
+msgstr "تقسيط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__installment_ids
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Installments"
+msgstr "أقساط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_is_follower
+msgid "Is Follower"
+msgstr "هو تابع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__job_id
+msgid "Job Position"
+msgstr "المنصب الوظيفي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__journal_id
+msgid "Journal"
+msgstr "دفتر اليومية"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Journal Entries"
+msgstr "إدخالات دفتر اليومية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__move_id
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Journal Entry"
+msgstr "إدخال دفتر اليومية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__move_count
+msgid "Journal Entry Count"
+msgstr "عدد إدخالات دفتر اليومية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__write_uid
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__write_uid
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__write_uid
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__write_date
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__write_date
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__write_date
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث بتاريخ"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Last installment (%s) is after contract end date (%s)."
+msgstr "القسط الأخير (%s) هو بعد تاريخ انتهاء العقد (%s)."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_loan_type.py:0
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__account_id
+msgid "Ledger Name"
+msgstr "اسم دفتر الأستاذ"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_cancel_wizard__loan_id
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__loan_id
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_loan_type__type__loan
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Loan"
+msgstr "يُقرض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__loan_amount
+msgid "Loan Amount"
+msgstr "مبلغ القرض"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Loan Approval Required: %(name)s"
+msgstr "مطلوب موافقة القرض: %(name)s"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model,name:nexa_hr_loan_management.model_hr_loan_cancel_wizard
+msgid "Loan Cancellation Wizard"
+msgstr "معالج إلغاء القروض"
+
+#. module: nexa_hr_loan_management
+#: model:hr.salary.rule,name:nexa_hr_loan_management.hr_salary_rule_loan_deduction
+msgid "Loan Deduction"
+msgstr "خصم القرض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model,name:nexa_hr_loan_management.model_hr_loan_installment
+msgid "Loan Installment"
+msgstr "تقسيط القرض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.module.category,name:nexa_hr_loan_management.category_loan_management
+#: model:res.groups,name:nexa_hr_loan_management.group_hr_loan_management
+msgid "Loan Management"
+msgstr "إدارة القروض"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Loan Payment Postponed - %s"
+msgstr "تأجيل سداد القرض - %s"
+
+#. module: nexa_hr_loan_management
+#: model:ir.ui.menu,name:nexa_hr_loan_management.menu_employee_loan
+msgid "Loan Requests"
+msgstr "طلب سلفة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model,name:nexa_hr_loan_management.model_hr_loan_type
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__loan_type_id
+msgid "Loan Type"
+msgstr "نوع السلفة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__name
+msgid "Loan Type Name"
+msgstr "اسم نوع السلفة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.actions.act_window,name:nexa_hr_loan_management.action_loan_type
+#: model:ir.ui.menu,name:nexa_hr_loan_management.menu_loan_type
+msgid "Loan Types"
+msgstr "أنواع السلف"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid ""
+"Loan amount (%.2f) exceeds the maximum allowed limit of %.0f%% of salary.\n"
+"Salary Amount: %.2f\n"
+"Maximum Allowed Amount: %.2f"
+msgstr ""
+"مبلغ القرض (%.2f) يتجاوز الحد الأقصى المسموح به وهو %.0f%% من الراتب.\n"
+"\n"
+"مبلغ الراتب: %.2f\n"
+"الحد الأقصى المسموح به: %.2f"
+
+#. module: nexa_hr_loan_management
+#: model:ir.ui.menu,name:nexa_hr_loan_management.parent_menu_loans
+msgid "Loans"
+msgstr "السلف"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_loan_type__salary_percentage_limit
+msgid "Maximum loan amount as percentage of employee salary"
+msgstr "الحد الأقصى لمبلغ القرض كنسبة مئوية من راتب الموظف"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_ids
+msgid "Messages"
+msgstr "رسائل"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_search
+msgid "My Loans"
+msgstr "سلفي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__name
+msgid "Name"
+msgstr "اسم"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "No journal entries found for this loan."
+msgstr "لم يتم العثور على قيود دفتر اليومية لهذا القرض."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "No unpaid installments found to postpone."
+msgstr "لم يتم العثور على أي أقساط غير مدفوعة لتأجيلها."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "No unpaid installments found."
+msgstr "لم يتم العثور على أي أقساط غير مدفوعة."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__installment_count
+msgid "Number of Installments"
+msgstr "عدد الأقساط"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب اتخاذ إجراء"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model,name:nexa_hr_loan_management.model_hr_payslip
+msgid "Pay Slip"
+msgstr "إيصال الدفع "
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__payment_date
+msgid "Payment Date"
+msgstr "تاريخ الدفع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__payment_journal_id
+msgid "Payment Journal"
+msgstr "دفتر الدفع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__payment_move_id
+msgid "Payment Journal Entry"
+msgstr "إدخال دفتر يومية الدفع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_installment__payment_reference
+msgid "Payment Reference"
+msgstr "مرجع الدفع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__payment_registered
+msgid "Payment Registered"
+msgstr "تم تسجيل الدفع"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_search
+msgid "Pending Approval"
+msgstr "في انتظار الموافقة"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Please set a Payment Journal before registering payment."
+msgstr "يرجى تعيين دفتر الدفع قبل تسجيل الدفع."
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Postpone Next Payment"
+msgstr "تأجيل الدفعة التالية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__postpone_count
+msgid "Postponement Count"
+msgstr "عدد التأجيلات"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Proceed with second approval for %s"
+msgstr "المضي قدمًا بالموافقة الثانية على %s"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__project_id
+msgid "Project"
+msgstr "مشروع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__reason
+msgid "Reason"
+msgstr "سبب"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Register Payment"
+msgstr "تسجيل الدفع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: nexa_hr_loan_management
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Rest to Draft"
+msgstr "إعادة التعيين إلى المسودة"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Review submitted loan %s"
+msgstr "مراجعة السلف المقدم %s"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__salary_percentage_limit
+msgid "Salary Percentage Limit (%)"
+msgstr "حد نسبة الراتب (%)"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_loan_type.py:0
+msgid "Salary percentage limit must be greater than 0."
+msgstr "يجب أن تكون نسبة الحد الأقصى للراتب أكبر من 0."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Second Approval Required: %(name)s"
+msgstr "الموافقة الثانية مطلوبة: %(name)s"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__status__second_approve
+#: model:res.groups,name:nexa_hr_loan_management.group_loan_second_approve
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Second Approve"
+msgstr "الموافقة الثانية"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__status
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_search
+msgid "Status"
+msgstr "حالة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد انقضى\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"المخطط له: أنشطة مستقبلية."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields.selection,name:nexa_hr_loan_management.selection__hr_employee_loan__status__submit
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_employee_loan_form
+msgid "Submit"
+msgstr "يُقدِّم"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__total_unpaid_amount
+msgid "Total Unpaid Amount"
+msgstr "إجمالي المبلغ غير المدفوع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__transaction_date
+msgid "Transaction Date"
+msgstr "تاريخ المعاملة"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_loan_type__type
+#: model_terms:ir.ui.view,arch_db:nexa_hr_loan_management.view_loan_type_search
+msgid "Type"
+msgstr "يكتب"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي المسجل."
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__unpaid_amount
+msgid "Unpaid Amount"
+msgstr "المبلغ غير المدفوع"
+
+#. module: nexa_hr_loan_management
+#: model:res.groups,comment:nexa_hr_loan_management.group_hr_loan_management
+msgid ""
+"Users in this group have full access to create, read, write, and delete all "
+"loan records"
+msgstr ""
+"يتمتع المستخدمون في هذه المجموعة بإمكانية الوصول الكامل لإنشاء وقراءة "
+"وكتابة وحذف جميع سجلات القروض"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,field_description:nexa_hr_loan_management.field_hr_employee_loan__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: nexa_hr_loan_management
+#: model:ir.model.fields,help:nexa_hr_loan_management.field_hr_employee_loan__website_message_ids
+msgid "Website communication history"
+msgstr "تاريخ اتصالات الموقع"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "You do not have permission to approve at this stage."
+msgstr "ليس لديك الإذن بالموافقة في هذه المرحلة."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "You do not have permission to create payments."
+msgstr "ليس لديك الإذن لإنشاء المدفوعات."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "You do not have permission to fully approve this loan."
+msgstr "ليس لديك الإذن للموافقة الكاملة على هذا القرض."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "You do not have permission to postpone payments."
+msgstr "ليس لديك الحق في تأجيل الدفعات."
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Your Loan %(name)s Is Approved"
+msgstr ""
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/models/hr_employee_loan.py:0
+msgid "Your Loan %(name)s Is Fully Approved"
+msgstr "تمت الموافقة على قرضك %(name)s بالكامل"
+
+#. module: nexa_hr_loan_management
+#. odoo-python
+#: code:addons/nexa_hr_loan_management/wizard/hr_loan_cancel_wizard.py:0
+msgid "Your Loan %(name)s Was Canceled"
+msgstr "تم إلغاء قرضك %(name)s"

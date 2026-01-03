@@ -1,0 +1,263 @@
+<odoo>
+
+    <template id="nx_stock_card_report.internal_layout">
+        <div class="article">
+            <link
+                href="/nx_stock_card_report/static/src/css/report.css"
+                rel="stylesheet"
+            />
+            <t t-out="0" />
+        </div>
+        <div class="footer">
+            <div class="row">
+                <div class="col-6 custom_footer">
+                    <span
+                        t-out="context_timestamp(datetime.datetime.now()).strftime('%Y-%m-%d')"
+                    />
+                </div>
+                <div class="col-6 text-right custom_footer">
+                    <span class="page" />/<span class="topage" />
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="report_buttons">
+        <div class="button_row">
+            <button class="o_stock_card_reports_print btn btn-sm oe_button"><span
+                    class="fa fa-print"
+                />Print</button>
+            <button class="o_stock_card_reports_export btn btn-sm oe_button"><span
+                    class="fa fa-download"
+                />Export</button>
+        </div>
+    </template>
+
+    <template id="report_stock_card_report_html">
+        <div class="o_stock_card_reports_page">
+            <t t-call="nx_stock_card_report.report_buttons" />
+            <t t-call="nx_stock_card_report.report_stock_card_report_base" />
+        </div>
+    </template>
+
+    <template id="nx_stock_card_report.report_stock_card_report_pdf">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="nx_stock_card_report.internal_layout" t-lang="o._get_report_lang()">
+                    <t t-call="nx_stock_card_report.report_stock_card_report_base" t-lang="o._get_report_lang()" />
+                </t>
+            </t>
+        </t>
+    </template>
+
+    <template id="nx_stock_card_report.report_stock_card_report_base">
+        <t t-set="p_index" t-value="0"/>
+        <t t-set="report_lang" t-value="o._get_report_lang()"/>
+        <t t-foreach="o.product_ids" t-as="product">
+            <t t-if="p_index != 0">
+                <div style="page-break-before: always;" />
+            </t>
+            <t t-set="p_index" t-value="p_index + 1"/>
+            <div class="page" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                <div class="row">
+                    <!-- Company Header per page -->
+                    <div class="company_header" style="text-align: center; margin-bottom: 10px;" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                        <h2 t-out="o.env.company.name" style="margin: 0; font-size: 18px; font-weight: bold;" />
+                        <div t-out="o.env.company.street or ''" style="font-size: 12px; margin-top: 5px;" />
+                        <div t-out="o.env.company.city or ''" style="font-size: 12px;" />
+                        <div t-out="o.env.company.phone or ''" style="font-size: 12px;" />
+                    </div>
+                </div>
+
+
+                <h4 class="mt0" style="text-align: center; margin: 4px 0 8px 0; font-size: 16px; font-weight: bold; display: block;" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                        Stock Card - <t t-out="product.name" />
+                </h4>
+                <!-- Display filters only once -->
+                <t t-call="nx_stock_card_report.report_stock_card_report_filters" />
+                
+                <t t-foreach="o.location_ids" t-as="loc">
+                    <t t-set="child_locations" t-value="o.env['stock.location'].search([('id','child_of',[loc.id])])" />
+                    <!-- Display stock card table -->
+                    <div class="act_as_table data_table mt4" style="width: 100%;">
+                        <!-- Display header line-->
+                        <t t-call="nx_stock_card_report.report_stock_card_lines_header" />
+                        <!-- Display initial lines -->
+                        <t
+                            t-set="initial"
+                            t-value="o._get_initial(o.results.filtered(lambda l: l.product_id == product and l.is_initial and (l.location_id in child_locations or l.location_dest_id in child_locations)))"
+                        />
+                        <div class="act_as_row lines" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                                <t t-out="loc.complete_name" />
+                            </div>
+                            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                                Initial
+                            </div>
+                            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')" />
+                            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')" />
+                            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" />
+                            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" />
+                            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" />
+                            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                                <t t-out="('{0:,.2f}'.format(initial) if abs(initial) >= 1 else '{0:,.3f}'.format(initial))" />
+                            </div>
+                            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" />
+                            <t t-if="o.show_purchase_price"><div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" /></t>
+                            <t t-if="o.show_sale_price"><div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" /></t>
+                        </div>
+                        <!-- Display each lines -->
+                        <t t-set="product_balance" t-value="initial" />
+                        <t t-set="total_in" t-value="0" />
+                        <t t-set="total_out" t-value="0" />
+                        <t t-set="total_value" t-value="0" />
+                        <t t-set="total_qty_moved" t-value="0" />
+                        <t t-set="weighted_cost_sum" t-value="0" />
+                        <t
+                            t-foreach="o.results.filtered(lambda l: l.product_id == product and not l.is_initial and (l.location_id in child_locations or l.location_dest_id in child_locations))"
+                            t-as="product_line"
+                        >
+                            <t
+                                t-set="product_balance"
+                                t-value="product_balance + product_line.product_in - product_line.product_out"
+                            />
+                            <t t-set="total_in" t-value="total_in + product_line.product_in" />
+                            <t t-set="total_out" t-value="total_out + product_line.product_out" />
+                            <t t-set="line_value" t-value="product_balance * product_line.move_cost" />
+                            <t t-set="total_value" t-value="total_value + line_value" />
+                            <t t-set="moved_qty" t-value="product_line.product_in + product_line.product_out" />
+                            <t t-set="total_qty_moved" t-value="total_qty_moved + moved_qty" />
+                            <t t-set="weighted_cost_sum" t-value="weighted_cost_sum + (product_line.move_cost * moved_qty)" />
+                            <t t-set="location_cell" t-value="''" />
+                            <t t-call="nx_stock_card_report.report_stock_card_lines" />
+                        </t>
+                        
+                        <!-- Totals row (only if there are transaction lines) -->
+                        <t t-if="o.results.filtered(lambda l: l.product_id == product and not l.is_initial and (l.location_id in child_locations or l.location_dest_id in child_locations))">
+                            <t t-set="avg_cost" t-value="(total_qty_moved and (weighted_cost_sum / total_qty_moved)) or 0.0" />
+                            <div class="act_as_row lines" style="font-weight: bold; background-color: #E6E6FA;" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                                <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                                    Total
+                                </div>
+                                <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')" />
+                                <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')" />
+                                <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')" />
+                                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                                    <t t-out="('{0:,.2f}'.format(avg_cost) if abs(avg_cost) >= 1 else '{0:,.3f}'.format(avg_cost))" />
+                                </div>
+                                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                                    <t t-out="('{0:,.2f}'.format(total_in) if abs(total_in) >= 1 else '{0:,.3f}'.format(total_in))" />
+                                </div>
+                                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                                    <t t-out="('{0:,.2f}'.format(total_out) if abs(total_out) >= 1 else '{0:,.3f}'.format(total_out))" />
+                                </div>
+                                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                                    <t t-out="('{0:,.2f}'.format(product_balance) if abs(product_balance) >= 1 else '{0:,.3f}'.format(product_balance))" />
+                                </div>
+                                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                                    <t t-out="('{0:,.2f}'.format(total_value) if abs(total_value) >= 1 else '{0:,.3f}'.format(total_value))" />
+                                </div>
+                                <t t-if="o.show_purchase_price"><div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" /></t>
+                                <t t-if="o.show_sale_price"><div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')" /></t>
+                            </div>
+                        </t>
+                    </div>
+                    
+                    <!-- Separator line between locations -->
+                    <div style="height: 10px; background-color: #D3D3D3; margin: 10px 0;"></div>
+                </t>
+            </div>
+        </t>
+    </template>
+
+    <template id="nx_stock_card_report.report_stock_card_report_filters">
+        <t t-set="report_lang" t-value="o._get_report_lang()"/>
+        <div class="act_as_table data_table" style="width: 100%;" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+            <div class="act_as_row labels" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Date From</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Date To</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Locations</div>
+            </div>
+            <div class="act_as_row" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">
+                    <span t-field="o.date_from" />
+                </div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">
+                    <span t-field="o.date_to" />
+                </div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">
+                    <t t-set="location_names" t-value="o.location_ids.mapped('complete_name')" />
+                    <t t-out="', '.join(location_names)" />
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="nx_stock_card_report.report_stock_card_lines_header">
+        <t t-set="report_lang" t-value="o._get_report_lang()"/>
+        <div class="act_as_thead" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+            <div class="act_as_row labels" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Location</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Date</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Reference</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Source</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Cost</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">In</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Out</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Balance</div>
+                <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Value</div>
+                <t t-if="o.show_purchase_price">
+                    <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Purchase Price</div>
+                </t>
+                <t t-if="o.show_sale_price">
+                    <div class="act_as_cell" t-att-class="'act_as_cell ' + ('text-right' if report_lang.startswith('ar') else '')">Sales Price</div>
+                </t>
+            </div>
+        </div>
+    </template>
+
+    <template id="nx_stock_card_report.report_stock_card_lines">
+        <t t-set="report_lang" t-value="o._get_report_lang()"/>
+        <div class="act_as_row lines" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                <t t-out="location_cell or ''" />
+            </div>
+            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                <t t-out="product_line.date.strftime('%Y-%m-%d')" />
+            </div>
+            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                <t t-out="product_line.reference" />
+            </div>
+            <div class="act_as_cell left" t-att-class="'act_as_cell ' + ('right' if report_lang.startswith('ar') else 'left')">
+                <t t-out="product_line.picking_id.origin or ''" />
+            </div>
+            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                <t t-out="('{0:,.2f}'.format(product_line.move_cost) if abs(product_line.move_cost) >= 1 else '{0:,.3f}'.format(product_line.move_cost))" />
+            </div>
+            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                <t t-out="('{0:,.2f}'.format(product_line.product_in) if abs(product_line.product_in) >= 1 else '{0:,.3f}'.format(product_line.product_in))" />
+            </div>
+            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                <t t-out="('{0:,.2f}'.format(product_line.product_out) if abs(product_line.product_out) >= 1 else '{0:,.3f}'.format(product_line.product_out))" />
+            </div>
+            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                <t t-out="('{0:,.2f}'.format(product_balance) if abs(product_balance) >= 1 else '{0:,.3f}'.format(product_balance))" />
+            </div>
+            <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                <t t-set="line_value" t-value="product_balance * product_line.move_cost" />
+                <t t-out="('{0:,.2f}'.format(line_value) if abs(line_value) >= 1 else '{0:,.3f}'.format(line_value))" />
+            </div>
+            <t t-if="o.show_purchase_price">
+                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                    <t t-out="'{0:,.3f}'.format(product.standard_price)" />
+                </div>
+            </t>
+            <t t-if="o.show_sale_price">
+                <div class="act_as_cell right" t-att-class="'act_as_cell ' + ('left' if report_lang.startswith('ar') else 'right')">
+                    <t t-out="'{0:,.3f}'.format(product.lst_price)" />
+                </div>
+            </t>
+        </div>
+   </template>
+
+</odoo>

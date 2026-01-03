@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Project Form View Extension - Show Assigned Employees -->
+    <record id="view_project_form_employee_ids" model="ir.ui.view">
+        <field name="name">project.project.form.employee_ids</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+            <!-- Add an Employees group after the first main group in the sheet -->
+            <xpath expr="//sheet/group" position="after">
+                <group string="Employees">
+                    <field name="employee_ids">
+                        <list editable="bottom">
+                            <field name="name" widget="link_to_record"/>
+                        </list>
+                    </field>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>
+
+

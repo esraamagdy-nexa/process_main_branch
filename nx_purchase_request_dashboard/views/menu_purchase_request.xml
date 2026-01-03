@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="purchase_request_type_dashboard_action" model="ir.actions.act_window">
+        <field name="name">Purchase Request Dashboard</field>
+        <field name="res_model">purchase.request.type</field>
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+
+    <menuitem id="purchase_request_dashboard_menu_pr" name="Purchase Request Dashboard"
+              parent="purchase_request.parent_menu_purchase_request"
+              action="purchase_request_type_dashboard_action" sequence="0"/>
+
+    <menuitem id="purchase_order_dashboard_submenu"
+              name="Purchase Orders Dashboard"
+              parent="purchase_order_type_dashboard.purchase_order_dashboard_menu"
+              action="purchase_order_type_dashboard.purchase_order_type_dashboard_action"
+              sequence="1"/>
+
+    <menuitem id="purchase_request_dashboard_menu" name="Purchase Request Dashboard"
+              parent="purchase_order_type_dashboard.purchase_order_dashboard_menu"
+              action="purchase_request_type_dashboard_action" sequence="2"/>
+
+</odoo>

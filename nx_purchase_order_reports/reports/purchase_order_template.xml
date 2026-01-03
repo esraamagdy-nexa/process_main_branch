@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="purchase_order_report_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <t t-if="o.dest_address_id">
+                        <t t-set="information_block">
+                            <strong class="d-block mt-3">عنوان الشحن</strong>
+                            <div t-if="o.dest_address_id">
+                                <div t-field="o.dest_address_id"
+                                     t-options='{"widget": "contact", "fields": ["address", "name", "phone"], "no_marker": True, "phone_icons": True}'
+                                     name="purchase_shipping_address"/>
+                            </div>
+                        </t>
+                    </t>
+                    <t t-set="address">
+                        <div class="mb-3" dir="rtl">
+                            <strong>المورد:</strong>
+                            <span t-field="o.partner_id.name" class="fw-bold"/>
+                            <div class="mt-1">
+                                <strong>العنوان:</strong>
+                                <span t-field="o.partner_id"
+                                      t-options='{"widget": "contact", "fields": ["address"], "no_marker": True}'/>
+                            </div>
+                            <div t-if="o.partner_id.phone" class="mt-1">
+                                <strong>التلفون:</strong>
+                                <span t-field="o.partner_id.phone"/>
+                            </div>
+                            <div t-if="o.partner_id.vat" class="mt-1">
+                                <strong>الرقم الضريبي:</strong>
+                                <span t-field="o.partner_id.vat"/>
+                            </div>
+                        </div>
+                    </t>
+                    <div class="page" dir="rtl">
+                        <div class="oe_structure"/>
+
+                        <div class="mt-4">
+                            <h3>
+                                <t t-if="o.state in ['draft', 'sent', 'to approve']">رقم طلب عرض أسعار #
+                                    <span t-field="o.name"/>
+                                </t>
+                                <t t-if="o.state in ['purchase', 'done']">رقم أمر شراء #
+                                    <span t-field="o.name"/>
+                                </t>
+                                <t t-if="o.state == 'cancel'">رقم أمر شراء ملغي #
+                                    <span t-field="o.name"/>
+                                </t>
+                            </h3>
+                        </div>
+
+
+                        <div id="informations" class="row mb-4">
+                            <div t-if="o.user_id" class="col">
+                                <strong>المشتري</strong>
+                                <div t-field="o.user_id"/>
+                            </div>
+                            <div t-if="o.project_id" class="col">
+                                <strong>المشروع</strong>
+                                <div t-field="o.project_id.name"/>
+                            </div>
+                            <div t-if="o.project_id.phone" class="col">
+                                <strong>رقم هاتف المشروع</strong>
+                                <div t-field="o.project_id.phone"/>
+                            </div>
+                            <div t-if="o.partner_ref" class="col">
+                                <strong>مرجع الطلب الخاص بكم</strong>
+                                <div t-field="o.partner_ref"/>
+                            </div>
+                            <div t-if="o.state in ['purchase','done'] and o.date_approve" class="col-3 bm-2">
+                                <strong>تاريخ الطلب:</strong>
+                                <p t-field="o.date_approve" t-options="{'date_only': 'true'}" class="m-0"/>
+                            </div>
+                            <div t-elif="o.date_order" class="col-2 bm-2">
+                                <strong>التاريخ النهائي للطلب:</strong>
+                                <p t-field="o.date_order" t-options="{'date_only': 'true'}" class="m-0"/>
+                            </div>
+                            <div t-if="o.date_planned" class="col-2 bm-2">
+                                <strong>تاريخ الوصول المتوقع:</strong>
+                                <p t-field="o.date_planned" t-options="{'date_only': 'true'}" class="m-0"/>
+                            </div>
+                        </div>
+
+                        <table class="o_has_total_table table o_main_table table-borderless" dir="rtl">
+                            <thead style="display: table-row-group; background-color: white !important;">
+                                <tr>
+                                    <!--                                    <th name="th_serial_number">-->
+                                    <!--                                        <strong>الرقم</strong>-->
+                                    <!--                                    </th>-->
+                                    <th name="th_description" class="text-end">
+                                        <strong>الوصف</strong>
+                                    </th>
+                                    <th name="th_quantity" class="text-end">
+                                        <strong>الكمية</strong>
+                                    </th>
+                                    <th name="th_price_unit" class="text-end">
+                                        <strong>سعر الوحدة</strong>
+                                    </th>
+                                    <th name="th_discount" class="text-end">
+                                        <strong>خصم</strong>
+                                    </th>
+                                    <th name="th_taxes" class="text-end">
+                                        <strong>الضرائب</strong>
+                                    </th>
+                                    <th name="th_subtotal" class="text-end">
+                                        <strong>المبلغ</strong>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-set="current_subtotal" t-value="0"/>
+                                <t t-foreach="o.order_line" t-as="line">
+                                    <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
+
+                                    <tr style="background-color: white !important;"
+                                        t-att-class="'fw-bold o_line_section' if line.display_type == 'line_section' else 'fst-italic o_line_note' if line.display_type == 'line_note' else ''">
+                                        <t t-if="not line.display_type">
+                                            <!--                                            <td style="background-color: white !important;" class="text-center">-->
+                                            <!--                                                <span t-field="line.serial_number"/>-->
+                                            <!--                                            </td>-->
+                                            <td style="background-color: white !important;" id="product"
+                                                class="text-end">
+                                                <span t-field="line.name"/>
+                                            </td>
+                                            <td style="background-color: white !important;" class="text-end">
+                                                <span t-field="line.product_qty"/>
+                                                <span t-field="line.product_uom.name" groups="uom.group_uom"/>
+                                                <span t-if="line.product_packaging_id">
+                                                    (
+                                                    <span t-field="line.product_packaging_qty"
+                                                          t-options='{"widget": "integer"}'/>
+                                                    <span t-field="line.product_packaging_id"/>)
+                                                </span>
+                                            </td>
+                                            <td style="background-color: white !important;" class="text-end">
+                                                <span t-field="line.price_unit"/>
+                                            </td>
+                                            <td style="background-color: white !important;" class="text-end">
+                                                <span class="text-align-bottom"><span t-field="line.discount"/>%
+                                                </span>
+                                            </td>
+                                            <td style="background-color: white !important;" class="text-end">
+                                                <span t-out="', '.join([(tax.invoice_label or tax.name) for tax in line.taxes_id])"/>
+                                            </td>
+                                            <td style="background-color: white !important;" class="text-end">
+                                                <span t-field="line.price_subtotal"
+                                                      t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                            </td>
+                                        </t>
+                                        <t t-if="line.display_type == 'line_section'">
+                                            <td colspan="99" id="section">
+                                                <span t-field="line.name"/>
+                                            </td>
+                                            <t t-set="current_section" t-value="line"/>
+                                            <t t-set="current_subtotal" t-value="0"/>
+                                        </t>
+                                        <t t-if="line.display_type == 'line_note'">
+                                            <td colspan="99" id="note">
+                                                <span t-field="line.name"/>
+                                            </td>
+                                        </t>
+                                    </tr>
+                                    <t t-if="current_section and (line_last or o.order_line[line_index+1].display_type == 'line_section')">
+                                        <tr class="is-subtotal text-end">
+                                            <td colspan="99" id="subtotal">
+                                                <strong class="mr16">المجموع الفرعي</strong>
+                                                <span
+                                                        t-out="current_subtotal"
+                                                        t-options='{"widget": "monetary", "display_currency": o.currency_id}'
+                                                />
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </tbody>
+                        </table>
+
+
+                        <div id="total" class="row justify-content-end mt-n3">
+                            <div class="col-4">
+                                <table class="o_total_table table table-borderless">
+                                    <tr class="border-black o_subtotal">
+                                        <td>
+                                            <strong>المبلغ غير خاضع للضريبة</strong>
+                                        </td>
+                                        <td class="text-end">
+                                            <span t-field="o.amount_untaxed"
+                                                  t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                        </td>
+                                    </tr>
+                                    <tr t-if="o.amount_tax" class="border-black o_total">
+                                        <td>
+                                            <strong>الضرائب</strong>
+                                        </td>
+                                        <td class="text-end">
+                                            <span t-field="o.amount_tax"
+                                                  t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-black o_total">
+                                        <td>
+                                            <strong>المجموع</strong>
+                                        </td>
+                                        <td class="text-end">
+                                            <span t-field="o.amount_total"
+                                                  t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <p t-field="o.notes" class="mt-4"/>
+                        <div class="oe_structure"/>
+
+                        <strong>شروط الدفع:</strong>
+                        <span t-field="o.payment_term_id" class="mt-4"></span>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

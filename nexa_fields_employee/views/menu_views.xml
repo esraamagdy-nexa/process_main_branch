@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Employee Sponsor Menu -->
+        <menuitem id="menu_employee_sponsor_config"
+                  name="Employee Sponsor"
+                  parent="hr.menu_human_resources_configuration"
+                  action="action_employee_sponsor"
+                  sequence="100"/>
+        
+        <!-- Profession Work Permit Menu -->
+        <menuitem id="menu_profession_work_permit_config"
+                  name="Profession - Work Permit"
+                  parent="hr.menu_human_resources_configuration"
+                  action="action_profession_work_permit"
+                  sequence="101"/>
+    </data>
+</odoo>

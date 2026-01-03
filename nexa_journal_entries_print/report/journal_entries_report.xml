@@ -1,0 +1,14 @@
+<odoo>
+
+    <record id="action_journal_entries_report" model="ir.actions.report">
+        <field name="name">Print Journal Entry</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nexa_journal_entries_print.report_journal_entries_template</field>
+        <field name="report_file">nexa_journal_entries_print.report_journal_entries_template</field>
+        <field name="print_report_name">(object._get_report_journal_entries())</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_type">report</field>
+    </record>
+
+</odoo>

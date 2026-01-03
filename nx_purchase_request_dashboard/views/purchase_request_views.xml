@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <record id="action_purchase_request_dashboard" model="ir.actions.act_window">
+        <field name="name">Purchase Requests</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id}
+        </field>
+        <field name="domain">[('request_type', '=', active_id)]</field>
+    </record>
+
+    <record id="action_purchase_request_draft_dashboard" model="ir.actions.act_window">
+        <field name="name">Draft Purchase Requests</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id, 'search_default_draft': 1}
+        </field>
+        <field name="domain">[('request_type', '=', active_id), ('state', '=', 'draft')]</field>
+    </record>
+
+    <record id="action_purchase_request_to_approve_dashboard" model="ir.actions.act_window">
+        <field name="name">Purchase Requests To Approve</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id, 'search_default_to_approve': 1}
+        </field>
+        <field name="domain">[('request_type', '=', active_id), ('state', '=', 'to_approve')]</field>
+    </record>
+
+    <record id="action_purchase_request_approved_dashboard" model="ir.actions.act_window">
+        <field name="name">Approved Purchase Requests</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id, 'search_default_approved': 1}
+        </field>
+        <field name="domain">[('request_type', '=', active_id), ('state', '=', 'approved')]</field>
+    </record>
+
+    <record id="action_purchase_request_in_progress_dashboard" model="ir.actions.act_window">
+        <field name="name">Purchase Requests In Progress</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id, 'search_default_in_progress': 1}
+        </field>
+        <field name="domain">[('request_type', '=', active_id), ('state', '=', 'in_progress')]</field>
+    </record>
+
+    <record id="action_purchase_request_done_dashboard" model="ir.actions.act_window">
+        <field name="name">Completed Purchase Requests</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id, 'search_default_done': 1}
+        </field>
+        <field name="domain">[('request_type', '=', active_id), ('state', '=', 'done')]</field>
+    </record>
+
+    <record id="action_purchase_request_rejected_dashboard" model="ir.actions.act_window">
+        <field name="name">Rejected Purchase Requests</field>
+        <field name="res_model">purchase.request</field>
+        <field name="view_mode">list,kanban,form,activity</field>
+        <field name="view_id" ref="purchase_request.view_purchase_request_tree"/>
+        <field name="search_view_id" ref="purchase_request.view_purchase_request_search"/>
+        <field name="context">
+            {'default_request_type': active_id, 'search_default_rejected': 1}
+        </field>
+        <field name="domain">[('request_type', '=', active_id), ('state', '=', 'rejected')]</field>
+    </record>
+
+</odoo>

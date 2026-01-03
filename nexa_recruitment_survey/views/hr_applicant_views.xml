@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- HR Applicant Form View -->
+        <record id="view_hr_applicant_form_inherit_survey" model="ir.ui.view">
+            <field name="name">hr.applicant.form.inherit.survey</field>
+            <field name="model">hr.applicant</field>
+            <field name="inherit_id" ref="hr_recruitment.hr_applicant_view_form"/>
+            <field name="arch" type="xml">
+                <!-- Add hidden field to load recruitment_survey_id in context -->
+                <xpath expr="//field[@name='stage_id']" position="after">
+                    <field name="stage_survey_id" invisible="1"/>
+                </xpath>
+                
+                <!-- Add smart button for interviews -->
+                <xpath expr="//div[@name='button_box']" position="inside">
+                    <button name="action_view_stage_survey" 
+                            type="object" 
+                            class="oe_stat_button" 
+                            icon="fa-clipboard"
+                            string="Interview Results">
+                        <field name="completed_surveys_count" widget="statinfo" string="Completed Surveys"/>
+                    </button>
+                    <button name="action_start_stage_survey" 
+                            type="object" 
+                            class="oe_stat_button" 
+                            icon="fa-play"
+                            string="Start Survey"
+                            invisible="not stage_survey_id"/>
+                    <!-- <button name="action_view_all_surveys" 
+                            type="object" 
+                            class="oe_stat_button" 
+                            icon="fa-search"
+                            string="All Surveys"
+                            invisible="not stage_survey_id"/> -->
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

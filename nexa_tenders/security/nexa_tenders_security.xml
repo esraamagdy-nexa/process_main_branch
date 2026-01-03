@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    
+    <!-- Security Category -->
+    <record id="module_category_nexa_tenders" model="ir.module.category">
+        <field name="name">Nexa Tenders</field>
+        <field name="description">Manage tender approval stages and access rights</field>
+        <field name="sequence">20</field>
+    </record>
+    
+    <!-- Security Groups for Stage Approvals -->
+    <record id="group_nexa_tender_estimation_approver" model="res.groups">
+        <field name="name">Tender Estimation Approver</field>
+        <field name="category_id" ref="module_category_nexa_tenders"/>
+        <field name="comment">Users with this group can approve tenders moving from Draft to Estimation stage.</field>
+    </record>
+
+    <record id="group_nexa_tender_review_approver" model="res.groups">
+        <field name="name">Tender Review Approver</field>
+        <field name="category_id" ref="module_category_nexa_tenders"/>
+        <field name="comment">Users with this group can approve tenders moving from Estimation to Review stage.</field>
+    </record>
+
+    <record id="group_nexa_tender_confirmation_approver" model="res.groups">
+        <field name="name">Tender Confirmation Approver</field>
+        <field name="category_id" ref="module_category_nexa_tenders"/>
+        <field name="comment">Users with this group can approve tenders moving from Review to Confirmed stage.</field>
+    </record>
+
+</odoo>
+

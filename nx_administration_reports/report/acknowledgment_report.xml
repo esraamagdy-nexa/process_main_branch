@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="acknowledgment_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; direction: rtl; text-align: right;">
+                        <div class="row">
+                            <div class="col-6" style="text-align: right;">
+                                <span>التاريخ :</span>
+                                <span>
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </span>
+                            </div>
+                            <div class="col-6" style="text-align: left;">
+                                <span>Date :</span>
+                                <span>
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center; margin: 40px 0;">
+                            <h2>إقرار</h2>
+                        </div>
+
+
+                        <div class="row">
+                            <div class="col-3">أنا الموقع أدناه</div>
+                            <div class="col-4">
+                                <t t-esc="o.employee_id.name"/>
+                            </div>
+                            <div class="col-2">الجنسية</div>
+                            <div class="col-3">
+                                <t t-esc="o.employee_id.country_id.name"/>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-3">رقم الجواز</div>
+                            <div class="col-4">
+                                <t t-esc="o.employee_id.identification_id"/>
+                            </div>
+                            <div class="col-2">المهنة</div>
+                            <div class="col-3">
+                                <t t-esc="o.job_id.name"/>
+                            </div>
+                        </div>
+
+
+                        <div style="padding: 30px 0;">
+                            <p style="padding: 20px 30px;">أقر وأعترف بأن الشركة قبلت بمنحي الإقامة دون أي مقابل مالي أو
+                                وعد بذلك .
+                            </p>
+
+                            <p style="padding: 0 60px;">ومستعد للعمل بنفس الشركة لحين إنتهاء مدة الإقامة الممنوحة
+                                لي
+                                وبنفس شروط عقد العمل .
+                            </p>
+
+                            <p style="padding: 0 60px;">وأتعهد بعدم العمل لدى الغير لأي سبب كان بدون موافقة الشركة
+                                .
+                            </p>
+
+                            <p style="padding: 0 60px;">وفي حالة مخالفتي لهذا التعهد يحق للشركة إلغاء إقامتي فوراً
+                                وترحيلي على نفقتي الخاصة دون أي إنذار أو اللجوء للقضاء .
+                            </p>
+
+                            <p style="padding: 0 60px;">وأعترف أنه ليس لي أي شكوى ضد الشركة أو من يمثلها في أي من
+                                إدارات العمل بوزارة الشئون أو أي وزارة أخرى .
+                            </p>
+                        </div>
+
+                        <div class="row" style="margin-top: 60px">
+                            <div class="col-2">
+                            </div>
+                            <div class="col-4">
+                                البصمة
+                            </div>
+                            <div class="col-4">
+                                توقيع المقر بما فيه
+                            </div>
+                            <div class="col-2">
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

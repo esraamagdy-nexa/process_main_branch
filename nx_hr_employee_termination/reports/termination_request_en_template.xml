@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="termination_request_en_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <div class="text-center mb-4">
+                            <h2>Employee Termination Report</h2>
+                            <h4 class="text-muted">
+                                <span t-field="o.name"/>
+                            </h4>
+                        </div>
+
+                        <div class="row mt-4">
+                            <div class="col-6">
+                                <strong>Employee:</strong>
+                                <span t-field="o.employee_id"/>
+                            </div>
+                            <div class="col-6">
+                                <strong>Department:</strong>
+                                <span t-field="o.department_id"/>
+                            </div>
+                        </div>
+                        <div class="row mt-2">
+                            <div class="col-6">
+                                <strong>Last Working Date:</strong>
+                                <span t-field="o.last_working_date"/>
+                            </div>
+                            <div class="col-6">
+                                <strong>Reason:</strong>
+                                <span t-field="o.termination_type_id.name"/>
+                            </div>
+                        </div>
+
+                        <div class="row mt-4 mb-3">
+                            <div class="col-12">
+                                <h4 class="pb-2">Service Details</h4>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6">
+                                <strong>Service Period:</strong>
+                                <span t-field="o.service_years_display"/>
+                            </div>
+                            <div class="col-6">
+                                <strong>Monthly Wage:</strong>
+                                <span t-field="o.basic_salary"
+                                      t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                            </div>
+                        </div>
+
+                        <div class="row mt-4 mb-3">
+                            <div class="col-12">
+                                <h4 class="pb-2">Settlement Calculation</h4>
+                            </div>
+                        </div>
+
+                        <table class="table table-sm">
+                            <tr>
+                                <td style="width: 60%;">End of Service (EOS)</td>
+                                <td class="text-end">
+                                    <span t-field="o.eos_amount"
+                                          t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Last Month Salary</td>
+                                <td class="text-end">
+                                    <span t-field="o.last_month_salary"
+                                          t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    Unused Leave
+                                    (<span t-field="o.unused_leave_days" t-options='{"precision": 1}'/> days)
+                                </td>
+                                <td class="text-end">
+                                    <span t-field="o.unused_leave_amount"
+                                          t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                </td>
+                            </tr>
+                            <tr t-if="o.other_allowances > 0">
+                                <td>Other Allowances</td>
+                                <td class="text-end">
+                                    <span t-field="o.other_allowances"
+                                          t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                </td>
+                            </tr>
+                            <tr t-if="o.other_deductions > 0">
+                                <td>Deductions</td>
+                                <td class="text-end">
+                                    (<span t-field="o.other_deductions"
+                                           t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>')
+                                </td>
+                            </tr>
+                            <tr class="border-top" style="background-color: #f8f9fa;">
+                                <td>
+                                    <strong>TOTAL SETTLEMENT</strong>
+                                </td>
+                                <td class="text-end">
+                                    <strong>
+                                        <span t-field="o.total_settlement"
+                                              t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                    </strong>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <div class="row" t-if="o.notes">
+                            <div class="col-12">
+                                <strong>Notes:</strong>
+                                <p style="white-space: pre-wrap;">
+                                    <span t-field="o.notes"/>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="row pt-4">
+                            <div class="col-6 text-center">
+                                <div class="pt-2 mt-5">
+                                    <strong>Employee Signature</strong>
+                                </div>
+                            </div>
+                            <div class="col-6 text-center">
+                                <div class="pt-2 mt-5">
+                                    <strong>HR Manager</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

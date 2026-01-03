@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Custom portal card for time off -->
+    <template id="portal_card_timeoff" name="Portal Card Time Off">
+        <div class="col-lg-6 col-xl-4 o_portal_my_doc_container">
+            <a href="/my/time_off" class="o_portal_my_card d-block text-decoration-none">
+                <div class="card h-100">
+                    <div class="card-body d-flex align-items-center gap-3">
+                        <i class="fa fa-calendar fa-2x text-muted"/>
+                        <div class="flex-grow-1">
+                            <h5 class="card-title mb-1">
+                                <t t-esc="time_off_title"/>
+                            </h5>
+                            <p class="card-text text-muted small mb-0">
+                                <t t-esc="time_off_text"/>
+                            </p>
+                        </div>
+                        <span t-if="time_off_count" class="badge rounded-pill bg-primary">
+                            <t t-esc="time_off_count"/>
+                        </span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </template>
+
+    <!-- Add time off requests menu item to portal home page -->
+    <template id="portal_my_timeoff_menu" name="Portal Home: Time Off Menu"
+              inherit_id="nexa_self_service_base.portal_my_hr_home">
+        <xpath expr="//div[hasclass('o_portal_category')]" position="inside">
+            <t t-if="request.env.user.portal_employee_id">
+                <t t-call="nexa_ss_portal_timeoff.portal_card_timeoff">
+                    <t t-set="title" t-value="time_off_title"/>
+                    <t t-set="text" t-value="time_off_text"/>
+                    <t t-set="url" t-value="'/my/time_off'"/>
+                </t>
+            </t>
+        </xpath>
+    </template>
+    
+    <!-- Display list of employee time off requests -->
+    <template id="portal_my_timeoff_list" name="Portal: My Time Off Requests">
+        <t t-call="portal.portal_layout">
+            <div class="container">
+                <h2>My Time Off Requests</h2>
+
+                <t t-if="portal_time_off_success">
+                    <div class="alert alert-success alert-dismissible fade show" role="alert">
+                        <i class="fa fa-check-circle me-2"/>
+                        <t t-esc="portal_time_off_success"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <t t-if="portal_time_off_error">
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        <i class="fa fa-exclamation-circle me-2"/>
+                        <t t-esc="portal_time_off_error"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <div class="o_portal_my_requests">
+                    <p>
+                        <a class="btn btn-primary" href="/my/time_off/new">
+                            <i class="fa fa-plus"/>
+                            New Time Off Request
+                        </a>
+                    </p>
+                    <table class="table table-hover o_portal_table">
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Start Date</th>
+                                <th>End Date</th>
+                                <th>Duration</th>
+                                <th>Status</th>
+                                <th style="width: 50px;"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="leaves" t-as="leave" style="cursor: pointer;"
+                                t-att-onclick="'window.location.href=\'/my/time_off/%d\'' % leave.id">
+                                <td t-esc="leave.holiday_status_id.name"/>
+                                <td t-esc="leave.request_date_from and leave.request_date_from.strftime('%Y-%m-%d') or ''"/>
+                                <td t-esc="leave.request_date_to and leave.request_date_to.strftime('%Y-%m-%d') or ''"/>
+                                <td>
+                                    <t t-if="leave.number_of_days">
+                                        <t t-esc="'%.1f' % leave.number_of_days"/>
+                                        Days
+                                    </t>
+                                </td>
+                                <td>
+                                    <t t-if="leave.state == 'confirm'">
+                                        <span class="badge bg-info">
+                                            <t t-esc="dict(leave.fields_get(allfields=['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                    <t t-elif="leave.state == 'validate'">
+                                        <span class="badge bg-success">
+                                            <t t-esc="dict(leave.fields_get(allfields=['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                    <t t-elif="leave.state == 'refuse'">
+                                        <span class="badge bg-danger">
+                                            <t t-esc="dict(leave.fields_get(allfields=['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                    <t t-else="">
+                                        <span class="badge bg-secondary">
+                                            <t t-esc="dict(leave.fields_get(allfields=['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                </td>
+                                <td class="text-center" onclick="event.stopPropagation();">
+                                    <t t-if="leave.state == 'confirm'">
+                                        <form t-att-action="'/my/time_off/%d/delete' % leave.id" method="post"
+                                              onsubmit="return confirm('Are you sure you want to delete this time off request?');"
+                                              style="display: inline;">
+                                            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                                            <button type="submit" class="btn btn-link text-danger p-0" title="Delete">
+                                                <i class="fa fa-trash fa-lg"/>
+                                            </button>
+                                        </form>
+                                    </t>
+                                </td>
+                            </tr>
+                            <tr t-if="not leaves">
+                                <td colspan="6">No time off requests yet.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div t-if="pager and pager.get('page_count', 0) &gt; 1" class="o_portal_pager text-center">
+                        <t t-call="website.pager"/>
+                    </div>
+
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <!-- Form to create new time off request -->
+    <template id="portal_my_timeoff_form" name="Portal: New Time Off Request">
+        <t t-call="portal.portal_layout">
+            <div class="container">
+                <h2>New Time Off Request</h2>
+
+                <t t-if="portal_time_off_error">
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        <i class="fa fa-exclamation-circle me-2"/>
+                        <strong>Error:</strong>
+                        <t t-esc="portal_time_off_error"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <t t-set="record" t-value="False"/>
+                <t t-set="selection"
+                   t-value="request.env['hr.leave'].fields_get(allfields=['state'])['state']['selection']"/>
+                <t t-set="current_state"
+                   t-value="(record and record.state) or request.env['hr.leave']._fields['state'].default"/>
+                <t t-set="last_key"
+                   t-value="selection and selection[-1][0]"/>
+
+                <div class="mb-4">
+                    <t t-foreach="selection" t-as="st">
+                        <span class="badge"
+                              t-att-class="(current_state == st[0] and 'bg-info text-muted font-weight-bold') or 'text-muted'">
+                            <t t-esc="st[1]"/>
+                        </span>
+                        <i t-if="st[0] != last_key" class="fa fa-arrow-right mx-2 text-muted"/>
+                    </t>
+                </div>
+
+                <form action="/my/time_off/submit" method="post" class="form-horizontal">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="col-form-label" for="leave_type">Time Off Type:</label>
+                                        <select name="leave_type_id" id="leave_type" required="required"
+                                                class="form-control">
+                                            <option value="" disabled="disabled" selected="selected">Select a type...
+                                            </option>
+                                            <option t-foreach="leave_types" t-as="lt"
+                                                    t-att-value="lt.id"
+                                                    t-att-data-request-unit="lt.request_unit">
+                                                <t t-esc="lt.name"/>
+                                                <t t-if="lt.requires_allocation == 'yes' and leave_type_balances.get(lt.id) is not None">
+                                                    (
+                                                    <t t-esc="'%.1f' % leave_type_balances.get(lt.id, 0)"/>
+                                                    <t t-if="lt.request_unit == 'hour'">hours</t>
+                                                    <t t-else="">days</t>
+                                                    remaining)
+                                                </t>
+                                            </option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="date_from">Date:</label>
+                                        <input type="date" name="date_from" id="date_from" required="required"
+                                               class="form-control"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-6" id="duration_type_container">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label d-block">Duration Type:</label>
+                                        <div class="d-flex gap-4 mt-2">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="request_unit_half"
+                                                       id="half_day_false" value="false" checked="checked"/>
+                                                <label class="form-check-label" for="half_day_false">
+                                                    Full Day
+                                                </label>
+                                            </div>
+                                            <div class="form-check" id="half_day_option_radio">
+                                                <input class="form-check-input" type="radio" name="request_unit_half"
+                                                       id="half_day_true" value="true"/>
+                                                <label class="form-check-label" for="half_day_true">
+                                                    Half Day
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="multi_day_options">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="date_to">To:</label>
+                                        <input type="date" name="date_to" id="date_to" class="form-control"/>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="half_day_options" style="display: none;">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label d-block">Period:</label>
+                                        <div class="d-flex gap-4 mt-2">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio"
+                                                       name="request_date_from_period"
+                                                       id="period_am" value="am" checked="checked"/>
+                                                <label class="form-check-label" for="period_am">Morning</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio"
+                                                       name="request_date_from_period"
+                                                       id="period_pm" value="pm"/>
+                                                <label class="form-check-label" for="period_pm">Afternoon</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="custom_hours_container">
+                                <div class="col-md-12">
+                                    <div class="form-check mb-3">
+                                        <input class="form-check-input" type="checkbox" name="request_unit_custom"
+                                               id="request_unit_custom" value="true"/>
+                                        <label class="form-check-label" for="request_unit_custom">
+                                            <strong>Custom Hours</strong>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="custom_hours_options" style="display: none;">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="request_hour_from">From:</label>
+                                        <input type="time" name="request_hour_from" id="request_hour_from"
+                                               class="form-control" value="00:00"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="request_hour_to">To:</label>
+                                        <input type="time" name="request_hour_to" id="request_hour_to"
+                                               class="form-control" value="00:00"/>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <script type="text/javascript">
+                                document.addEventListener('DOMContentLoaded', function() {
+                                const leaveTypeSelect = document.getElementById('leave_type');
+                                const halfDayRadios = document.querySelectorAll('input[name="request_unit_half"]');
+                                const customHoursCheckbox = document.getElementById('request_unit_custom');
+                                const halfDayOptions = document.getElementById('half_day_options');
+                                const multiDayOptions = document.getElementById('multi_day_options');
+                                const customHoursOptions = document.getElementById('custom_hours_options');
+                                const dateToInput = document.getElementById('date_to');
+
+                                // Controlling visibility
+                                const halfDayOptionRadio = document.getElementById('half_day_option_radio');
+                                const customHoursContainer = document.getElementById('custom_hours_container');
+                                const durationTypeContainer = document.getElementById('duration_type_container');
+
+                                function updateAvailableOptions() {
+                                const selectedOption = leaveTypeSelect.options[leaveTypeSelect.selectedIndex];
+                                const requestUnit = selectedOption.getAttribute('data-request-unit');
+
+                                // Hide/show based on request_unit
+                                if (requestUnit === 'day') {
+                                // Only full days allowed
+                                halfDayOptionRadio.style.display = 'none';
+                                customHoursContainer.style.display = 'none';
+                                document.getElementById('half_day_false').checked = true;
+                                customHoursCheckbox.checked = false;
+                                } else if (requestUnit === 'half_day') {
+                                // Half day allowed, no custom hours
+                                halfDayOptionRadio.style.display = 'block';
+                                customHoursContainer.style.display = 'none';
+                                customHoursCheckbox.checked = false;
+                                } else if (requestUnit === 'hour') {
+                                // Custom hours allowed
+                                halfDayOptionRadio.style.display = 'block';
+                                customHoursContainer.style.display = 'block';
+                                } else {
+                                // Default show all options
+                                halfDayOptionRadio.style.display = 'block';
+                                customHoursContainer.style.display = 'block';
+                                }
+
+                                updateVisibility();
+                                }
+
+                                function updateVisibility() {
+                                const isHalfDay = document.getElementById('half_day_true').checked;
+                                const isCustomHours = customHoursCheckbox.checked;
+
+                                if (isCustomHours) {
+                                customHoursOptions.style.display = 'flex';
+                                halfDayOptions.style.display = 'none';
+                                multiDayOptions.style.display = 'none';
+                                dateToInput.removeAttribute('required');
+                                } else if (isHalfDay) {
+                                halfDayOptions.style.display = 'flex';
+                                multiDayOptions.style.display = 'none';
+                                customHoursOptions.style.display = 'none';
+                                dateToInput.removeAttribute('required');
+                                } else {
+                                halfDayOptions.style.display = 'none';
+                                multiDayOptions.style.display = 'flex';
+                                customHoursOptions.style.display = 'none';
+                                dateToInput.setAttribute('required', 'required');
+                                }
+                                }
+
+                                leaveTypeSelect.addEventListener('change', updateAvailableOptions);
+                                halfDayRadios.forEach(radio => {
+                                radio.addEventListener('change', updateVisibility);
+                                });
+                                customHoursCheckbox.addEventListener('change', updateVisibility);
+
+                                updateAvailableOptions();
+                                updateVisibility();
+                                });
+                            </script>
+
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label class="col-form-label" for="description">Description:</label>
+                                        <textarea name="description" id="description" rows="3" class="form-control"
+                                                  placeholder="Optional reason for leave"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group mt-3">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fa fa-check"/>
+                            Submit Request
+                        </button>
+                        <a href="/my/time_off" class="btn btn-secondary">
+                            <i class="fa fa-times"/>
+                            Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </t>
+    </template>
+
+    <!-- Form to edit time off request -->
+    <template id="portal_my_timeoff_edit" name="Portal: Edit Time Off Request">
+        <t t-call="portal.portal_layout">
+            <div class="container">
+                <h2>Edit Time Off Request</h2>
+
+                <t t-if="portal_time_off_error">
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        <i class="fa fa-exclamation-circle me-2"/>
+                        <strong>Error:</strong>
+                        <t t-esc="portal_time_off_error"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <t t-set="record" t-value="time_off"/>
+                <t t-set="selection"
+                   t-value="request.env['hr.leave'].fields_get(allfields=['state'])['state']['selection']"/>
+                <t t-set="current_state" t-value="time_off.state"/>
+                <t t-set="last_key"
+                   t-value="selection and selection[-1][0]"/>
+
+                <div class="mb-4">
+                    <t t-foreach="selection" t-as="st">
+                        <span class="badge"
+                              t-att-class="(current_state == st[0] and 'bg-secondary font-weight-bold')">
+                            <t t-esc="st[1]"/>
+                        </span>
+                        <i t-if="st[0] != last_key" class="fa fa-arrow-right mx-2 text-muted"/>
+                    </t>
+                </div>
+
+                <form t-att-action="'/my/time_off/%d/edit' % time_off.id" method="post" class="form-horizontal">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="col-form-label" for="leave_type">Time Off Type:</label>
+                                        <select name="leave_type_id" id="leave_type" class="form-control"
+                                                required="required">
+                                            <option value="" disabled="disabled">Select a type...</option>
+                                            <option t-foreach="leave_types" t-as="lt"
+                                                    t-att-value="lt.id"
+                                                    t-att-selected="1 if lt.id == time_off.holiday_status_id.id else 0"
+                                                    t-att-data-request-unit="lt.request_unit">
+                                                <t t-esc="lt.name"/>
+                                                <t t-if="lt.requires_allocation == 'yes' and leave_type_balances.get(lt.id) is not None">
+                                                    (
+                                                    <t t-esc="'%.1f' % leave_type_balances.get(lt.id, 0)"/>
+                                                    <t t-if="lt.request_unit == 'hour'">hours</t>
+                                                    <t t-else="">days</t>
+                                                    remaining)
+                                                </t>
+                                            </option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="date_from">Date:</label>
+                                        <input type="date" name="date_from" id="date_from"
+                                               t-att-value="time_off.request_date_from and time_off.request_date_from.strftime('%Y-%m-%d') or ''"
+                                               class="form-control" required="required"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-6" id="duration_type_container">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label d-block">Duration Type:</label>
+                                        <div class="d-flex gap-4 mt-2">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="request_unit_half"
+                                                       id="half_day_false" value="false"
+                                                       t-att-checked="'checked' if not time_off.request_unit_half else None"/>
+                                                <label class="form-check-label" for="half_day_false">
+                                                    Full Day
+                                                </label>
+                                            </div>
+                                            <div class="form-check" id="half_day_option_radio">
+                                                <input class="form-check-input" type="radio" name="request_unit_half"
+                                                       id="half_day_true" value="true"
+                                                       t-att-checked="'checked' if time_off.request_unit_half else None"/>
+                                                <label class="form-check-label" for="half_day_true">
+                                                    Half Day
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="multi_day_options">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="date_to">To:</label>
+                                        <input type="date" name="date_to" id="date_to"
+                                               t-att-value="time_off.request_date_to and time_off.request_date_to.strftime('%Y-%m-%d') or ''"
+                                               class="form-control"/>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="half_day_options" style="display: none;">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label d-block">Period:</label>
+                                        <div class="d-flex gap-4 mt-2">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio"
+                                                       name="request_date_from_period"
+                                                       id="period_am" value="am"
+                                                       t-att-checked="'checked' if time_off.request_date_from_period == 'am' else None"/>
+                                                <label class="form-check-label" for="period_am">Morning</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio"
+                                                       name="request_date_from_period"
+                                                       id="period_pm" value="pm"
+                                                       t-att-checked="'checked' if time_off.request_date_from_period == 'pm' else None"/>
+                                                <label class="form-check-label" for="period_pm">Afternoon</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="custom_hours_container">
+                                <div class="col-md-12">
+                                    <div class="form-check mb-3">
+                                        <input class="form-check-input" type="checkbox" name="request_unit_custom"
+                                               id="request_unit_custom" value="true"
+                                               t-att-checked="'checked' if time_off.request_unit_hours else None"/>
+                                        <label class="form-check-label" for="request_unit_custom">
+                                            <strong>Custom Hours</strong>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row" id="custom_hours_options" style="display: none;">
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="request_hour_from">From:</label>
+                                        <input type="time" name="request_hour_from" id="request_hour_from"
+                                               class="form-control"
+                                               t-att-value="'%02d:%02d' % (int(time_off.request_hour_from), int((time_off.request_hour_from % 1) * 60)) if time_off.request_unit_hours else '00:00'"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group mb-3">
+                                        <label class="col-form-label" for="request_hour_to">To:</label>
+                                        <input type="time" name="request_hour_to" id="request_hour_to"
+                                               class="form-control"
+                                               t-att-value="'%02d:%02d' % (int(time_off.request_hour_to), int((time_off.request_hour_to % 1) * 60)) if time_off.request_unit_hours else '00:00'"/>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <script type="text/javascript">
+                                document.addEventListener('DOMContentLoaded', function() {
+                                const leaveTypeSelect = document.getElementById('leave_type');
+                                const halfDayRadios = document.querySelectorAll('input[name="request_unit_half"]');
+                                const customHoursCheckbox = document.getElementById('request_unit_custom');
+                                const halfDayOptions = document.getElementById('half_day_options');
+                                const multiDayOptions = document.getElementById('multi_day_options');
+                                const customHoursOptions = document.getElementById('custom_hours_options');
+                                const dateToInput = document.getElementById('date_to');
+
+                                // Controlling visibility
+                                const halfDayOptionRadio = document.getElementById('half_day_option_radio');
+                                const customHoursContainer = document.getElementById('custom_hours_container');
+                                const durationTypeContainer = document.getElementById('duration_type_container');
+
+                                function updateAvailableOptions() {
+                                const selectedOption = leaveTypeSelect.options[leaveTypeSelect.selectedIndex];
+                                const requestUnit = selectedOption.getAttribute('data-request-unit');
+
+                                // Hide/show based on request_unit
+                                if (requestUnit === 'day') {
+                                // Only full days allowed
+                                halfDayOptionRadio.style.display = 'none';
+                                customHoursContainer.style.display = 'none';
+                                document.getElementById('half_day_false').checked = true;
+                                customHoursCheckbox.checked = false;
+                                } else if (requestUnit === 'half_day') {
+                                // Half day allowed, no custom hours
+                                halfDayOptionRadio.style.display = 'block';
+                                customHoursContainer.style.display = 'none';
+                                customHoursCheckbox.checked = false;
+                                } else if (requestUnit === 'hour') {
+                                // Custom hours allowed
+                                halfDayOptionRadio.style.display = 'block';
+                                customHoursContainer.style.display = 'block';
+                                } else {
+                                // Default show all options
+                                halfDayOptionRadio.style.display = 'block';
+                                customHoursContainer.style.display = 'block';
+                                }
+
+                                updateVisibility();
+                                }
+
+                                function updateVisibility() {
+                                const isHalfDay = document.getElementById('half_day_true').checked;
+                                const isCustomHours = customHoursCheckbox.checked;
+
+                                if (isCustomHours) {
+                                customHoursOptions.style.display = 'flex';
+                                halfDayOptions.style.display = 'none';
+                                multiDayOptions.style.display = 'none';
+                                dateToInput.removeAttribute('required');
+                                } else if (isHalfDay) {
+                                halfDayOptions.style.display = 'flex';
+                                multiDayOptions.style.display = 'none';
+                                customHoursOptions.style.display = 'none';
+                                dateToInput.removeAttribute('required');
+                                } else {
+                                halfDayOptions.style.display = 'none';
+                                multiDayOptions.style.display = 'flex';
+                                customHoursOptions.style.display = 'none';
+                                dateToInput.setAttribute('required', 'required');
+                                }
+                                }
+
+                                leaveTypeSelect.addEventListener('change', updateAvailableOptions);
+                                halfDayRadios.forEach(radio => {
+                                radio.addEventListener('change', updateVisibility);
+                                });
+                                customHoursCheckbox.addEventListener('change', updateVisibility);
+
+                                updateAvailableOptions();
+                                updateVisibility();
+                                });
+                            </script>
+
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="description" class="col-form-label">Description:</label>
+                                        <textarea name="description" id="description" rows="3" class="form-control"
+                                                  placeholder="Optional reason for leave">
+                                            <t t-esc="time_off.sudo().private_name"/>
+                                        </textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group mt-3">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fa fa-save"/>
+                            Save Changes
+                        </button>
+                        <a t-att-href="'/my/time_off/%d' % time_off.id" class="btn btn-secondary">
+                            <i class="fa fa-times"/>
+                            Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </t>
+    </template>
+
+    <!-- Display detailed information of the time off request -->
+    <template id="portal_my_timeoff_detail" name="Portal: Time Off Request Details">
+        <t t-call="portal.portal_layout">
+            <div class="container">
+                <div class="mt-3">
+                    <a href="/my/time_off" class="btn btn-secondary">
+                        <i class="fa fa-arrow-left"/>
+                        Back to My Requests
+                    </a>
+                    <t t-if="leave.state == 'confirm'">
+                        <a t-att-href="'/my/time_off/%d/edit' % leave.id" class="btn btn-primary">
+                            <i class="fa fa-edit"/>
+                            Edit
+                        </a>
+                    </t>
+                </div>
+                <h2>Time Off Request Details</h2>
+
+                <t t-if="portal_time_off_success">
+                    <div class="alert alert-success alert-dismissible fade show" role="alert">
+                        <i class="fa fa-check-circle me-2"/>
+                        <t t-esc="portal_time_off_success"/>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </t>
+
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h4 class="mb-0">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <t t-esc="leave.holiday_status_id.name"/>
+                                </div>
+                                <div class="col-md-6 text-end">
+                                    <t t-if="leave.state == 'confirm'">
+                                        <span class="badge bg-info">
+                                            <t t-esc="dict(leave.fields_get(['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                    <t t-elif="leave.state == 'validate'">
+                                        <span class="badge bg-success">
+                                            <t t-esc="dict(leave.fields_get(['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                    <t t-elif="leave.state == 'refuse'">
+                                        <span class="badge bg-danger">
+                                            <t t-esc="dict(leave.fields_get(['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                    <t t-else="">
+                                        <span class="badge bg-secondary">
+                                            <t t-esc="dict(leave.fields_get(['state'])['state']['selection'])[leave.state]"/>
+                                        </span>
+                                    </t>
+                                </div>
+                            </div>
+                        </h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p>
+                                    <strong>Employee:</strong>
+                                    <t t-esc="leave.employee_id.name"/>
+                                </p>
+                                <p>
+                                    <strong>Time Off Type:</strong>
+                                    <t t-esc="leave.holiday_status_id.name"/>
+                                </p>
+                                <p>
+                                    <strong>Date:</strong>
+                                    <t t-esc="leave.request_date_from.strftime('%Y-%m-%d') if leave.request_date_from else ''"/>
+                                    <t t-if="not leave.request_unit_half and not leave.request_unit_hours and leave.request_date_to != leave.request_date_from">
+                                        to
+                                        <t t-esc="leave.request_date_to.strftime('%Y-%m-%d') if leave.request_date_to else ''"/>
+                                    </t>
+                                </p>
+
+                                <p>
+                                    <strong>Duration Type:</strong>
+                                    <t t-if="leave.request_unit_hours">
+                                        Custom Hours
+                                    </t>
+                                    <t t-elif="leave.request_unit_half">
+                                        Half Day
+                                    </t>
+                                    <t t-else="">
+                                        Full Day
+                                    </t>
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <p t-if="leave.request_unit_half">
+                                    <strong>Period:</strong>
+                                    <t t-if="leave.request_date_from_period == 'am'">Morning</t>
+                                    <t t-else="">Afternoon</t>
+                                </p>
+
+                                <t t-if="leave.request_unit_hours">
+                                    <p>
+                                        <strong>From:</strong>
+                                        <t t-esc="'%02d:%02d' % (int(leave.request_hour_from), int((leave.request_hour_from % 1) * 60))"/>
+                                    </p>
+                                    <p>
+                                        <strong>To:</strong>
+                                        <t t-esc="'%02d:%02d' % (int(leave.request_hour_to), int((leave.request_hour_to % 1) * 60))"/>
+                                    </p>
+                                </t>
+
+                                <p>
+                                    <strong>Total Duration:</strong>
+                                    <t t-if="leave.number_of_days">
+                                        <t t-esc="'%.1f' % leave.number_of_days"/>
+                                        <t t-if="leave.number_of_days == 1">Day</t>
+                                        <t t-else="">Days</t>
+                                    </t>
+                                    <t t-elif="leave.number_of_hours">
+                                        <t t-esc="'%.1f' % leave.number_of_hours"/>
+                                        <t t-if="leave.number_of_hours == 1">Hour</t>
+                                        <t t-else="">Hours</t>
+                                    </t>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row" t-if="leave.sudo().private_name">
+                            <div class="col-md-12">
+                                <p>
+                                    <strong>Description:</strong>
+                                    <t t-esc="leave.sudo().private_name"/>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

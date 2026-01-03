@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="return_vacation_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; direction: rtl; text-align: right;">
+
+                        <div style="text-align: center; margin-bottom: 20px;">
+                            <h4 style="display: inline-block; border-bottom: 1px solid #000; padding-bottom: 5px; margin: 5px 0;">شئون الموظفين</h4>
+                            <br/>
+                            <h3 style="margin: 10px 0; display: inline-block; border-bottom: 1px solid #000; padding-bottom: 5px;">" إقرار عودة من إجازة "</h3>
+                        </div>
+
+                        <div style="margin-bottom: 15px;">
+                            <span>التاريخ : </span>
+                            <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                        </div>
+
+                        <div style="margin-bottom: 15px;">
+                            <p>السيد / المديــــــر العــــــــام / المحتـــرم</p>
+                            <p>تحيـــة طيبـــة وبعد ،</p>
+                        </div>
+
+                        <div style="border: 0px solid #000; padding: 10px;">
+                            <div class="row" style="margin-bottom: 10px;">
+                                <div>
+                                    <span>يرجى العلم بأن السيد / </span>
+                                    <t t-esc="o.employee_id.name"/>
+                                    <span>الذي يعمل بوظيفة : </span>
+                                    <t t-esc="o.job_id.name"/>
+                                </div>
+                            </div>
+                            <div class="row" style="margin-bottom: 10px;">
+                                <div class="col-12" style="text-align: right;">
+                                    <span>بقسم / </span>
+                                    <t t-esc="o.department_id.name"/>
+                                    <span> قد عاد من الإجـــازة الممنوحة له ويباشر عمله صباح يوم</span>
+                                </div>
+                            </div>
+                            <p>
+                                <span>الموافق </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 50px;"></span>
+                                <span> وقد تـــأخر عـــن موعد إجـــازته لمـــدة </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 50px;"></span>
+                                <span> للأســـباب المبيـــنة أدناه</span>
+                            </p>
+                        </div>
+
+                        <div style="border-bottom: 1px solid #ccc; margin-bottom: 10px; padding-bottom: 30px;"></div>
+                        <div style="border-bottom: 1px solid #ccc; margin-bottom: 10px; padding-bottom: 30px;"></div>
+
+                        <div class="row" style="margin-top: 60px;">
+                            <div class="col-4" style="text-align: center;">
+                                <p>توقـــــيع المديـــــــــر</p>
+                                <div style="border-bottom: 1px solid #000; width: 80%; margin: 40px auto 0 auto;"></div>
+                            </div>
+                            <div class="col-4" style="text-align: center;">
+                                <p>توقـــيع المسئول المباشر</p>
+                                <div style="border-bottom: 1px solid #000; width: 80%; margin: 40px auto 0 auto;"></div>
+                            </div>
+                            <div class="col-4" style="text-align: center;">
+                                <p>توقـــــــيع الموظـــــف</p>
+                                <div style="border-bottom: 1px solid #000; width: 80%; margin: 40px auto 0 auto;"></div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 50px;">
+                            <p style="text-decoration: underline; text-underline-position: under;">ملاحظات قسم شئون الموظفين</p>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <div class="row">
+                                <div >
+                                    <span>حصل المذكور على اجازة مدتها </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                    <span> يوم ونوعها حسب التالي :</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <div class="row" style="margin-bottom: 10px;">
+                                <div >
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                    <span> يـــوم إجـــازة ســـنوية للفتـــرة من </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 40px;"></span>
+                                    <span> حتى </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 40px;"></span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div >
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                    <span> يـــوم بـــدون راتـــب للفتـــرة من </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 40px;"></span>
+                                    <span> حتى </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 40px;"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <p>
+                                <span> بدأ يباشر عمله صباح يـــوم </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                <span> الموافق </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 40px;"></span>
+                                <span> بتأخير مدته </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 40px;"></span>
+                            </p>
+                        </div>
+
+                        <div style="margin-top: 50px; text-align: left;">
+                            <p>مدير شـــئون الموظفيـــــن</p>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>
+

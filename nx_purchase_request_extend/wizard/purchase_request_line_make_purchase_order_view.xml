@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2025 NEXA
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0) -->
+<odoo>
+    <record id="view_purchase_request_line_make_purchase_order_extend" model="ir.ui.view">
+        <field name="name">Purchase Request Line Make Purchase Order Extend</field>
+        <field name="model">purchase.request.line.make.purchase.order</field>
+        <field name="inherit_id" ref="purchase_request.view_purchase_request_line_make_purchase_order"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="attributes">
+                <attribute name="string">Create RFQ/Transfer</attribute>
+            </xpath>
+            <xpath expr="//separator[1]" position="attributes">
+                <attribute name="invisible">not create_rfq</attribute>
+            </xpath>
+            <xpath expr="//field[@name='purchase_order_id']" position="attributes">
+                <attribute name="invisible">not create_rfq</attribute>
+            </xpath>
+            <xpath expr="//field[@name='supplier_id']" position="attributes">
+                <attribute name="invisible">not create_rfq</attribute>
+            </xpath>
+            <xpath expr="//field[@name='sync_data_planned']" position="attributes">
+                <attribute name="invisible">not create_rfq</attribute>
+            </xpath>
+            <xpath expr="//field[@name='item_ids']" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </xpath>
+            <xpath expr="//button[@name='make_purchase_order']" position="attributes">
+                <attribute name="string">Create RFQ/Transfer</attribute>
+            </xpath>
+            <xpath expr="//separator[1]" position="before">
+                <field name="show_error" invisible="1"/>
+                <div class="alert alert-danger" role="alert"
+                     invisible="not show_error">
+                    <div class="o_row">
+                        <field name="error_message" readonly="1" force_save="1"/>
+                    </div>
+                </div>
+                <label for="create_rfq"/>
+                <field name="create_rfq"/>
+                <div>
+                    <label for="update_existing_rfq"/>
+                    <field name="update_existing_rfq"/>
+                </div>
+
+            </xpath>
+            <xpath expr="//field[@name='sync_data_planned']/parent::group" position="after">
+                <group invisible="not update_existing_rfq">
+                    <field name="rfq_picking_type_id" invisible="not create_rfq"
+                           domain="[('code', '=', 'incoming')]" required="create_rfq"/>
+                    <field name="transfer_picking_type_id" invisible="create_rfq"
+                           domain="[('code', '=', 'internal')]" required="not create_rfq"/>
+                </group>
+            </xpath>
+            <xpath expr="//field[@name='sync_data_planned']/parent::group" position="attributes">
+                <attribute name="invisible">not update_existing_rfq</attribute>
+            </xpath>
+            <xpath expr="//separator[1]" position="attributes">
+                <attribute name="invisible">not update_existing_rfq</attribute>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

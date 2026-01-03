@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Sub-template that will be called with t-lang for proper translation context -->
+    <template id="delivery_slip_additional_info_section" name="Delivery Slip Additional Info">
+        <t t-set="report_lang" t-value="o._get_report_lang()"/>
+        <!-- Additional Information Section -->
+        <div class="row mt-4 delivery-slip-additional-info" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+            <div class="col-12">
+                <hr/>
+                <h5 t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'"><strong>Additional Information</strong></h5>
+            </div>
+        </div>
+        
+        <div class="row mt-2 delivery-slip-additional-info" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+            <div class="col-6" t-att-class="'col-6' + (' text-right' if report_lang.startswith('ar') else '')">
+                <table class="table table-borderless" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                    <tr>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <strong>Project</strong>:
+                        </td>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <span t-if="o.project_id" t-field="o.project_id.name"/>
+                            <span t-else="">-</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <strong>Responsible</strong>:
+                        </td>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <span t-if="o.user_id" t-field="o.user_id.name"/>
+                            <span t-else="">-</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <strong>Source Document</strong>:
+                        </td>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <span t-if="o.origin" t-esc="o.origin"/>
+                            <span t-else="">-</span>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="col-6" t-att-class="'col-6' + (' text-right' if report_lang.startswith('ar') else '')">
+                <table class="table table-borderless" t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                    <tr>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <strong>Source Location</strong>:
+                        </td>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <span t-if="o.location_id" t-field="o.location_id.complete_name"/>
+                            <span t-else="">-</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <strong>Destination Location</strong>:
+                        </td>
+                        <td t-att-dir="'rtl' if report_lang.startswith('ar') else 'ltr'">
+                            <span t-if="o.location_dest_id" t-field="o.location_dest_id.complete_name"/>
+                            <span t-else="">-</span>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </template>
+
+    <!-- Extend the delivery slip report to include additional fields -->
+    <template id="report_delivery_slip_extended" inherit_id="stock.report_delivery_document" priority="20">
+        <!-- Add additional information section after the existing content -->
+        <xpath expr="//div[@class='page']" position="after">
+            <!-- Call sub-template with t-lang for proper translation context -->
+            <t t-call="nx_delivery_slip_report_extend.delivery_slip_additional_info_section" t-lang="o._get_report_lang()"/>
+        </xpath>
+    </template>
+</odoo>

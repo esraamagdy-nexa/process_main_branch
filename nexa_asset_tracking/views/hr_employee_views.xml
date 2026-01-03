@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <!-- Employee Form View Extension -->
+        <record id="view_employee_form_inherit_asset" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit.asset</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+
+                
+                <!-- Add Assets button to existing button_box if it exists -->
+                <xpath expr="//div[@name='button_box']" position="inside">
+                    <button name="action_view_assets" 
+                            type="object" 
+                            class="oe_stat_button" 
+                            icon="fa-cubes"
+                            invisible="asset_count == 0">
+                        <field name="asset_count" widget="statinfo" string="Assets"/>
+                    </button>
+                </xpath>
+                
+                <!-- Add Assets page to notebook -->
+                <xpath expr="//notebook" position="inside">
+                    <page string="Assets" name="assets">
+                        <field name="asset_count" widget="statinfo" string="Assets"/>
+                        <field name="asset_ids" readonly="1">
+                            <list>
+                                <field name="name"/>
+                                <field name="serial_number"/>
+                                <field name="barcode"/>
+                                <field name="state"/>
+                                <field name="original_value"/>
+                                <field name="book_value"/>
+                                <field name="acquisition_date"/>
+                            </list>
+                        </field>
+                    </page>
+                </xpath>
+                
+                <!-- Add Assets info to main content area as fallback -->
+                <xpath expr="//group" position="inside">
+                    <field name="asset_count" widget="statinfo" string="Assets" invisible="asset_count == 0"/>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</odoo> 

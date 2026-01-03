@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Contract Form View -->
+        <record id="view_contract_form_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.contract.form.inherit.nexa.salary</field>
+            <field name="model">hr.contract</field>
+            <field name="inherit_id" ref="hr_contract_salary.hr_contract_view_form"/>
+            <field name="arch" type="xml">
+                <!-- Add total salary after monthly costs -->
+                <xpath expr="//field[@name='monthly_yearly_costs']/.." position="after">
+                    <label for="total_salary"/>
+                    <div class="o_row">
+                        <field name="total_salary" class="o_hr_narrow_field" nolabel="1" readonly="1"/>
+                        <span class="ms-3">/ month</span>
+                    </div>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Contract Tree View -->
+        <record id="view_contract_tree_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.contract.tree.inherit.nexa</field>
+            <field name="model">hr.contract</field>
+            <field name="inherit_id" ref="hr_contract.hr_contract_view_tree"/>
+            <field name="arch" type="xml"> 
+                <!-- Add total salary -->
+                <xpath expr="//field[@name='wage']" position="after">
+                    <field name="total_salary" optional="show"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Hide wage_on_signature field in form and tree views -->
+        <record id="view_contract_form_hide_wage_on_signature" model="ir.ui.view">
+            <field name="name">hr.contract.form.hide.wage.on.signature</field>
+            <field name="model">hr.contract</field>
+            <field name="inherit_id" ref="hr_contract_salary.hr_contract_view_form"/>
+            <field name="arch" type="xml">
+                <!-- Hide wage_on_signature field in form view -->
+                <xpath expr="//field[@name='wage_on_signature']" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </xpath>
+                <!-- Hide wage_on_signature label in form view -->
+                <xpath expr="//label[@for='wage_on_signature']" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </xpath>
+                <!-- Hide the entire div containing wage_on_signature -->
+                <xpath expr="//div[@name='wage']" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Hide wage_on_signature field in tree view -->
+        <record id="view_contract_tree_hide_wage_on_signature" model="ir.ui.view">
+            <field name="name">hr.contract.tree.hide.wage.on.signature</field>
+            <field name="model">hr.contract</field>
+            <field name="inherit_id" ref="hr_contract_salary.hr_contract_view_tree_contract"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='wage_on_signature']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Contract Search View -->
+        <record id="view_contract_filter_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.contract.search.inherit.nexa</field>
+            <field name="model">hr.contract</field>
+            <field name="inherit_id" ref="hr_contract.hr_contract_view_search"/>
+            <field name="arch" type="xml">
+                <!-- Add search by employee barcode (Badge ID) -->
+                <xpath expr="//field[@name='employee_id']" position="after">
+                    <field name="employee_barcode_int" string="Employee Badge ID"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,116 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_activity_dashboard_mngmnt
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-09 08:53+0000\n"
+"PO-Revision-Date: 2025-11-09 08:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.model,name:nx_activity_dashboard_mngmnt.model_mail_activity
+msgid "Activity"
+msgstr "النشاط"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.module.category,name:nx_activity_dashboard_mngmnt.module_category_activity_dashboard
+msgid "Activity Dashboard"
+msgstr "لوحة الأنشطة"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.module.category,description:nx_activity_dashboard_mngmnt.module_category_activity_dashboard
+msgid "Activity Dashboard Management and Access Rights"
+msgstr "إدارة لوحة الأنشطة وصلاحيات الوصول"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:res.groups,name:nx_activity_dashboard_mngmnt.group_activity_all
+msgid "Administrator"
+msgstr "المدير"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.actions.act_window,name:nx_activity_dashboard_mngmnt.nx_mail_activity_all_action
+msgid "All Activities"
+msgstr "جميع الأنشطة"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.ui.view,arch_db:nx_activity_dashboard_mngmnt.mail_activity_view_tree_nx
+msgid "Assigned To"
+msgstr "مُسند إلى"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.actions.act_window,help:nx_activity_dashboard_mngmnt.nx_mail_activity_own_action
+msgid "Create your first activity!"
+msgstr "أنشئ نشاطك الأول!"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.actions.act_window,help:nx_activity_dashboard_mngmnt.nx_mail_activity_all_action
+msgid "Manage all activities!"
+msgstr "إدارة جميع الأنشطة!"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.actions.act_window,help:nx_activity_dashboard_mngmnt.nx_mail_activity_team_action
+msgid "Manage your team's activities!"
+msgstr "إدارة أنشطة فريقك!"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:res.groups,comment:nx_activity_dashboard_mngmnt.group_activity_team
+msgid "Managers can see activities of their team members"
+msgstr "يمكن للمديرين رؤية أنشطة أعضاء فريقهم"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:res.groups,name:nx_activity_dashboard_mngmnt.group_activity_team
+msgid "Officer: Manage team activities"
+msgstr "مسؤول: إدارة أنشطة الفريق"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.actions.act_window,name:nx_activity_dashboard_mngmnt.nx_mail_activity_own_action
+msgid "Own Activities"
+msgstr "أنشطتي الشخصية"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.actions.act_window,name:nx_activity_dashboard_mngmnt.nx_mail_activity_team_action
+msgid "Team Activities"
+msgstr "أنشطة الفريق"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.actions.act_window,help:nx_activity_dashboard_mngmnt.nx_mail_activity_own_action
+msgid "Track and manage your personal activities efficiently."
+msgstr "تتبع وإدارة أنشطتك الشخصية بكفاءة."
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:ir.model,name:nx_activity_dashboard_mngmnt.model_res_users
+msgid "User"
+msgstr "المستخدم"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:res.groups,name:nx_activity_dashboard_mngmnt.group_activity_own
+msgid "User: See Own Activities"
+msgstr "مستخدم: عرض الأنشطة الشخصية"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:res.groups,comment:nx_activity_dashboard_mngmnt.group_activity_own
+msgid "Users can only see their own activities"
+msgstr "يمكن للمستخدمين رؤية أنشطتهم الشخصية فقط"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model:res.groups,comment:nx_activity_dashboard_mngmnt.group_activity_all
+msgid "Users can see all activities in the system"
+msgstr "يمكن للمستخدمين رؤية جميع الأنشطة في النظام"
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.actions.act_window,help:nx_activity_dashboard_mngmnt.nx_mail_activity_team_action
+msgid "View and manage activities for your team members."
+msgstr "عرض وإدارة أنشطة أعضاء فريقك."
+
+#. module: nx_activity_dashboard_mngmnt
+#: model_terms:ir.actions.act_window,help:nx_activity_dashboard_mngmnt.nx_mail_activity_all_action
+msgid "View and manage all activities in the system."
+msgstr "عرض وإدارة جميع الأنشطة في النظام."

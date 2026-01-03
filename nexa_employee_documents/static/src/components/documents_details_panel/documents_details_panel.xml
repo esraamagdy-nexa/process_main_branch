@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t t-name="documents.DocumentsDetailsPanel" t-inherit="documents.DocumentsDetailsPanel" t-inherit-mode="extension">
+        <xpath expr="//div[@class='o_field_widget o_field_many2many_tags d-flex mb-3 w-100']" position="before">
+            <!-- Expiry Date Section -->
+            <div t-if="record.data.type !== 'folder' and record.data.expiry_date" class="mb-2">
+                <span class="fw-bold me-2">Expiry Date</span>
+                <span t-out="formatExpiryDate(record.data.expiry_date)"/>
+            </div>
+        </xpath>
+    </t>
+</templates>
+

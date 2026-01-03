@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Employee Form View -->
+        <record id="view_employee_form_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit.nexa</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <!-- barcode field already exists in base HR, no need to add it here -->
+                
+                <!-- Add contract type and employee status in employee info section -->
+                <xpath expr="//field[@name='job_id']" position="after">
+                    <field name="contract_type_id" readonly="1"/>
+                    <field name="employee_status" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Employee Tree View -->
+        <record id="view_employee_tree_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.employee.tree.inherit.nexa</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_tree"/>
+            <field name="arch" type="xml">
+
+                <!-- Add barcode_int field before name -->
+                <xpath expr="//field[@name='name']" position="before">
+                    <field name="barcode_int" string="Badge ID" optional="show"/>
+                </xpath>
+                
+                <!-- Add English name and other fields after name -->
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="name_english"/>
+                </xpath>
+                
+                <xpath expr="//field[@name='job_id']" position="after">
+                    <field name="selected_profession_id" string="Work Permit Job"/>
+                </xpath>
+                
+                <!-- Make specific fields column invisible -->
+                <xpath expr="//field[@name='work_phone']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='work_email']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='first_contract_date']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='company_id']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='department_id']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='activity_ids']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='activity_user_id']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <xpath expr="//field[@name='activity_date_deadline']" position="attributes">
+                    <attribute name="column_invisible">1</attribute>
+                </xpath>
+                
+                <!-- Add additional optional fields after department -->
+                <xpath expr="//field[@name='parent_id']" position="after">
+                    <field name="analytic_account_id" string="Analytic Account" optional="hide"/>
+                    <field name="identification_id" string="ID Number" optional="hide"/>
+                    <field name="passport_id" string="Passport Number" optional="hide"/>
+                    <field name="bank_account_id" string="Bank Account" optional="hide"/>
+                    <field name="selected_sponsor_id" string="Sponsor File" optional="hide"/>
+                    <field name="passport_expiration_date" string="Passport Expiration Date" optional="hide"/>
+                    <field name="work_permit_expiration_date" string="Work Permit Expiration Date" optional="hide"/>
+                    <field name="contract_type_id" optional="hide"/>
+                    <field name="employee_status" optional="hide"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Employee Search View -->
+        <record id="view_employee_filter_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.employee.search.inherit.nexa</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_filter"/>
+            <field name="arch" type="xml">
+                <!-- Add search by barcode (Badge ID) and analytic account -->
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="barcode_int"/>
+                    <field name="analytic_account_id"/>
+                </xpath>
+                
+                <!-- Add filters for contract type and status -->
+                <xpath expr="//filter[@name='inactive']" position="before">
+                    <filter string="In Leave" name="in_leave" domain="[('employee_status', '=', 'in_leave')]"/>
+                    <filter string="In Service" name="in_service" domain="[('employee_status', '=', 'in_service')]"/>
+                    <filter string="Absent" name="absent" domain="[('employee_status', '=', 'absent')]"/>
+                    <separator/>
+                </xpath>
+                
+                <!-- Add group by options -->
+                <xpath expr="//group" position="inside">
+                    <filter string="Analytic Account" name="group_analytic_account" context="{'group_by': 'analytic_account_id'}"/>
+                    <filter string="Contract Type" name="group_contract_type" context="{'group_by': 'contract_type_id'}"/>
+                    <filter string="Employee Status" name="group_employee_status" context="{'group_by': 'employee_status'}"/>
+                </xpath>
+                
+                <!-- Add analytic account field to existing search panel -->
+                <xpath expr="//searchpanel" position="inside">
+                    <field name="analytic_account_id" string="ANALYTIC ACCOUNT" enable_counters="1"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_purchase_order_type_form_rental" model="ir.ui.view">
+        <field name="name">purchase.order.type.form.rental</field>
+        <field name="model">purchase.order.type</field>
+        <field name="inherit_id" ref="purchase_order_type.view_purchase_order_type_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='incoterm_id']" position="after">
+                <field name="is_lease_agreement" widget="boolean_toggle"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_purchase_order_type_tree_rental" model="ir.ui.view">
+        <field name="name">purchase.order.type.tree.rental</field>
+        <field name="model">purchase.order.type</field>
+        <field name="inherit_id" ref="purchase_order_type.view_purchase_order_type_tree"/>
+        <field name="arch" type="xml">
+            <field name="incoterm_id" position="after">
+                <field name="is_lease_agreement"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_purchase_order_type_search_rental" model="ir.ui.view">
+        <field name="name">purchase.order.type.search.rental</field>
+        <field name="model">purchase.order.type</field>
+        <field name="inherit_id" ref="purchase_order_type.view_purchase_order_type_search"/>
+        <field name="arch" type="xml">
+            <field name="incoterm_id" position="after">
+                <field name="is_lease_agreement"/>
+            </field>
+
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter name="lease_agreements"
+                        string="Lease Agreements"
+                        domain="[('is_lease_agreement', '=', True)]"/>
+                <filter name="standard_types"
+                        string="Standard Types"
+                        domain="[('is_lease_agreement', '=', False)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

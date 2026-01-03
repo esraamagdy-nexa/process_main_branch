@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hr_termination_user,hr.termination.user,model_hr_termination,hr.group_hr_user,1,1,1,0
+access_hr_termination_manager,hr.termination.manager,model_hr_termination,hr.group_hr_manager,1,1,1,1
+access_hr_eos_rule_set_user,access_hr_eos_rule_set_user,model_hr_eos_rule_set,hr.group_hr_user,1,0,0,0
+access_hr_eos_rule_set_manager,access_hr_eos_rule_set_manager,model_hr_eos_rule_set,hr.group_hr_manager,1,1,1,1
+access_hr_eos_rule_user,access_hr_eos_rule_user,model_hr_eos_rule,hr.group_hr_user,1,0,0,0
+access_hr_eos_rule_manager,access_hr_eos_rule_manager,model_hr_eos_rule,hr.group_hr_manager,1,1,1,1
+access_hr_termination_type_user,access_hr_termination_type_user,model_hr_termination_type,hr.group_hr_user,1,0,0,0
+access_hr_termination_type_manager,access_hr_termination_type_manager,model_hr_termination_type,hr.group_hr_manager,1,1,1,1
+access_hr_eos_tier_user,access_hr_eos_tier_user,model_hr_eos_tier,hr.group_hr_user,1,0,0,0
+access_hr_eos_tier_manager,access_hr_eos_tier_manager,model_hr_eos_tier,hr.group_hr_manager,1,1,1,1
+access_hr_eos_allowance_user,access_hr_eos_allowance_user,model_hr_eos_allowance,hr.group_hr_user,1,0,0,0
+access_hr_eos_allowance_manager,access_hr_eos_allowance_manager,model_hr_eos_allowance,hr.group_hr_manager,1,1,1,1
+access_hr_termination_allowance_line_user,access_hr_termination_allowance_line_user,model_hr_termination_allowance_line,hr.group_hr_user,1,0,0,0
+access_hr_termination_allowance_line_manager,access_hr_termination_allowance_line_manager,model_hr_termination_allowance_line,hr.group_hr_manager,1,1,1,1

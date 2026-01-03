@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Tree View for Employee Documents -->
+    <record id="view_employee_document_tree" model="ir.ui.view">
+        <field name="name">employee.document.tree</field>
+        <field name="model">employee.document</field>
+        <field name="arch" type="xml">
+            <list string="Documents">
+                <field name="name" class="equal-width-table"/>
+                <field name="remind_employee" class="equal-width-table"/>
+                <field name="remind_manager" class="equal-width-table"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View for Employee Documents -->
+    <record id="view_employee_document_form" model="ir.ui.view">
+        <field name="name">employee.document.form</field>
+        <field name="model">employee.document</field>
+        <field name="arch" type="xml">
+            <form string="Employee Document">
+                <sheet>
+                    <group col="2">
+                        <group string="Document Details">
+                            <field name="name" string="Document Name"/>
+                        </group>
+
+                        <group string="Notification Settings">
+                            <field name="remind_employee" string="Notify Employee"
+                                widget="boolean_toggle"
+                                help="Enable to notify the employee before document expiry."/>
+                            <field name="remind_manager" string="Notify Manager"
+                                widget="boolean_toggle"
+                                help="Enable to notify the manager before document expiry."/>
+                            <field name="extra_notifier_ids" widget="many2many_tags"
+                                string="Extra Notifiers"
+                                help="Select additional users who should receive reminder notifications for this document."/>
+                        </group>
+
+                        <notebook>
+                            <page string="Reminder Periods" name="reminder_periods">
+                                <field name="reminder_line_ids" nolabel="1">
+                                    <list editable="bottom">
+                                        <field name="days_before_expiry" string="Reminder Period"/>
+                                    </list>
+                                </field>
+                                <div class="oe_grey">
+                                    <p>
+                                        Add one or more reminder periods. An email will be sent to the selected recipients for each period defined.
+                                        <br/>
+                                        For example, add lines for 30, 15, and 7 days to send three separate reminders.
+                                    </p>
+                                </div>
+                            </page>
+                        </notebook>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action to Open Employee Document Menu -->
+    <record id="action_employee_document" model="ir.actions.act_window">
+        <field name="name">Employee Documents</field>
+        <field name="res_model">employee.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create and manage employee-related documents, set reminders, and define notification settings.
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu Item -->
+    <menuitem id="menu_employee_document_root"
+              name="Employee Documents"
+              parent="hr.menu_human_resources_configuration"
+              action="action_employee_document"
+              sequence="8"/>
+</odoo>

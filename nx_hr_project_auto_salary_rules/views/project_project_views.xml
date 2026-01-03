@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="edit_project_view_form_inherit" model="ir.ui.view">
+        <field name="name">edit.project.view.form.inherit</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/group" position="after">
+                <group string="Payroll" groups="hr_payroll.group_hr_payroll_user">
+                    <field name="salary_rule_id"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

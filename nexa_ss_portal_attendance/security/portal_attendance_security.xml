@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="portal_rule_own_attendances" model="ir.rule">
+        <field name="name">Portal: Own Attendance</field>
+        <field name="model_id" ref="hr_attendance.model_hr_attendance"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('employee_id', '=', user.portal_employee_id.id)]</field>
+    </record>
+
+    <record id="portal_rule_own_employee" model="ir.rule">
+        <field name="name">Portal: Own Employee Record</field>
+        <field name="model_id" ref="hr.model_hr_employee"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('id', '=', user.portal_employee_id.id)]</field>
+    </record>
+</odoo>

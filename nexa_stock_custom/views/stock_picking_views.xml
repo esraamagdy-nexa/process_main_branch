@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="stock_picking_gl_view_form_inherit" model="ir.ui.view">
+        <field name="name">stock.picking.gl.form.inherit</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <field name="origin" position="after">
+                <field name="hide_is_gl" invisible="1"/>
+                <field name="is_gl" readonly="state in ('done', 'cancel')" invisible="hide_is_gl"/>
+                <field name="gl_account_id" readonly="state in ('done', 'cancel')"
+                       options="{'no_create_edit':1, 'no_open': 1}" invisible="not is_gl"/>
+
+                <field name="is_spare_parts" invisible="1"/>
+                <field name="fixed_asset_id" readonly="state in ('done', 'cancel')"
+                       options="{'no_create_edit':1, 'no_open': 1}" invisible="not is_spare_parts"/>
+<!--                <field name="equipment_id" readonly="state in ('done', 'cancel')"-->
+<!--                       options="{'no_create_edit':1, 'no_open': 1}" invisible="not is_spare_parts"/>-->
+                <field name="project_id" readonly="state in('done', 'cancel')"/>
+            </field>
+<!--            <xpath expr="//field[@name='product_id']" position="after">-->
+<!--                <field-->
+<!--                        name="analytic_distribution"-->
+<!--                        widget="analytic_distribution"-->
+<!--                        optional="hide"-->
+<!--                        groups="analytic.group_analytic_accounting"-->
+<!--                        options="{'product_field': 'product_id', 'business_domain': 'purchase_order'}"-->
+<!--                />-->
+<!--            </xpath>-->
+        </field>
+    </record>
+
+</odoo>

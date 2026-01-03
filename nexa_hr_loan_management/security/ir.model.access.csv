@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hr_employee_loan_user,hr.employee.loan.user,model_hr_employee_loan,base.group_user,1,1,1,0
+access_hr_loan_type_user,hr.loan.type.user,model_hr_loan_type,hr.group_hr_user,1,0,0,0
+access_hr_loan_type_manager,hr.loan.type.manager,model_hr_loan_type,hr.group_hr_manager,1,0,0,0
+access_hr_loan_installment_manager,hr.loan.installment.manager,model_hr_loan_installment,,1,1,1,1
+access_hr_loan_type_management,hr.loan.type.management,model_hr_loan_type,group_hr_loan_management,1,1,1,1
+access_hr_employee_loan_management,hr.employee.loan.management,model_hr_employee_loan,group_hr_loan_management,1,1,1,1
+access_hr_loan_installment_management,hr.loan.installment.management,model_hr_loan_installment,group_hr_loan_management,1,1,1,1
+access_hr_loan_cancel_wizard_user,hr.loan.cancel.wizard.user,model_hr_loan_cancel_wizard,base.group_user,1,1,1,1
+access_hr_loan_cancel_wizard_manager,hr.loan.cancel.wizard.manager,model_hr_loan_cancel_wizard,hr.group_hr_manager,1,1,1,1
+
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <!-- Main Menu -->
+        <menuitem id="menu_asset_tracking_root"
+                  name="Asset Tracking"
+                  web_icon="nexa_asset_tracking,static/description/icon.png"
+                  sequence="50"/>
+
+        <!-- Assets Menu -->
+        <menuitem id="menu_asset_tracking_assets"
+                  name="Assets"
+                  parent="menu_asset_tracking_root"
+                  sequence="10"/>
+
+        <menuitem id="menu_asset"
+                  name="Assets"
+                  parent="menu_asset_tracking_assets"
+                  action="account_asset.action_account_asset_form"
+                  sequence="10"/>
+
+        <!-- Transfers Menu -->
+        <menuitem id="menu_asset_tracking_transfers"
+                  name="Transfers"
+                  parent="menu_asset_tracking_root"
+                  sequence="20"/>
+
+        <menuitem id="menu_asset_transfer"
+                  name="Transfer History"
+                  parent="menu_asset_tracking_transfers"
+                  action="action_asset_transfer"
+                  sequence="10"/>
+
+        <!-- Configuration Menu -->
+        <menuitem id="menu_asset_tracking_config"
+                  name="Configuration"
+                  parent="menu_asset_tracking_root"
+                  sequence="100"/>
+
+        <!-- Add Assets Transfer History to Accounting Menu after Assets -->
+        <menuitem id="menu_accounting_asset_transfer_history"
+                  name="Assets Transfer History"
+                  parent="account.menu_finance_entries"
+                  action="action_asset_transfer"
+                  sequence="60"/>
+
+    </data>
+</odoo> 

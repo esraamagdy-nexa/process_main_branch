@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="to_whom_it_may_concern_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; direction: rtl; text-align: right;">
+
+                        <div style="text-align: right;">
+                            <span>التاريخ :</span>
+                            <span>
+                                <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                            </span>
+                        </div>
+
+                        <div style="text-align: center; margin: 40px 0;">
+                            <h3 style="text-decoration: underline; font-weight: bold;">إلى من يهمه الأمر</h3>
+                        </div>
+
+                        <div style="margin-bottom: 40px;">
+                            <p style="text-align: right; margin-right: 300px;">
+                                <span>تشهد شركة</span>
+                            </p>
+
+                            <p style="margin-bottom: 20px;">
+                                <span>بأن السيد /</span>
+                                <span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </span>
+                                <span style="padding: 0 10px;">-</span>
+                                <span>
+                                    <t t-esc="o.employee_id.country_id.name"/>
+                                </span>
+                                <span>الجنسية</span>
+                                <span style="padding: 0 10px;">-</span>
+                            </p>
+
+                            <p style="margin-bottom: 20px;">
+                                <span>يحمل جواز سفر رقم</span>
+                                <span>(</span>
+                                <span>
+                                    <t t-esc="o.employee_id.passport_id"/>
+                                </span>
+                                <span>)</span>
+                                <span>يعمل بوظيفة</span>
+                                (
+                                <span>
+                                    <t t-esc="o.job_id.name"/>
+                                </span>
+                                )
+                            </p>
+
+
+                            <p style="margin-bottom: 20px;">
+                                <span>براتب شهري وقدره</span>
+                                <span>(</span>
+                                <span>
+                                    <t t-if="o.employee_id.contract_id">
+                                        <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                    </t>
+                                </span>
+                                <span>د.ك</span>
+                                <span>)</span>
+                                 <span>لا غير</span>
+                            </p>
+
+                            <p style="margin-bottom: 20px;">
+                                <span>اعتباراً من تاريخ</span>
+                                <span>
+                                    <t t-if="o.employee_id.contract_id and o.employee_id.contract_id.date_start">
+                                        <t t-esc="o.employee_id.contract_id.date_start.strftime('%d/%m/%Y')"/>
+                                    </t>
+                                </span>
+                            </p>
+
+                            <p style="margin-bottom: 60px;">
+                                <span>و ما زال يعمل لدينا حتى تاريخه .</span>
+                            </p>
+                        </div>
+
+                        <div style="margin-bottom: 100px;">
+                            <p style="text-align: center;">
+                                وزود بهذه الشهادة بناء على طلبه دون أدنى مسئولية قانونية على الشركة .
+                            </p>
+                        </div>
+
+                        <div style="text-align: center; margin-top: 80px;">
+                            <p style="font-weight: bold;">شركة</p>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

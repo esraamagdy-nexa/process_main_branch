@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.employee.document</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="70"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='hr']" position="inside">
+                <block title="Employees Documents Settings" name="employee_document_setting_container">
+                    <setting help="Set default reminder period (days)" id="default_reminder_period_setting">
+                        <field name="reminder_period"/>
+                    </setting>
+
+                    <setting help="Select users for global reminder" id="global_reminder_user_setting">
+                        <field name="global_reminder_user_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    </setting>
+
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

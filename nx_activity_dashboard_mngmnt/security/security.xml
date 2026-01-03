@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Create new module category for Activity Dashboard -->
+        <record id="module_category_activity_dashboard" model="ir.module.category">
+            <field name="name">Activity Dashboard</field>
+            <field name="description">Activity Dashboard Management and Access Rights</field>
+            <field name="sequence">15</field>
+        </record>
+
+        <!-- Access Rights Groups - Following HR Module Pattern -->
+        <record id="group_activity_own" model="res.groups">
+            <field name="name">User: See Own Activities</field>
+            <field name="category_id" ref="module_category_activity_dashboard"/>
+            <field name="comment">Users can only see their own activities</field>
+        </record>
+
+        <record id="group_activity_team" model="res.groups">
+            <field name="name">Officer: Manage team activities</field>
+            <field name="category_id" ref="module_category_activity_dashboard"/>
+            <field name="comment">Managers can see activities of their team members</field>
+            <field name="implied_ids" eval="[(4, ref('group_activity_own'))]"/>
+        </record>
+
+        <record id="group_activity_all" model="res.groups">
+            <field name="name">Administrator</field>
+            <field name="category_id" ref="module_category_activity_dashboard"/>
+            <field name="comment">Users can see all activities in the system</field>
+            <field name="implied_ids" eval="[(4, ref('group_activity_team'))]"/>
+        </record>
+
+        <!-- Record Rules for Activity Access -->
+        <record id="mail_activity_own_rule" model="ir.rule">
+            <field name="name">Mail Activity: Own Activities Only</field>
+            <field name="model_id" ref="mail.model_mail_activity"/>
+            <field name="domain_force">[('user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_activity_own'))]"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+
+        <record id="mail_activity_team_rule" model="ir.rule">
+            <field name="name">Mail Activity: Team Activities</field>
+            <field name="model_id" ref="mail.model_mail_activity"/>
+            <field name="domain_force">['|', ('user_id', '=', user.id), ('user_id', 'in', user.employee_id.child_ids.user_id.ids)]</field>
+            <field name="groups" eval="[(4, ref('group_activity_team'))]"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+
+        <record id="mail_activity_all_rule" model="ir.rule">
+            <field name="name">Mail Activity: All Activities</field>
+            <field name="model_id" ref="mail.model_mail_activity"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_activity_all'))]"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+    </data>
+</odoo>

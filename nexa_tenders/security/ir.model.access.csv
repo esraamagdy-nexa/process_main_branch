@@ -1,0 +1,16 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_master_division,master.division,model_master_division,,1,1,1,1
+access_sub_division,sub.division,model_sub_division,,1,1,1,1
+access_division_item,division.item,model_division_item,,1,1,1,1
+access_tender,tender,model_tender,,1,1,1,1
+access_client_selection_wizard,client.selection.wizard,model_client_selection_wizard,,1,1,1,1
+access_division_model_mapping,division.model.mapping,model_division_model_mapping,,1,1,1,1
+access_system_management_wizard,system.management.wizard,model_system_management_wizard,,1,1,1,1
+access_estimation_line,estimation.line,model_estimation_line,,1,1,1,1
+access_estimation_line_wizard,estimation.line.wizard,model_estimation_line_wizard,,1,1,1,1
+access_estimation_line_wizard_line,estimation.line.wizard.line,model_estimation_line_wizard_line,,1,1,1,1
+access_tender_estimation_lines_wizard,tender.estimation.lines.wizard,model_tender_estimation_lines_wizard,,1,1,1,1
+access_tender_estimation_lines_wizard_line,tender.estimation.lines.wizard.line,model_tender_estimation_lines_wizard_line,,1,1,1,1
+access_tender_set_to_draft_wizard,tender.set.to.draft.wizard,model_tender_set_to_draft_wizard,,1,1,1,1
+access_tender_division_lines_wizard,tender.division.lines.wizard,model_tender_division_lines_wizard,,1,1,1,1
+access_tender_division_lines_wizard_line,tender.division.lines.wizard.line,model_tender_division_lines_wizard_line,,1,1,1,1

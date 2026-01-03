@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_employee_form_inherit" model="ir.ui.view">
+        <field name="name">hr.employee.form.inherit</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_transfers" type="object" class="oe_stat_button" icon="fa-exchange">
+                    <field name="transfer_count" widget="statinfo" string="Transfers"/>
+                </button>
+            </div>
+            <field name="department_id" position="after">
+                <field name="last_transfer_date" readonly="1"/>
+            </field>
+        </field>
+    </record>
+</odoo>

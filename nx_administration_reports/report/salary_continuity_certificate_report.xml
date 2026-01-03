@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="salary_continuity_certificate_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+                        <div class="row" style="margin-bottom: 30px;">
+                            <div class="col-6" style="text-align: left;">
+                                <span>Date :</span>
+                                <span>
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </span>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <span>الكويت في :</span>
+                                <span>
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center; margin: 40px 0;">
+                            <h4 style="padding-bottom: 5px;">
+                                شهادة استمرارية تحويل راتب
+                            </h4>
+                            <br/>
+                            <h4 style="margin-top: 10px;">
+                                Salary Continuity Certificate
+                            </h4>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6" style="text-align: left; padding-right: 20px;">
+                                <div style="margin: 5px 0;">
+                                    <span>To :</span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>certifies that :</span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>Mr ( s ) :</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.name"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>Nationality :</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.country_id.name"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>Civil ID :</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.identification_id"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>Job Title :</span>
+                                    <span>
+                                        <t t-esc="o.job_id.name"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>Date of Hire</span>
+                                    <span><t t-esc="o.employee_id.contract_id.date_start"/></span>
+                                </div>
+
+                                <div style="margin: 5px 0;">
+                                    <div>Is still working for us, and his monthly salary is</div>
+                                    <div>as follows :</div>
+                                </div>
+
+                                <table style="width: 100%; margin: 5px 0; border: none;">
+                                    <tr>
+                                        <td style="padding: 5px 0;">
+                                            <strong>Basic Salary</strong>
+                                        </td>
+                                        <td style="padding: 5px 0; text-align: right;">
+                                            <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                            <strong>K.D</strong>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 5px 0; border-bottom: 2px solid #000;">
+                                            <strong>Allowances</strong>
+                                        </td>
+                                        <td style="padding: 5px 0; border-bottom: 2px solid #000; text-align: right;">
+                                            <strong>K.D</strong>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 5px 0;">
+                                            <strong>Total :</strong>
+                                        </td>
+                                        <td style="padding: 5px 0; text-align: right;">
+                                            <strong>K.D</strong>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <div style="margin: 5px 0;">
+                                    <div>The company transfer his salary to account no.</div>
+                                    <div style="text-align: center;">at the "<span style="padding: 0 70px;"></span>"
+                                    </div>
+                                    <div>as long as the said employee continues to undertakes his job duties, and the
+                                        company shall assume no responsibility accordingly.
+                                    </div>
+                                </div>
+
+                                <div style="margin: 5px 0;">
+                                    <div>This Certification is given to him upon his request without least
+                                        responsibility upon the company towards Third Parties .
+                                    </div>
+                                </div>
+
+                                <div style="margin: 5px 0;">
+                                    <div>
+                                        <strong>Note :</strong>
+                                    </div>
+                                    <div>This Certificate is Valid for<span style="padding: 0 50px;"></span>only.
+                                    </div>
+                                </div>
+
+                                <div style="margin-top: 40px; text-align: center;">
+                                    <div style="border-bottom: 1px solid #000; width: 200px; margin: 0 auto;"></div>
+                                    <div style="margin-top: 5px;">
+                                        <strong>Signature</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-6"
+                                 style="text-align: right; direction: rtl; padding-left: 20px; border-left: 2px solid #ccc;">
+                                <div style="margin: 5px 0;">
+                                    <span>السادة :</span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>نشهد بأن :</span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>السيد ( ة ) :</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.name"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>الجنسية :</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.country_id.name"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>الرقم المدنى :</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.identification_id"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>الوظيفة :</span>
+                                    <span>
+                                        <t t-esc="o.job_id.name"/>
+                                    </span>
+                                </div>
+                                <div style="margin: 5px 0;">
+                                    <span>تاريخ التعيين :</span>
+                                    <span><t t-esc="o.employee_id.contract_id.date_start"/></span>
+                                </div>
+
+                                <div style="margin: 5px 0;">
+                                    <div>ما زال مستمراً بعمله لديها ، وبتفاصيل راتبه الشهرى على النحو التالى :</div>
+                                    <br/>
+                                </div>
+
+                                <table style="width: 100%; margin: 5px 0;">
+                                    <tr>
+                                        <td style="padding: 5px 0; text-align: right;">
+                                            <strong>راتب أساسى</strong>
+                                        </td>
+                                        <td style="padding: 5px 0; text-align: left;">
+                                            <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                            <strong>د.ك</strong>
+                                        </td>
+
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 5px 0; border-bottom: 1px solid #000; text-align: right;">
+                                            <strong>بدلات</strong>
+                                        </td>
+                                        <td style="padding: 5px 0; border-bottom: 1px solid #000; text-align: left;">
+                                            <strong>د.ك</strong>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 5px 0; text-align: right;">
+                                            <strong>الإجمالى :</strong>
+                                        </td>
+                                        <td style="padding: 5px 0; text-align: left;">
+                                            <strong>د.ك</strong>
+                                        </td>
+                                    </tr>
+                                </table>
+
+
+                                <div style="margin: 5px 0;">
+                                    <div>ويحول راتبه إلى حساب رقم :</div>
+                                    <div>لدى "<span style="padding: 0 80px;"></span>" طالما استمر المذكور على رأس عمله ،
+                                        ودون تحمل الشركة أى مسئولية بموجب ذلك.
+                                    </div>
+                                </div>
+
+                                <div style="margin: 5px 0;">
+                                    <div>وقد منحت هذه الشهادة له بناء على طلبه دون إلتزامى مسئولية تتحملها الشركة تجاة
+                                        الغير .
+                                    </div>
+                                </div>
+
+                                <div style="margin: 5px 0;">
+                                    <div>
+                                        <strong>بملاحظة :</strong>
+                                    </div>
+                                    <div>هذه الشهادة صحيحة لمدة  <span style="padding: 0 50px;"></span>فقط من تاريخه .
+                                    </div>
+                                </div>
+                                <br/>
+                                <br/>
+                                <br/>
+                                <div style="margin-top: 40px; text-align: center;">
+                                    <div style="border-bottom: 1px solid #000; width: 200px; margin: 0 auto;"></div>
+                                    <div style="margin-top: 5px;">
+                                        <strong>التوقيع</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Portal users can only see their own loan records -->
+    <record id="portal_rule_own_loans" model="ir.rule">
+        <field name="name">Portal: Own Loan Requests</field>
+        <field name="model_id" ref="nexa_hr_loan_management.model_hr_employee_loan"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('employee_id', '=', user.portal_employee_id.id)]</field>
+    </record>
+
+    <!-- Portal users can only read/write/create/delete for Draft loans -->
+    <record id="portal_rule_own_loans_write" model="ir.rule">
+        <field name="name">Portal: Own Draft Loan Requests</field>
+        <field name="model_id" ref="nexa_hr_loan_management.model_hr_employee_loan"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('employee_id', '=', user.portal_employee_id.id), ('status', '=', 'draft')]</field>
+        <field name="perm_read" eval="True"/>
+        <field name="perm_write" eval="True"/>
+        <field name="perm_create" eval="True"/>
+        <field name="perm_unlink" eval="True"/>
+    </record>
+
+    <!-- Portal users can see their own employee record -->
+    <record id="portal_rule_own_employee_loan" model="ir.rule">
+        <field name="name">Portal: Own Employee Record (Loan)</field>
+        <field name="model_id" ref="hr.model_hr_employee"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('id', '=', user.portal_employee_id.id)]</field>
+    </record>
+
+    <!-- Portal users can see their own contracts -->
+    <record id="portal_rule_own_contract_loan" model="ir.rule">
+        <field name="name">Portal: Own Contract (Loan)</field>
+        <field name="model_id" ref="hr_contract.model_hr_contract"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('employee_id', '=', user.portal_employee_id.id)]</field>
+    </record>
+
+    <!-- Portal users can see loan installments for their loans -->
+    <record id="portal_rule_own_loan_installments" model="ir.rule">
+        <field name="name">Portal: Own Loan Installments</field>
+        <field name="model_id" ref="nexa_hr_loan_management.model_hr_loan_installment"/>
+        <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+        <field name="domain_force">[('loan_id.employee_id', '=', user.portal_employee_id.id)]</field>
+    </record>
+
+</odoo>

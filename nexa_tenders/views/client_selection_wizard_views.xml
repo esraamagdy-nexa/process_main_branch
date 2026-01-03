@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Client Selection Wizard Action -->
+    <record id="action_client_selection_wizard" model="ir.actions.act_window">
+        <field name="name">Select Clients for Call for Tenders</field>
+        <field name="res_model">client.selection.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Select clients to create Call for Tender records!
+            </p>
+        </field>
+    </record>
+
+    <!-- Client Selection Wizard Form View -->
+    <record id="view_client_selection_wizard_form" model="ir.ui.view">
+        <field name="name">client.selection.wizard.form</field>
+        <field name="model">client.selection.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Select Clients for Call for Tenders">
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Create Call for Tenders</h1>
+                        <p>Select the clients for which you want to create Call for Tender records.</p>
+                    </div>
+                    
+                    <group>
+                        <group string="Subcontractor Tender Information">
+                            <field name="subcontractor_tender_id" readonly="1"/>
+                            <field name="project" readonly="1"/>
+                            <field name="project_location" readonly="1"/>
+                            <field name="validity_date" readonly="1"/>
+                        </group>
+                        <group string="Tender Details">
+                            <field name="description" readonly="1"/>
+                            <field name="total_amount" readonly="1"/>
+                            <field name="currency_id" readonly="1"/>
+                            <field name="template" readonly="1"/>
+                        </group>
+                    </group>
+                    
+                    <group string="Client Selection">
+                        <field name="client_ids" widget="many2many_tags" options="{'no_create': True}" domain="[('is_company', '=', True)]"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_create_call_for_tenders" string="Create Call for Tenders" type="object" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

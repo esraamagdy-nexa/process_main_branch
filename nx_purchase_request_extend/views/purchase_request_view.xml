@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2025 NEXA
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0) -->
+<odoo>
+    <record id="view_purchase_request_form_readonly_lines" model="ir.ui.view">
+        <field name="name">purchase.request.form.readonly.lines</field>
+        <field name="model">purchase.request</field>
+        <field name="inherit_id" ref="purchase_request.view_purchase_request_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='line_ids']" position="attributes">
+                <attribute name="readonly">state in ('approved', 'done')</attribute>
+            </xpath>
+            <xpath expr="//field[@name='product_qty']" position="after">
+                <field name="unit_estimated_cost"/>
+            </xpath>
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='group_id']" position="after">
+                <field name="project_id" readonly="is_editable == False"/>
+                <field name="partner_id" readonly="is_editable == False"/>
+                <field name="payment_term_id" readonly="is_editable == False"/>
+            </xpath>
+            <xpath expr="//form/header/button[@name='%(purchase_request.action_purchase_request_line_make_purchase_order)d']"
+                   position="attributes">
+                <attribute name="groups">purchase.group_purchase_user,purchase.group_purchase_manager</attribute>
+                <attribute name="invisible">state != 'approved'</attribute>
+            </xpath>
+            <xpath expr="//button[@name='button_draft']" position="attributes">
+                <attribute name="invisible">state == 'done'</attribute>
+            </xpath>
+            <xpath expr="//field[@name='assigned_to']" position="after">
+                <field name="buyer_id" readonly="is_editable == False"/>
+                <field name="employee_id" readonly="is_editable == False"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="purchase_request.purchase_request_form_action">
+        <field name="context">{"group_by": ["requested_by", "date_start:month"]}</field>
+    </record>
+
+
+</odoo>

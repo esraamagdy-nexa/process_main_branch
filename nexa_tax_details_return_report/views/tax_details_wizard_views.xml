@@ -1,0 +1,51 @@
+<odoo>
+    <record id="view_tax_details_wizard_form" model="ir.ui.view">
+        <field name="name">tax.details.wizard.form</field>
+        <field name="model">tax.details.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Tax Details Report">
+                <group>
+                    <field name="company_id"/>
+                    <field name="fiscal_year_id"/>
+                    <field name="period_type"/>
+                    <field name="govt_type"/>
+                </group>
+
+                <group string="Period Selection" invisible="period_type == 'custom'">
+                    <field name="year" required="period_type != 'custom'"/>
+                    <field name="month" invisible="period_type != 'monthly'" required="period_type == 'monthly'"/>
+                    <field name="quarter" invisible="period_type != 'quarterly'" required="period_type == 'quarterly'"/>
+                </group>
+
+                <group string="Custom Date Range" invisible="period_type != 'custom'">
+                    <field name="date_from" required="period_type == 'custom'"/>
+                    <field name="date_to" required="period_type == 'custom'"/>
+                </group>
+
+                <group string="Selected Period" invisible="period_type == 'custom'">
+                    <field name="computed_date_from" widget="date"/>
+                    <field name="computed_date_to" widget="date"/>
+                </group>
+
+                <footer>
+                    <button string="Print" type="object" name="action_print" class="btn-primary"/>
+                    <button string="Cancel" class="btn-light" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_tax_details_wizard" model="ir.actions.act_window">
+        <field name="name">Tax Details Return Report</field>
+        <field name="res_model">tax.details.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_tax_details_wizard_form"/>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_tax_details_report"
+              name="Tax Details Return"
+              parent="account.account_reports_legal_statements_menu"
+              action="action_tax_details_wizard"
+              sequence="99"/>
+</odoo>

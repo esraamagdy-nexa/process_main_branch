@@ -1,0 +1,3790 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_tenders
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-19 10:22+0000\n"
+"PO-Revision-Date: 2025-11-19 13:03+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__code
+msgid "Technical Code"
+msgstr "الكود التقني"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__display_code
+msgid "Display Code"
+msgstr "كود العرض"
+
+#. module: nexa_tenders
+#: code:addons/nexa_tenders/models/master_division.py:0
+msgid "Creation of master divisions is restricted to predefined data."
+msgstr "إنشاء الأقسام الرئيسية مقيد بالبيانات المحددة مسبقًا."
+
+#. module: nexa_tenders
+#: code:addons/nexa_tenders/models/master_division.py:0
+msgid "Technical Code is immutable; use Display Code for user-facing changes."
+msgstr "الكود التقني غير قابل للتعديل؛ استخدم كود العرض للتغييرات الظاهرة للمستخدم."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "&gt;"
+msgstr "&gt;"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_dashboard
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_kanban
+msgid "<i class=\"fa fa-building\" title=\"Client\"/>"
+msgstr "<i class=\"fa fa-building\" title=\"العميل\"/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_kanban_unified
+msgid "<i class=\"fa fa-calendar\" title=\"Created Date\"/> Created:"
+msgstr "<i class=\"fa fa-calendar\" title=\"تاريخ الإنشاء\"/> تاريخ الإنشاء:"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_dashboard
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_kanban
+msgid "<i class=\"fa fa-calendar\" title=\"Issue Date\"/>"
+msgstr "<i class=\"fa fa-calendar\" title=\"تاريخ الإصدار\"/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "<i class=\"fa fa-cogs\" title=\"System Settings\"/> System Management Dashboard"
+msgstr "<i class=\"fa fa-cogs\" title=\"إعدادات النظام\"/> لوحة معلومات إدارة النظام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_kanban_unified
+msgid "<i class=\"fa fa-cube\" title=\"Model\"/> Model:"
+msgstr "<i class=\"fa fa-cube\" title=\"Model\"/> النموذج:"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid ""
+"<i class=\"fa fa-info-circle\" title=\"Information\"/> Select the divisions that apply to this "
+"tender. \n"
+"                                This will help organize and categorize your tender components."
+msgstr ""
+"<i class=\"fa fa-info-circle\" title=\"Information\"/> حدد الأقسام التي تنطبق على هذه المناقصة. "
+"سيساعدك هذا على تنظيم وتصنيف مكونات مناقصتك."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid ""
+"<i class=\"fa fa-info-circle\" title=\"Information\"/> This section provides detailed information "
+"about the model structure and configuration."
+msgstr ""
+"<i class=\"fa fa-info-circle\" title=\"المعلومات\"/> يوفر هذا القسم معلومات مفصلة حول بنية النموذج "
+"وتكوينه."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid ""
+"<i class=\"fa fa-info-circle\" title=\"Information\"/> This section shows the access rights "
+"associated with this predefined model.\n"
+"                                Use the Actions page to manage permissions for this model."
+msgstr ""
+"<i class=\"fa fa-info-circle\" title=\"Information\"/> يعرض هذا القسم صلاحيات الوصول المرتبطة بهذا "
+"النموذج المُحدد مسبقًا.\n"
+"استخدم صفحة \"الإجراءات\" لإدارة صلاحيات هذا النموذج."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_dashboard
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_kanban
+msgid "<i class=\"fa fa-map-marker\" title=\"Location\"/>"
+msgstr "<i class=\"fa fa-map-marker\" title=\"الموقع\"/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_dashboard
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_kanban
+msgid "<i class=\"fa fa-money\" title=\"Total Amount\"/>"
+msgstr "<i class=\"fa fa-money\" title=\"المبلغ الإجمالي\"/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_kanban_unified
+msgid "<i class=\"fa fa-users\" title=\"User Group\"/>"
+msgstr "<i class=\"fa fa-users\" title=\"مجموعة المستخدمين\"/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_kanban_unified
+msgid "<small class=\"text-muted\">Create</small><br/>"
+msgstr "<small class=\"text-muted\">إنشاء</small><br/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_kanban_unified
+msgid "<small class=\"text-muted\">Delete</small><br/>"
+msgstr "<small class=\"text-muted\">حذف</small><br/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "<small class=\"text-muted\">For system-wide operations like cleanup and bulk actions</small>"
+msgstr "<small class=\"text-muted\">للعمليات على مستوى النظام مثل التنظيف والإجراءات المجمعة</small>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_kanban_unified
+msgid "<small class=\"text-muted\">Read</small><br/>"
+msgstr "<small class=\"text-muted\">اقرأ</small><br/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_kanban_unified
+msgid "<small class=\"text-muted\">Write</small><br/>"
+msgstr "<small class=\"text-muted\">كتابة</small><br/>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "<span class=\"o_stat_text\">Access Rights</span>"
+msgstr "<span class=\"o_stat_text\">حقوق الوصول</span>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "<span class=\"o_stat_text\">Model Details</span>"
+msgstr "<span class=\"o_stat_text\">تفاصيل النموذج</span>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_project_form_tender_button
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_sale_order_form_tender_button
+msgid "<span class=\"o_stat_text\">Tender</span>"
+msgstr "<span class=\"o_stat_text\">المناقصة</span>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "<span class=\"text-muted me-2\">Project:</span>"
+msgstr "<span class=\"text-muted me-2\">المشروع:</span>"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "<span class=\"text-muted me-2\">Tender Name:</span>"
+msgstr "<span class=\"text-muted me-2\">اسم المناقصة:</span>"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid "<strong>Calendar:</strong> Timeline view of tender dates and deadlines"
+msgstr "<strong>التقويم:</strong> عرض زمني لتواريخ المناقصات والمواعيد النهائية"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "<strong>Form:</strong> Complete access right configuration"
+msgstr "<strong>النموذج:</strong> إعداد كامل لحقوق الوصول"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "<strong>Form:</strong> Individual model configuration and management"
+msgstr "<strong>النموذج:</strong> إعداد وإدارة النموذج الفردي"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "<strong>Graph:</strong> Analytics and trends of model usage"
+msgstr "<strong>الرسم البياني:</strong> تحليلات واتجاهات استخدام النموذج"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid "<strong>Graph:</strong> Analytics and trends of your tender data"
+msgstr "<strong>الرسم البياني:</strong> تحليلات واتجاهات بيانات المناقصات الخاصة بك"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "<strong>Graph:</strong> Analytics of permission distribution"
+msgstr "<strong>الرسم البياني:</strong> تحليلات توزيع الأذونات"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "<strong>Kanban:</strong> Visual overview of model status and management"
+msgstr "<strong>كانبان:</strong> نظرة عامة مرئية على حالة النموذج وإدارته"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "<strong>Kanban:</strong> Visual overview of permission status"
+msgstr "<strong>كانبان:</strong> نظرة عامة مرئية على حالة الأذونات"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid "<strong>Kanban:</strong> Visual overview of tender status and progress"
+msgstr "<strong>كانبان:</strong> نظرة عامة مرئية على حالة المناقصة وتقدمها"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid "<strong>List:</strong> Detailed table view with all tender information"
+msgstr "<strong>القائمة:</strong> عرض جدول مفصل بجميع معلومات المناقصة"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "<strong>List:</strong> Detailed table view with bulk operations"
+msgstr "<strong>القائمة:</strong> عرض جدول مفصل مع عمليات مجمعة"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "<strong>List:</strong> Detailed table view with bulk permission management"
+msgstr "<strong>القائمة:</strong> عرض جدول مفصل مع إدارة الأذونات المجمعة"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid "<strong>Pivot:</strong> Advanced analysis and reporting capabilities"
+msgstr "<strong>المحور:</strong> قدرات تحليل وإعداد تقارير متقدمة"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "<strong>Pivot:</strong> Advanced analysis of access patterns"
+msgstr "<strong>المحور:</strong> تحليل متقدم لأنماط الوصول"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "<strong>Pivot:</strong> Advanced analysis of model data"
+msgstr "<strong>المحور:</strong> تحليل متقدم لبيانات النموذج"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_access_rights_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_kanban_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Access Rights"
+msgstr "حقوق الوصول"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__access_rights_info
+msgid "Access Rights Information"
+msgstr "معلومات حقوق الوصول"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_access_rights_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "Access Rights Management"
+msgstr "إدارة حقوق الوصول"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_needaction
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_needaction
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_needaction
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_needaction
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Actions"
+msgstr "الإجراءات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__is_active
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__active
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_kanban_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Active"
+msgstr "نشط"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Active Status"
+msgstr "الحالة النشطة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_exception_decoration
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_exception_decoration
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_exception_decoration
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_exception_decoration
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_state
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_state
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_state
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_state
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_type_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_type_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_type_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_type_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "All Permissions"
+msgstr "جميع الأذونات"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_all_tenders
+msgid "All Tenders"
+msgstr "جميع المناقصات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__dynamic_view_ids
+msgid "All dynamic views created for this division"
+msgstr "جميع العروض الديناميكية التي تم إنشاؤها لهذا القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__analytical_account
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__analytical_account
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__analytical_account
+msgid "Analytical Account"
+msgstr "الحساب التحليلي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__analytical_account_ids
+msgid "Analytical Accounts"
+msgstr "الحسابات التحليلية"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_attachment_count
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_attachment_count
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_attachment_count
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_attachment_count
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__available_analytical_account_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__available_analytical_account_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__available_analytical_account_ids
+msgid "Available Analytical Accounts"
+msgstr "الحسابات التحليلية المتاحة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_base_division_line
+msgid "Base Division Line"
+msgstr "خط القسم الأساسي"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Basic Information"
+msgstr "المعلومات الأساسية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div50
+msgid "Basic Material Sciences and Methods Line Items"
+msgstr "عناصر خط علوم المواد الأساسية والطرق"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div50_line_ids
+msgid "Basic Material Sciences and Methods Lines"
+msgstr "خطوط علوم المواد الأساسية والطرق"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_wizard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_line_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_set_to_draft_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Cannot activate new divisions when tender is confirmed."
+msgstr "لا يمكن تفعيل الأقسام الجديدة عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/predefined_divisions.py:0
+msgid "Cannot create division lines when tender is confirmed."
+msgstr "لا يمكن إنشاء خطوط التقسيم عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/estimation_line.py:0
+msgid "Cannot create estimation lines when tender is confirmed."
+msgstr "لا يمكن إنشاء خطوط تقدير عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Cannot deactivate division \"%s\" when tender is confirmed."
+msgstr "لا يمكن إلغاء تنشيط القسم \"%s\" عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/predefined_divisions.py:0
+msgid "Cannot delete division lines when tender is confirmed."
+msgstr "لا يمكن حذف خطوط التقسيم عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/estimation_line.py:0
+msgid "Cannot delete estimation lines when tender is confirmed."
+msgstr "لا يمكن حذف أسطر التقدير عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Cannot modify \"Select All Divisions\" when tender is confirmed."
+msgstr "لا يمكن تعديل \"تحديد جميع الأقسام\" عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/predefined_divisions.py:0
+msgid "Cannot modify division lines when tender is confirmed."
+msgstr "لا يمكن تعديل خطوط التقسيم عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Cannot modify divisions when tender is confirmed."
+msgstr "لا يمكن تعديل الأقسام عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/estimation_line.py:0
+msgid "Cannot modify estimation lines when tender is confirmed."
+msgstr "لا يمكن تعديل أسطر التقدير عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Cannot modify tender when it is confirmed."
+msgstr "لا يمكن تعديل المقايسة عند تأكيدها."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/estimation_line_wizard.py:0
+msgid "Cannot save estimation lines when tender is confirmed."
+msgstr "لا يمكن حفظ أسطر التقدير عند تأكيد المقايسة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+#: code:addons/nexa_tenders/models/tender_set_to_draft_wizard.py:0
+msgid ""
+"Cannot set tender to draft when project or quotation has been created. Please delete them first."
+msgstr "لا يمكن ضبط المقايسة كمسودة بعد إنشاء المشروع أو عرض الأسعار. يُرجى حذفهما أولاً."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "Cleanup"
+msgstr "تنظيف"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Cleanup Orphaned Access Rights"
+msgstr "تنظيف حقوق الوصول اليتيمة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__client
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Client"
+msgstr "العميل"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_client_selection_wizard
+msgid "Client Selection Wizard for Subcontractor Tenders"
+msgstr "معالج اختيار العميل لمناقصات المقاولين من الباطن"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_wizard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__code
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__code
+msgid "Code"
+msgstr "الكود"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div27
+msgid "Communications Line Items"
+msgstr "عناصر خط الاتصالات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div27_line_ids
+msgid "Communications Lines"
+msgstr "خطوط الاتصالات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__price_computed
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__price_computed
+msgid "Computed Price"
+msgstr "السعر المحسوب"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_concrete_checkbox
+msgid "Concrete"
+msgstr "الخرسانة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_concrete_checkbox_code
+msgid "Concrete - Code"
+msgstr "الخرسانة - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_concrete_checkbox_description
+msgid "Concrete - Description"
+msgstr "الخرسانة - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_concrete_checkbox_name
+msgid "Concrete - Name"
+msgstr "الخرسانة - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div03
+msgid "Concrete Line Items"
+msgstr "عناصر خط الخرسانة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div03_line_ids
+msgid "Concrete Lines"
+msgstr "خطوط الخرسانة"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_tenders_configuration
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields.selection,name:nexa_tenders.selection__tender__state__confirmed
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_conveying_equipment_checkbox
+msgid "Conveying Equipment"
+msgstr "معدات النقل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_conveying_equipment_checkbox_code
+msgid "Conveying Equipment - Code"
+msgstr "معدات النقل - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_conveying_equipment_checkbox_description
+msgid "Conveying Equipment - Description"
+msgstr "معدات النقل - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_conveying_equipment_checkbox_name
+msgid "Conveying Equipment - Name"
+msgstr "معدات النقل - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div14
+msgid "Conveying Equipment Line Items"
+msgstr "عناصر خط معدات النقل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div14_line_ids
+msgid "Conveying Equipment Lines"
+msgstr "خطوط معدات النقل"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+msgid "Create"
+msgstr "إنشاء"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Create Access Rights for All Models"
+msgstr "إنشاء حقوق الوصول لجميع النماذج"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Create Date"
+msgstr "تاريخ الإنشاء"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Create Permission"
+msgstr "إنشاء إذن"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Create Project & Quotation"
+msgstr "إنشاء المشروع والعرض"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Create This Model's Rights"
+msgstr "إنشاء حقوق هذا النموذج"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_own_tenders
+msgid "Create your first own tender!"
+msgstr "أنشئ أول مناقصة خاصة بك!"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+msgid "Created"
+msgstr "تم الإنشاء"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Created This Month"
+msgstr "تم الإنشاء هذا الشهر"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Created This Quarter"
+msgstr "تم الإنشاء هذا الربع"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Created This Year"
+msgstr "تم الإنشاء هذا العام"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__create_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__create_uid
+msgid "Created by"
+msgstr "تم الإنشاء بواسطة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__create_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__create_date
+msgid "Created on"
+msgstr "تم الإنشاء في"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__currency_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Current Qty"
+msgstr "الكمية الحالية"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Current Quantity"
+msgstr "الكمية الحالية"
+
+#. module: nexa_tenders
+#: model:ir.model.constraint,message:nexa_tenders.constraint_ir_model_fields_name_manual_field
+msgid "Custom fields must have a name that starts with 'x_' or 'nx_'!"
+msgstr "يجب أن تبدأ الحقول المخصصة باسم يبدأ بـ 'x_' أو 'nx_'!"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_tender_dashboard
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__name
+msgid "Dashboard Name"
+msgstr "اسم لوحة التحكم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_tender__tax_rate
+msgid "Default tax rate applied to division lines"
+msgstr "معدل الضريبة الافتراضي المطبق على خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr "وحدة القياس الافتراضية المستخدمة لجميع عمليات المخزون."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+msgid "Delete"
+msgstr "حذف"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Delete Permission"
+msgstr "حذف إذن"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__description
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__description
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__description_ar
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__description_ar
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__description_ar
+msgid "Description (Arabic)"
+msgstr "الوصف (عربي)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__description_en
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__description_en
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__description_en
+msgid "Description (English)"
+msgstr "الوصف (إنجليزي)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__display_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__division_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__division_name
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Division"
+msgstr "القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div00_total_amount
+msgid "Division 00 Total"
+msgstr "إجمالي القسم 00"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div01_total_amount
+msgid "Division 01 Total"
+msgstr "إجمالي القسم 01"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div02_total_amount
+msgid "Division 02 Total"
+msgstr "إجمالي القسم 02"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div03_total_amount
+msgid "Division 03 Total"
+msgstr "إجمالي القسم 03"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div04_total_amount
+msgid "Division 04 Total"
+msgstr "إجمالي القسم 04"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div05_total_amount
+msgid "Division 05 Total"
+msgstr "إجمالي القسم 05"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div06_total_amount
+msgid "Division 06 Total"
+msgstr "إجمالي القسم 06"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div07_total_amount
+msgid "Division 07 Total"
+msgstr "إجمالي القسم 07"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div08_total_amount
+msgid "Division 08 Total"
+msgstr "إجمالي القسم 08"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div09_total_amount
+msgid "Division 09 Total"
+msgstr "إجمالي القسم 09"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div10_total_amount
+msgid "Division 10 Total"
+msgstr "إجمالي القسم 10"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div11_total_amount
+msgid "Division 11 Total"
+msgstr "إجمالي القسم 11"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div12_total_amount
+msgid "Division 12 Total"
+msgstr "إجمالي القسم 12"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div13_total_amount
+msgid "Division 13 Total"
+msgstr "إجمالي القسم 13"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div14_total_amount
+msgid "Division 14 Total"
+msgstr "إجمالي القسم 14"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div21_total_amount
+msgid "Division 21 Total"
+msgstr "إجمالي القسم 21"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div22_total_amount
+msgid "Division 22 Total"
+msgstr "إجمالي القسم 22"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div23_total_amount
+msgid "Division 23 Total"
+msgstr "إجمالي القسم 23"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div25_total_amount
+msgid "Division 25 Total"
+msgstr "إجمالي القسم 25"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div26_total_amount
+msgid "Division 26 Total"
+msgstr "إجمالي القسم 26"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div27_total_amount
+msgid "Division 27 Total"
+msgstr "إجمالي القسم 27"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div28_total_amount
+msgid "Division 28 Total"
+msgstr "إجمالي القسم 28"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div31_total_amount
+msgid "Division 31 Total"
+msgstr "إجمالي القسم 31"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div32_total_amount
+msgid "Division 32 Total"
+msgstr "إجمالي القسم 32"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div33_total_amount
+msgid "Division 33 Total"
+msgstr "إجمالي القسم 33"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div34_total_amount
+msgid "Division 34 Total"
+msgstr "إجمالي القسم 34"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div35_total_amount
+msgid "Division 35 Total"
+msgstr "إجمالي القسم 35"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div40_total_amount
+msgid "Division 40 Total"
+msgstr "إجمالي القسم 40"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div41_total_amount
+msgid "Division 41 Total"
+msgstr "إجمالي القسم 41"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div42_total_amount
+msgid "Division 42 Total"
+msgstr "إجمالي القسم 42"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div43_total_amount
+msgid "Division 43 Total"
+msgstr "إجمالي القسم 43"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div44_total_amount
+msgid "Division 44 Total"
+msgstr "إجمالي القسم 44"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div45_total_amount
+msgid "Division 45 Total"
+msgstr "إجمالي القسم 45"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div46_total_amount
+msgid "Division 46 Total"
+msgstr "إجمالي القسم 46"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div48_total_amount
+msgid "Division 48 Total"
+msgstr "إجمالي القسم 48"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div49_total_amount
+msgid "Division 49 Total"
+msgstr "إجمالي القسم 49"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div50_total_amount
+msgid "Division 50 Total"
+msgstr "إجمالي القسم 50"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_line_form
+msgid "Division Information"
+msgstr "معلومات القسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_division_item
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__division_item_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__division_item_id
+msgid "Division Item"
+msgstr "عنصر القسم"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_division_item
+msgid "Division Items"
+msgstr "عناصر القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__division_line_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__division_line_id
+msgid "Division Line"
+msgstr "خط القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__division_line_code
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__division_line_code
+msgid "Division Line Code"
+msgstr "كود خط القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__division_line_item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__division_line_item_name
+msgid "Division Line Item"
+msgstr "عنصر خط القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__division_line_model
+msgid "Division Line Model"
+msgstr "نموذج خط القسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_division_model_mapping
+msgid "Division Model Mapping"
+msgstr "تعيين نموذج القسم"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Division Models"
+msgstr "نماذج القسم"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Divisions"
+msgstr "الأقسام"
+
+#. module: nexa_tenders
+#: model:ir.model.fields.selection,name:nexa_tenders.selection__tender__state__draft
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__dynamic_field_name
+msgid "Dynamic Field Name"
+msgstr "اسم الحقل الديناميكي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__dynamic_model_name
+msgid "Dynamic Model Name"
+msgstr "اسم النموذج الديناميكي"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_master_division_form
+msgid "Dynamic Publishing"
+msgstr "النشر الديناميكي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__dynamic_view_ids
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_master_division_form
+msgid "Dynamic Views"
+msgstr "العروض الديناميكية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__dynamic_views_summary
+msgid "Dynamic Views Summary"
+msgstr "ملخص العروض الديناميكية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div31
+msgid "Earthwork Line Items"
+msgstr "عناصر خط أعمال الحفر"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div31_line_ids
+msgid "Earthwork Lines"
+msgstr "خطوط أعمال الحفر"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div26
+msgid "Electrical Line Items"
+msgstr "عناصر الخط الكهربائي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div26_line_ids
+msgid "Electrical Lines"
+msgstr "الخطوط الكهربائية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div48
+msgid "Electrical Power Generation Line Items"
+msgstr "عناصر خط توليد الطاقة الكهربائية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div48_line_ids
+msgid "Electrical Power Generation Lines"
+msgstr "خطوط توليد الطاقة الكهربائية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div28
+msgid "Electronic Safety and Security Line Items"
+msgstr "عناصر خط السلامة والأمان الإلكتروني"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div28_line_ids
+msgid "Electronic Safety and Security Lines"
+msgstr "خطوط السلامة والأمان الإلكتروني"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Enter tender description..."
+msgstr "أدخل وصف المناقصة..."
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div11
+msgid "Equipment Line Items"
+msgstr "عناصر خط المعدات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div11_line_ids
+msgid "Equipment Lines"
+msgstr "خطوط المعدات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__estimate_name
+msgid "Estimate Name"
+msgstr "اسم التقدير"
+
+#. module: nexa_tenders
+#: model:ir.model.fields.selection,name:nexa_tenders.selection__tender__state__estimation
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Estimation"
+msgstr "التقدير"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_line_form
+msgid "Estimation Details"
+msgstr "تفاصيل التقدير"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_estimation_line
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__estimation_line_id
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_line_form
+msgid "Estimation Line"
+msgstr "خط التقدير"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_estimation_line_wizard_line
+msgid "Estimation Line Wizard Line"
+msgstr "خط معالج خط التقدير"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_estimation_line
+#: model:ir.actions.act_window,name:nexa_tenders.action_estimation_line_wizard
+#: model:ir.actions.act_window,name:nexa_tenders.action_tender_estimation_lines_wizard
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__estimation_line_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__estimation_line_ids
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_list
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_wizard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Estimation Lines"
+msgstr "خطوط التقدير"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_pivot
+msgid "Estimation Lines Analysis"
+msgstr "تحليل خطوط التقدير"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__estimation_lines_count
+msgid "Estimation Lines Count"
+msgstr "عدد خطوط التقدير"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_estimation_line_wizard
+msgid "Estimation Lines Wizard"
+msgstr "معالج خطوط التقدير"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div02
+msgid "Existing Conditions Line Items"
+msgstr "عناصر خط الظروف الموجودة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div02_line_ids
+msgid "Existing Conditions Lines"
+msgstr "خطوط الظروف الموجودة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div32
+msgid "Exterior Improvements Line Items"
+msgstr "عناصر خط التحسينات الخارجية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div32_line_ids
+msgid "Exterior Improvements Lines"
+msgstr "خطوط التحسينات الخارجية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_ir_model_fields
+msgid "Fields"
+msgstr "الحقول"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Financial Information"
+msgstr "المعلومات المالية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_finishes_checkbox
+msgid "Finishes"
+msgstr "التشطيبات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_finishes_checkbox_code
+msgid "Finishes - Code"
+msgstr "التشطيبات - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_finishes_checkbox_description
+msgid "Finishes - Description"
+msgstr "التشطيبات - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_finishes_checkbox_name
+msgid "Finishes - Name"
+msgstr "التشطيبات - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div09
+msgid "Finishes Line Items"
+msgstr "عناصر خط التشطيبات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div09_line_ids
+msgid "Finishes Lines"
+msgstr "خطوط التشطيبات"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div21
+msgid "Fire Suppression Line Items"
+msgstr "عناصر خط إطفاء الحرائق"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div21_line_ids
+msgid "Fire Suppression Lines"
+msgstr "خطوط إطفاء الحرائق"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_follower_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_follower_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_follower_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_follower_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_partner_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_partner_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_partner_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_partner_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__activity_type_icon
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__activity_type_icon
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__activity_type_icon
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__activity_type_icon
+#: model:ir.model.fields,help:nexa_tenders.field_tender__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_furnishings_checkbox
+msgid "Furnishings"
+msgstr "المفروشات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_furnishings_checkbox_code
+msgid "Furnishings - Code"
+msgstr "المفروشات - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_furnishings_checkbox_description
+msgid "Furnishings - Description"
+msgstr "المفروشات - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_furnishings_checkbox_name
+msgid "Furnishings - Name"
+msgstr "المفروشات - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div12
+msgid "Furnishings Line Items"
+msgstr "بنود خط المفروشات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div12_line_ids
+msgid "Furnishings Lines"
+msgstr "خطوط الأثاث"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_general_requirements_checkbox
+msgid "General Requirements"
+msgstr "المتطلبات العامة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_general_requirements_checkbox_code
+msgid "General Requirements - Code"
+msgstr "المتطلبات العامة - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_general_requirements_checkbox_description
+msgid "General Requirements - Description"
+msgstr "المتطلبات العامة - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_general_requirements_checkbox_name
+msgid "General Requirements - Name"
+msgstr "المتطلبات العامة - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div01
+msgid "General Requirements Line Items"
+msgstr "عناصر خط المتطلبات العامة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div01_line_ids
+msgid "General Requirements Lines"
+msgstr "خطوط المتطلبات العامة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Global Access Rights Management"
+msgstr "إدارة حقوق الوصول العالمية"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Group"
+msgstr "المجموعة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Group By"
+msgstr "التجميع حسب"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div23
+msgid "HVAC Line Items"
+msgstr "عناصر خط التدفئة والتهوية وتكييف الهواء"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div23_line_ids
+msgid "HVAC Lines"
+msgstr "خطوط التدفئة والتهوية وتكييف الهواء"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__has_message
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__has_message
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__has_message
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__has_message
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "High Value"
+msgstr "قيمة عالية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_exception_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_exception_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_exception_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_exception_icon
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__activity_exception_icon
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__activity_exception_icon
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__activity_exception_icon
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__activity_exception_icon
+#: model:ir.model.fields,help:nexa_tenders.field_tender__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__message_needaction
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__message_needaction
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__message_needaction
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__message_needaction
+#: model:ir.model.fields,help:nexa_tenders.field_tender__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__message_has_error
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__message_has_sms_error
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__message_has_error
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__message_has_sms_error
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__message_has_error
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__message_has_sms_error
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__message_has_error
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__message_has_sms_error
+#: model:ir.model.fields,help:nexa_tenders.field_tender__message_has_error
+#: model:ir.model.fields,help:nexa_tenders.field_tender__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، تحتوي بعض الرسائل على خطأ في التسليم."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_kanban_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Inactive"
+msgstr "غير نشط"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div45
+msgid "Industry-Specific Manufacturing Equipment Line Items"
+msgstr "عناصر خط معدات التصنيع الخاصة بالصناعة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div45_line_ids
+msgid "Industry-Specific Manufacturing Equipment Lines"
+msgstr "خطوط معدات التصنيع الخاصة بالصناعة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div25
+msgid "Integrated Automation Line Items"
+msgstr "عناصر خط الأتمتة المتكاملة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div25_line_ids
+msgid "Integrated Automation Lines"
+msgstr "خطوط الأتمتة المتكاملة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_is_follower
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_is_follower
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_is_follower
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_is_follower
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__is_tender_confirmed
+msgid "Is Tender Confirmed"
+msgstr "هل المناقصة مؤكدة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_account_bank_statement_line__is_tender_invoice
+#: model:ir.model.fields,field_description:nexa_tenders.field_account_move__is_tender_invoice
+#: model:ir.model.fields,field_description:nexa_tenders.field_account_move_line__is_tender_invoice
+msgid "Is Tender Invoice"
+msgstr "فاتورة مناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__issue_date
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Issue Date"
+msgstr "تاريخ الإصدار"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Issue Information"
+msgstr "معلومات الإصدار"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__issue_number
+msgid "Issue Number"
+msgstr "رقم الإصدار"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_division_item
+msgid "Item"
+msgstr "العنصر"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__item_name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__item_name
+msgid "Item Name"
+msgstr "اسم العنصر"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__item_ids
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_sub_division_form
+msgid "Items"
+msgstr "العناصر"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_account_move_line
+msgid "Journal Item"
+msgstr "عنصر اليومية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__write_uid
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_system_management_wizard__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__write_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "List All Predefined Models"
+msgstr "قائمة جميع النماذج المحددة مسبقاً"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Maintenance Operations"
+msgstr "عمليات الصيانة"
+
+#. module: nexa_tenders
+#: model:ir.module.category,description:nexa_tenders.module_category_nexa_tenders
+msgid "Manage tender approval stages and access rights"
+msgstr "إدارة مراحل الموافقة على المناقصات وحقوق الوصول"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_management_dashboard
+#: model:ir.ui.menu,name:nexa_tenders.menu_management_dashboard
+msgid "Management Dashboard"
+msgstr "لوحة تحكم الإدارة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__margin
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__margin
+msgid "Margin (%)"
+msgstr "الهامش (%)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_masonry_checkbox
+msgid "Masonry"
+msgstr "البناء"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_masonry_checkbox_code
+msgid "Masonry - Code"
+msgstr "البناء - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_masonry_checkbox_description
+msgid "Masonry - Description"
+msgstr "البناء - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_masonry_checkbox_name
+msgid "Masonry - Name"
+msgstr "البناء - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div04
+msgid "Masonry Line Items"
+msgstr "عناصر خبنود خط البناءط البناء"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div04_line_ids
+msgid "Masonry Lines"
+msgstr "خطوط البناء"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_master_division
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_ir_ui_view__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_website_controller_page__master_division_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_website_page__master_division_id
+#: model:ir.ui.menu,name:nexa_tenders.menu_master_division
+msgid "Master Division"
+msgstr "القسم الرئيسي"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_master_division
+msgid "Master Divisions"
+msgstr "الأقسام الرئيسية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div41
+msgid "Material Processing and Handling Equipment Line Items"
+msgstr "عناصر خط معدات معالجة وتداول المواد"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div41_line_ids
+msgid "Material Processing and Handling Equipment Lines"
+msgstr "خطوط معدات معالجة وتداول المواد"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_has_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_has_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_has_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_has_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_nx_metals_checkbox
+msgid "Metals"
+msgstr "المعادن"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_nx_metals_checkbox_code
+msgid "Metals - Code"
+msgstr "المعادن - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_nx_metals_checkbox_description
+msgid "Metals - Description"
+msgstr "المعادن - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_nx_metals_checkbox_name
+msgid "Metals - Name"
+msgstr "المعادن - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div05
+msgid "Metals Line Items"
+msgstr "عناصر خط المعادن"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div05_line_ids
+msgid "Metals Lines"
+msgstr "خطوط المعادن"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Model"
+msgstr "النموذج"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_ir_model_access
+msgid "Model Access"
+msgstr "الوصول للنموذج "
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Model Actions"
+msgstr "إجراءات النموذج"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__model_description
+msgid "Model Description"
+msgstr "وصف النموذج"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__model_details_info
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Model Details"
+msgstr "تفاصيل النموذج"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__model_name
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Model Name"
+msgstr "اسم النموذج"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_ir_model
+msgid "Models"
+msgstr "النماذج "
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+msgid "Modified"
+msgstr "معدل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__my_activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__my_activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__my_activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__my_activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__name
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__name
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_list
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Name"
+msgstr "الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__name_ar
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__name_ar
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__name_ar
+msgid "Name (Arabic)"
+msgstr "الاسم (عربي)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__name_en
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__name_en
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__name_en
+msgid "Name (English)"
+msgstr "الاسم (إنجليزي)"
+
+#. module: nexa_tenders
+#: model:ir.module.category,name:nexa_tenders.module_category_nexa_tenders
+msgid "Nexa Tenders"
+msgstr "مناقصات نيكسا"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_calendar_event_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_calendar_event_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_calendar_event_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_calendar_event_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_date_deadline
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_summary
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_summary
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_summary
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_summary
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_type_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_type_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_type_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_type_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "No analytical plan found. Please create an analytical plan first."
+msgstr "لم يتم العثور على خطة تحليلية. يُرجى إنشاء خطة تحليلية أولاً."
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_analytics
+msgid "No analytics data available!"
+msgstr "لا توجد بيانات تحليلية متاحة!"
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "No project has been created for this tender yet."
+msgstr "لم يتم إنشاء أي مشروع لهذه المقايسات بعد."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "No quotation has been created for this tender yet."
+msgstr "لم يتم إنشاء عرض أسعار لهذه المقايسات بعد."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/project.py:0
+msgid "No tender is linked to this project."
+msgstr "لا يوجد مقايسة مرتبط بهذا المشروع."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/sale_order.py:0
+msgid "No tender is linked to this quotation."
+msgstr "لا يوجد مقايسة مرتبط بهذا العرض."
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_all_tenders
+msgid "No tenders found!"
+msgstr "لم يتم العثور على مناقصات!"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_needaction_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_needaction_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_needaction_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_needaction_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_has_error_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_has_error_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_has_error_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_has_error_counter
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__message_needaction_counter
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__message_needaction_counter
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__message_needaction_counter
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__message_needaction_counter
+#: model:ir.model.fields,help:nexa_tenders.field_tender__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراء"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__message_has_error_counter
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__message_has_error_counter
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__message_has_error_counter
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__message_has_error_counter
+#: model:ir.model.fields,help:nexa_tenders.field_tender__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي تحتوي على خطأ في التسليم"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Open System Management"
+msgstr "فتح إدارة النظام"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div08
+msgid "Openings Line Items"
+msgstr "عناصر خط الفتحات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div08_line_ids
+msgid "Openings Lines"
+msgstr "خطوط الفتحات"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_own_tenders
+msgid "Own Tenders"
+msgstr "مناقصاتي"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_own_tenders
+msgid ""
+"Own tenders are projects that your company is directly bidding on.\n"
+"                Track the entire tender lifecycle from draft to confirmation."
+msgstr ""
+"المقايسات الخاصة هي مشاريع تُقدّم شركتك عروضًا عليها مباشرةً. تتبّع دورة حياة المقايسة بالكامل من "
+"المسودة إلى التأكيد."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Perform system-wide operations on all predefined models"
+msgstr "تنفيذ عمليات على مستوى النظام لجميع النماذج المحددة مسبقاً"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "Permission Summary"
+msgstr "ملخص الأذونات"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "Permissions"
+msgstr "الأذونات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_tender_set_to_draft_wizard__reason
+msgid "Please provide a reason for setting this tender back to draft."
+msgstr "يرجى تقديم سبب لإعادة هذه المناقصة إلى المسودة."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_set_to_draft_wizard_form
+msgid "Please provide a reason for setting this tender back to draft..."
+msgstr "يرجى تقديم سبب لإعادة هذه المناقصة إلى المسودة..."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Please set a client for the tender before confirming."
+msgstr "يرجى تحديد العميل للمقايسة قبل التأكيد."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Please set a client for the tender before creating project and quotation."
+msgstr "يرجى تحديد العميل للمقايسة قبل إنشاء المشروع والعرض."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Please set a client for the tender before sending to confirmed."
+msgstr "يرجى تحديد العميل للمقايسة قبل الإرسال للتأكيد."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Please set a client for the tender before sending to estimation."
+msgstr "يرجى تحديد العميل للمقايسة قبل إرساله للتقدير."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Please set a client for the tender before sending to review."
+msgstr "يرجى تحديد العميل للمقايسة قبل إرساله للمراجعة."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:966
+msgid "The selected quotation currency (%s) does not match the tender currency (%s)."
+msgstr "عملة العرض المحدد (%s) لا تطابق عملة المقايسة (%s)."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:974
+msgid "The selected quotation total (%s) must equal the tender total (%s)."
+msgstr "إجمالي العرض المحدد (%s) يجب أن يساوي إجمالي المقايسة (%s)."
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div22
+msgid "Plumbing Line Items"
+msgstr "عناصر خط السباكة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div22_line_ids
+msgid "Plumbing Lines"
+msgstr "خطوط السباكة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div44
+msgid "Pollution Control Equipment Line Items"
+msgstr "عناصر خط معدات التحكم في التلوث"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div44_line_ids
+msgid "Pollution Control Equipment Lines"
+msgstr "خطوط معدات التحكم في التلوث"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Predefined Model Management"
+msgstr "إدارة النموذج المحدد مسبقاً"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_predefined_models_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_kanban_unified
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+msgid "Predefined Models"
+msgstr "النماذج المحددة مسبقاً"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_predefined_models_unified
+msgid "Predefined Models Management"
+msgstr "إدارة النماذج المحددة مسبقاً"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Previous Qty"
+msgstr "الكمية السابقة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_account_move_line__previous_quantity
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Previous Quantity"
+msgstr "الكمية السابقة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_account_move_line__previous_quantity
+msgid "Previously delivered quantity from the sale order line (delivered qty - current invoice qty)"
+msgstr "الكمية المسلمة سابقاً من بند أمر البيع (الكمية المسلمة - كمية الفاتورة الحالية)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__price
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__price
+msgid "Price"
+msgstr "السعر"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div43
+msgid "Process Gas and Liquid Handling, Purification and Storage Equipment Line Items"
+msgstr "بنود خط معدات مناولة وتنقية وتخزين الغازات والسوائل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div43_line_ids
+msgid "Process Gas and Liquid Handling, Purification and Storage Equipment Lines"
+msgstr "خطوط معدات معالجة وتنقية وتخزين الغازات والسوائل"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div42
+msgid "Process Heating, Cooling, and Drying Equipment Line Items"
+msgstr "عناصر خط معدات التسخين والتبريد والتجفيف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div42_line_ids
+msgid "Process Heating, Cooling, and Drying Equipment Lines"
+msgstr "خطوط معدات التسخين والتبريد والتجفيف"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div40
+msgid "Process Integration Line Items"
+msgstr "عناصر خط تكامل العمليات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div40_line_ids
+msgid "Process Integration Lines"
+msgstr "خطوط تكامل العمليات"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div00
+msgid "Procurement and Contracting Requirements Line Items"
+msgstr "عناصر خط متطلبات المشتريات والتعاقد"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div00_line_ids
+msgid "Procurement and Contracting Requirements Lines"
+msgstr "خطوط متطلبات المشتريات والتعاقد"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_project_project
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__project
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__project
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Project"
+msgstr "المشروع"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__project_location
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__project_location
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Project Location"
+msgstr "موقع المشروع"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Project Name"
+msgstr "اسم المشروع"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_master_division_form
+msgid "Publish"
+msgstr "نشر"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__is_published
+msgid "Published"
+msgstr "منشور"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__quantity
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__quantity
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Quotation"
+msgstr "العرض"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__rating_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__rating_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__rating_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__rating_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+msgid "Read"
+msgstr "قراءة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Read Permission"
+msgstr "إذن القراءة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Recently Modified"
+msgstr "تم التعديل مؤخراً"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__project_id
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Related Project"
+msgstr "المشروع المرتبط"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__sale_order_id
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Related Quotation"
+msgstr "العرض المرتبط"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_project_project__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_sale_order__tender_id
+msgid "Related Tender"
+msgstr "المناقصة المرتبطة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Remaining Qty"
+msgstr "الكمية المتبقية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_account_move_line__remaining_quantity
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_account_move_invoice_line_tender_quantities
+msgid "Remaining Quantity"
+msgstr "الكمية المتبقية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_account_move_line__remaining_quantity
+msgid "Remaining quantity to be delivered from the sale order line (total ordered - delivered qty)"
+msgstr "الكمية المتبقية للتسليم من بند أمر البيع (إجمالي المطلوب - الكمية المسلمة)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__activity_user_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__activity_user_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__activity_user_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__activity_user_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: nexa_tenders
+#: model:ir.model.fields.selection,name:nexa_tenders.selection__tender__state__review
+msgid "Review"
+msgstr "المراجعة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__message_has_sms_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__message_has_sms_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__message_has_sms_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__message_has_sms_error
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل النصية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_wizard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_line_form
+msgid "Save"
+msgstr "حفظ"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Search Access Rights"
+msgstr "البحث عن حقوق الوصول"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_search_unified
+msgid "Search Predefined Models"
+msgstr "البحث عن النماذج المحددة مسبقاً"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Search Tenders"
+msgstr "البحث عن المناقصات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__select_all_divisions
+msgid "Select All"
+msgstr "تحديد الكل"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Select All Divisions"
+msgstr "تحديد جميع الأقسام"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__client_ids
+msgid "Selected Clients"
+msgstr "العملاء المحددون"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Send to Confirmed"
+msgstr "إرسال للتأكيد"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Send to Estimation"
+msgstr "إرسال للتقدير"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Send to Review"
+msgstr "إرسال للمراجعة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__sequence
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__sequence_number
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_tender_set_to_draft_wizard
+msgid "Set Tender to Draft Wizard"
+msgstr "معالج تعيين المناقصة إلى المسودة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_set_to_draft_wizard_form
+msgid "Set to Draft"
+msgstr "تعيين إلى المسودة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_special_construction_checkbox
+msgid "Special Construction"
+msgstr "البناء الخاص"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_special_construction_checkbox_code
+msgid "Special Construction - Code"
+msgstr "البناء الخاص - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_special_construction_checkbox_description
+msgid "Special Construction - Description"
+msgstr "البناء الخاص - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_special_construction_checkbox_name
+msgid "Special Construction - Name"
+msgstr "البناء الخاص - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div13
+msgid "Special Construction Line Items"
+msgstr "عناصر خط البناء الخاص"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div13_line_ids
+msgid "Special Construction Lines"
+msgstr "خطوط البناء الخاص"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div10
+msgid "Specialties Line Items"
+msgstr "عناصر خط التخصصات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div10_line_ids
+msgid "Specialties Lines"
+msgstr "خطوط التخصصات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__state
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__activity_state
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__activity_state
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__activity_state
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__activity_state
+#: model:ir.model.fields,help:nexa_tenders.field_tender__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد انقضى\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"المخطط له: أنشطة مستقبلية."
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_sub_division
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__sub_division_id
+#: model:ir.ui.menu,name:nexa_tenders.menu_sub_division
+msgid "Sub Division"
+msgstr "القسم الفرعي"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_sub_division
+msgid "Sub Divisions"
+msgstr "الأقسام الفرعية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__subcontractor_tender_id
+msgid "Subcontractor Tender"
+msgstr "مناقصة المقاول من الباطن"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__subdivision_ids
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_master_division_form
+msgid "Subdivisions"
+msgstr "الأقسام الفرعية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__summary_ar
+msgid "Summary (Arabic)"
+msgstr "الملخص (عربي)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__summary_en
+msgid "Summary (English)"
+msgstr "الملخص (إنجليزي)"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "System Maintenance"
+msgstr "صيانة النظام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "System Management"
+msgstr "إدارة النظام"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_system_management_dashboard
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "System Management Dashboard"
+msgstr "لوحة تحكم إدارة النظام"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_system_management_wizard
+msgid "System Management Dashboard Wizard"
+msgstr "معالج لوحة تحكم إدارة النظام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "System-Wide Operations"
+msgstr "العمليات على مستوى النظام"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__tax_rate
+msgid "Tax Rate (%)"
+msgstr "معدل الضريبة (%)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__dynamic_field_name
+msgid "Technical field name for the tender model (e.g., nx_concrete_works_checkbox)"
+msgstr "اسم المجال الفني لنموذج المقايسة (على سبيل المثال، nx_concrete_works_checkbox)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__dynamic_model_name
+msgid "Technical model name for the dynamic model (e.g., concrete.works.page)"
+msgstr "اسم النموذج التقني للنموذج الديناميكي (مثل، concrete.works.page)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__template
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__template
+msgid "Template"
+msgstr "القالب"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_tender
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard__tender_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_set_to_draft_wizard__tender_id
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Tender"
+msgstr "المناقصة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_graph
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_pivot
+msgid "Tender Analysis"
+msgstr "تحليل المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_tender_analytics
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_analytics
+msgid "Tender Analytics"
+msgstr "تحليلات المناقصة"
+
+#. module: nexa_tenders
+#: model:res.groups,name:nexa_tenders.group_nexa_tender_confirmation_approver
+msgid "Tender Confirmation Approver"
+msgstr "موافق تأكيد المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_tender_dashboard
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_dashboard
+msgid "Tender Dashboard"
+msgstr "لوحة تحكم المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_tenders_tender_data
+msgid "Tender Data"
+msgstr "بيانات المناقصة"
+
+#. module: nexa_tenders
+#: model:res.groups,name:nexa_tenders.group_nexa_tender_estimation_approver
+msgid "Tender Estimation Approver"
+msgstr "موافق تقدير المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_tender_estimation_lines_wizard
+msgid "Tender Estimation Lines Wizard"
+msgstr "معالج خطوط تقدير المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_tender_estimation_lines_wizard_line
+msgid "Tender Estimation Lines Wizard Line"
+msgstr "خط معالج خطوط تقدير المناقصة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Tender Name"
+msgstr "اسم المناقصة"
+
+#. module: nexa_tenders
+#: model:res.groups,name:nexa_tenders.group_nexa_tender_review_approver
+msgid "Tender Review Approver"
+msgstr "موافق مراجعة المناقصة"
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Tender must be confirmed before creating project and quotation."
+msgstr "يجب تأكيد المقايسة قبل إنشاء المشروع والعروض."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender_set_to_draft_wizard.py:0
+msgid ""
+"Tender set to Draft from %s.\n"
+"\n"
+"Reason: %s"
+msgstr ""
+"تم تعيين المقايسةعلى مسودة من %s.\n"
+"\n"
+"السبب: %s"
+
+#. module: nexa_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_all_tenders
+#: model:ir.ui.menu,name:nexa_tenders.menu_tenders_root
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_calendar
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_kanban
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_list
+msgid "Tenders"
+msgstr "المناقصات"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div49
+msgid "Testing, Adjusting, and Balancing Line Items"
+msgstr "عناصر خط الاختبار والضبط والموازنة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div49_line_ids
+msgid "Testing, Adjusting, and Balancing Lines"
+msgstr "خطوط الاختبار والضبط والموازنة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_ir_ui_view__master_division_id
+#: model:ir.model.fields,help:nexa_tenders.field_website_controller_page__master_division_id
+#: model:ir.model.fields,help:nexa_tenders.field_website_page__master_division_id
+msgid "The master division that created this dynamic view"
+msgstr "القسم الرئيسي الذي أنشأ هذا العرض الديناميكي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_thermal_and_moisture_protection_checkbox
+msgid "Thermal and Moisture Protection"
+msgstr "الحماية الحرارية والرطوبة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_thermal_and_moisture_protection_checkbox_code
+msgid "Thermal and Moisture Protection - Code"
+msgstr "الحماية الحرارية والرطوبة - الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_thermal_and_moisture_protection_checkbox_description
+msgid "Thermal and Moisture Protection - Description"
+msgstr "الحماية الحرارية والرطوبة - الوصف"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__nx_thermal_and_moisture_protection_checkbox_name
+msgid "Thermal and Moisture Protection - Name"
+msgstr "الحماية الحرارية والرطوبة - الاسم"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div07
+msgid "Thermal and Moisture Protection Line Items"
+msgstr "عناصر خط الحماية الحرارية والرطوبة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div07_line_ids
+msgid "Thermal and Moisture Protection Lines"
+msgstr "خطوط الحماية الحرارية والرطوبة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "These operations affect ALL active predefined models in the system:"
+msgstr "هذه العمليات تؤثر على جميع النماذج المحددة مسبقاً النشطة في النظام:"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "This Month"
+msgstr "هذا الشهر"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "This Quarter"
+msgstr "هذا الربع"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "This Year"
+msgstr "هذا العام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "This access right defines the permissions for the"
+msgstr "يحدد حق الوصول هذا الأذونات لـ"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_management_dashboard
+msgid ""
+"This dashboard provides a comprehensive overview of all predefined models and access rights.\n"
+"                Use the different views to manage your division models and permissions efficiently."
+msgstr ""
+"توفر لوحة المعلومات هذه نظرة عامة شاملة على جميع النماذج المُحددة مسبقًا وحقوق الوصول. استخدم طرق "
+"العرض المختلفة لإدارة نماذج وأذونات أقسامك بكفاءة."
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid ""
+"This dashboard provides a comprehensive overview of all your tenders.\n"
+"                Use the different views to analyze and manage your tender portfolio:"
+msgstr ""
+"توفر لوحة المعلومات هذه نظرة شاملة على جميع المقايسات. استخدم طرق العرض المختلفة لتحليل وإدارة "
+"محفظة المقايسات:"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "This unified view provides comprehensive management of division access rights:"
+msgstr "يوفر هذا العرض الموحد إدارة شاملة لحقوق الوصول إلى الأقسام:"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "This unified view provides comprehensive management of predefined division models:"
+msgstr "يوفر هذا العرض الموحد إدارة شاملة لنماذج التقسيم المحددة مسبقًا:"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_analytics
+msgid ""
+"This view provides detailed analytics and insights about your tender performance.\n"
+"                Analyze trends, compare different tender types, and track your success rates."
+msgstr ""
+"يوفر هذا العرض تحليلات ورؤى تفصيلية حول أداء المقايسات. حلل التوجهات، وقارن أنواع المقايسات "
+"المختلفة، وتتبع معدلات نجاحك."
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_all_tenders
+msgid ""
+"This view shows all your tenders across different types and statuses.\n"
+"                Use the different views to analyze and manage your tender portfolio."
+msgstr ""
+"يعرض هذا العرض جميع المقايسات الخاصة بك بمختلف الأنواع والحالات. استخدم العروض المختلفة لتحليل "
+"وإدارة محفظة المقايسات."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Timeline"
+msgstr "الجدول الزمني"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+msgid "Toggle Active"
+msgstr "تبديل النشط"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Toggle Active Status"
+msgstr "تبديل الحالة النشطة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line__total
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__total
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__total
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_estimation_line_list
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_estimation_lines_wizard_form
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_list
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__total_amount
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__total_amount
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Total Amount"
+msgstr "المبلغ الإجمالي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__cost
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__cost
+msgid "Total Cost"
+msgstr "التكلفة الإجمالية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div34
+msgid "Transportation Line Items"
+msgstr "عناصر خط النقل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div34_line_ids
+msgid "Transportation Lines"
+msgstr "خطوط النقل"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_account_bank_statement_line__is_tender_invoice
+#: model:ir.model.fields,help:nexa_tenders.field_account_move__is_tender_invoice
+msgid "True if this invoice comes from a sale order created from a tender"
+msgstr "صحيح إذا كانت الفاتورة هذه تأتي من أمر بيع تم إنشاؤه من مناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_account_move_line__is_tender_invoice
+msgid "True if this invoice line comes from a sale order created from a tender"
+msgstr "صحيح إذا كان بند الفاتورة هذا يأتي من أمر بيع تم إنشاؤه من مناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__activity_exception_decoration
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__activity_exception_decoration
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__activity_exception_decoration
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__activity_exception_decoration
+#: model:ir.model.fields,help:nexa_tenders.field_tender__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء في السجل."
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Under Review"
+msgstr "قيد المراجعة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div00__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div01__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div02__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div03__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div04__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div05__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div06__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div07__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div08__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div09__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div10__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div11__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div12__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div13__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div14__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div21__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div22__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div23__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div25__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div26__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div27__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div28__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div31__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div32__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div33__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div34__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div35__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div40__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div41__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div42__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div43__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div44__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div45__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div46__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div48__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div49__unit
+#: model:ir.model.fields,field_description:nexa_tenders.field_div50__unit
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__uom_id
+msgid "Unit of Measure"
+msgstr "وحدة القياس"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_master_division_form
+msgid "Unpublish"
+msgstr "إلغاء النشر"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Use these operations to clean up and maintain the system:"
+msgstr "استخدم هذه العمليات لتنظيف وصيانة النظام:"
+
+#. module: nexa_tenders
+#: model:res.groups,comment:nexa_tenders.group_nexa_tender_estimation_approver
+msgid "Users with this group can approve tenders moving from Draft to Estimation stage."
+msgstr ""
+"يمكن لمستخدمي هذه المجموعة الموافقة على المقايسات التي تنتقل من مرحلة المسودة إلى مرحلة التقدير."
+
+#. module: nexa_tenders
+#: model:res.groups,comment:nexa_tenders.group_nexa_tender_review_approver
+msgid "Users with this group can approve tenders moving from Estimation to Review stage."
+msgstr ""
+"يمكن لمستخدمي هذه المجموعة الموافقة على المقايسات التي تنتقل من مرحلة التقدير إلى مرحلة المراجعة."
+
+#. module: nexa_tenders
+#: model:res.groups,comment:nexa_tenders.group_nexa_tender_confirmation_approver
+msgid "Users with this group can approve tenders moving from Review to Confirmed stage."
+msgstr ""
+"يمكن للمستخدمين في هذه المجموعة الموافقة على المقايسات التي تنتقل من مرحلة المراجعة إلى مرحلة "
+"التأكيد."
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div33
+msgid "Utilities Line Items"
+msgstr "عناصر خط المرافق"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div33_line_ids
+msgid "Utilities Lines"
+msgstr "خطوط المرافق"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "Validate"
+msgstr "التحقق"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_system_management_dashboard_form
+msgid "Validate All Access Rights"
+msgstr "التحقق من جميع حقوق الوصول"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_list_unified
+msgid "Validate This Model"
+msgstr "التحقق من هذا النموذج"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_predefined_models_form_unified
+msgid "Validate This Model's Rights"
+msgstr "التحقق من حقوق هذا النموذج"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_client_selection_wizard__validity_date
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__validity_date
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_search
+msgid "Validity Date"
+msgstr "تاريخ الصلاحية"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_ir_ui_view
+msgid "View"
+msgstr "أداة العرض"
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "Warning"
+msgstr "تحذير"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div46
+msgid "Water and Wastewater Equipment Line Items"
+msgstr "عناصر خط معدات المياه ومياه الصرف الصحي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div46_line_ids
+msgid "Water and Wastewater Equipment Lines"
+msgstr "خطوط معدات المياه ومياه الصرف الصحي"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div35
+msgid "Waterway and Marine Construction Line Items"
+msgstr "عناصر خط بناء الممرات المائية والبحري"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div35_line_ids
+msgid "Waterway and Marine Construction Lines"
+msgstr "خطوط بناء الممرات المائية والبحري"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_item__website_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_division_model_mapping__website_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_master_division__website_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_sub_division__website_message_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_division_item__website_message_ids
+#: model:ir.model.fields,help:nexa_tenders.field_division_model_mapping__website_message_ids
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__website_message_ids
+#: model:ir.model.fields,help:nexa_tenders.field_sub_division__website_message_ids
+#: model:ir.model.fields,help:nexa_tenders.field_tender__website_message_ids
+msgid "Website communication history"
+msgstr "سجل اتصالات الموقع"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_access_rights_unified
+msgid "Welcome to Access Rights Management!"
+msgstr "مرحباً بك في إدارة حقوق الوصول!"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_predefined_models_unified
+msgid "Welcome to Predefined Models Management!"
+msgstr "مرحباً بك في إدارة النماذج المحددة مسبقاً!"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_management_dashboard
+msgid "Welcome to the Management Dashboard!"
+msgstr "مرحباً بك في لوحة تحكم الإدارة!"
+
+#. module: nexa_tenders
+#: model_terms:ir.actions.act_window,help:nexa_tenders.action_tender_dashboard
+msgid "Welcome to the Tender Dashboard!"
+msgstr "مرحباً بك في لوحة تحكم المناقصة!"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,help:nexa_tenders.field_master_division__is_published
+msgid "When checked, this division will appear as a notebook page in tender forms"
+msgstr "عند تحديد هذا القسم، سيظهر كصفحة دفتر ملاحظات في نماذج المقايسات."
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__wizard_id
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_estimation_lines_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "المعالج"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_estimation_line_wizard_line__wizard_division_line_id
+msgid "Wizard Division Line"
+msgstr "خط قسم المعالج"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_div06
+msgid "Wood, Plastics, and Composites Line Items"
+msgstr "عناصر خط الخشب والبلاستيك والمواد المركبة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__div06_line_ids
+msgid "Wood, Plastics, and Composites Lines"
+msgstr "خطوط الخشب والبلاستيك والمواد المركبة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_list_unified
+msgid "Write"
+msgstr "كتابة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_search_unified
+msgid "Write Permission"
+msgstr "إذن الكتابة"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid ""
+"group \n"
+"                            on the"
+msgstr "مجموعة على"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_access_rights_form_unified
+msgid "model."
+msgstr "النموذج."
+
+#. module: nexa_tenders
+#. odoo-python
+#: code:addons/nexa_tenders/models/tender.py:0
+msgid "your administrator"
+msgstr "المسؤول الخاص بك"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Master Division Details"
+msgstr "تفاصيل القسم الرئيسي"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Lines"
+msgstr "البنود"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Totals"
+msgstr "الإجماليات"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__unit_cost
+msgid "Unit Cost"
+msgstr "تكلفة الوحدة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__price
+msgid "Unit Price"
+msgstr "سعر الوحدة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_base_division_line__price_computed
+msgid "Computed Unit Price"
+msgstr "سعر الوحدة المحسوب"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender__division_lines_count
+msgid "Division Lines Count"
+msgstr "عدد خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model:ir.actions.act_window,name:nexa_tenders.action_view_all_division_lines
+msgid "All Division Lines"
+msgstr "جميع خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_form
+msgid "Division Lines"
+msgstr "خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard__division_line_ids
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__wizard_id
+msgid "Division Lines"
+msgstr "خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_tender_division_lines_wizard
+msgid "Tender Division Lines Wizard"
+msgstr "معالج خطوط أقسام المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model,name:nexa_tenders.model_tender_division_lines_wizard_line
+msgid "Tender Division Lines Wizard Line"
+msgstr "سطر معالج خطوط أقسام المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard__tender_id
+msgid "Tender"
+msgstr "المناقصة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__division_line_id
+msgid "Division Line"
+msgstr "خط القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__division_name
+msgid "Division"
+msgstr "القسم"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__code
+msgid "Code"
+msgstr "الكود"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__item_name
+msgid "Item Name"
+msgstr "اسم العنصر"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__unit
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__cost
+msgid "Total Cost"
+msgstr "التكلفة الإجمالية"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__unit_cost
+msgid "Unit Cost"
+msgstr "تكلفة الوحدة"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__margin
+msgid "Margin (%)"
+msgstr "الهامش (%)"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__price
+msgid "Price"
+msgstr "السعر"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__total_amount
+msgid "Total Amount"
+msgstr "المبلغ الإجمالي"
+
+#. module: nexa_tenders
+#: model:ir.model.fields,field_description:nexa_tenders.field_tender_division_lines_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "المعالج"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_division_lines_wizard_list
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_division_lines_wizard_form
+msgid "Division Lines"
+msgstr "خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_division_lines_wizard_search
+msgid "Search Division Lines"
+msgstr "البحث في خطوط الأقسام"
+
+#. module: nexa_tenders
+#: model_terms:ir.ui.view,arch_db:nexa_tenders.view_tender_division_lines_wizard_pivot
+msgid "Division Lines Analysis"
+msgstr "تحليل خطوط الأقسام"

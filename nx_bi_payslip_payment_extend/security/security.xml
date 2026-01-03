@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="group_create_payslip_payment" model="res.groups">
+            <field name="name">Create Payslip Payment</field>
+        </record>
+
+    </data>
+</odoo>

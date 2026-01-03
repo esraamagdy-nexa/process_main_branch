@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- HR Leave Return Action Report (EN) -->
+    <record id="action_en_report_leave_return" model="ir.actions.report">
+        <field name="name">Leave Return Report (EN)</field>
+        <field name="model">hr.leave.return</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_hr_leave_return.leave_return_en_template</field>
+        <field name="report_file">nx_hr_leave_return.leave_return_en_template</field>
+        <field name="binding_model_id" ref="model_hr_leave_return"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'Leave Return - %s' % (object.name)</field>
+    </record>
+
+    <!-- HR Leave Return Action Report (AR) -->
+    <record id="action_ar_report_leave_return" model="ir.actions.report">
+        <field name="name">Leave Return Report (AR)</field>
+        <field name="model">hr.leave.return</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_hr_leave_return.leave_return_ar_template</field>
+        <field name="report_file">nx_hr_leave_return.leave_return_ar_template</field>
+        <field name="binding_model_id" ref="model_hr_leave_return"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'Leave Return - %s' % (object.name)</field>
+    </record>
+
+
+</odoo>

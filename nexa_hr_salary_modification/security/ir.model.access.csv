@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nexa_hr_salary_modification_base_user,nexa.hr.salary.modification.base.user,model_nexa_hr_salary_modification,base.group_user,1,1,1,0
+access_nexa_hr_salary_modification_user,nexa.hr.salary.modification.user,model_nexa_hr_salary_modification,hr.group_hr_user,1,1,1,0
+access_nexa_hr_salary_modification_manager,nexa.hr.salary.modification.manager,model_nexa_hr_salary_modification,hr.group_hr_manager,1,1,1,1
+access_nexa_hr_salary_modification_hr_manager,nexa.hr.salary.modification.hr.manager,model_nexa_hr_salary_modification,hr.group_hr_manager,1,1,1,1
+access_nexa_hr_salary_modification_ceo,nexa.hr.salary.modification.ceo,model_nexa_hr_salary_modification,nexa_hr_salary_modification.group_ceo_approver,1,1,1,1

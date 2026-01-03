@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="special_working_hours_policy_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; font-size: 14px; direction: rtl; text-align: right;">
+
+                        <div style="text-align: center; margin: 20px 0;">
+                            <h4 style="margin: 5px 0; font-weight: bold;">بسم الله الرحمن الرحيم</h4>
+                            <h4 style="margin: 5px 0; font-weight: bold;">لائحة الدوام الخاصة / ب</h4>
+                            <h4 style="margin: 5px 0;">وفقاً لأحكام المادة 49 من القانون رقم 38 لسنة 1964 في شأن العمل
+                            </h4>
+                            <h4 style="margin: 5px 0;">في القطاع الأهلي</h4>
+                            <div style="border-bottom: 2px solid #000; width: 200px; margin: 5px auto;"></div>
+                        </div>
+
+
+                        <div class="row" style="margin: 20px 0;">
+                            <div class="col-1">
+                                <strong>أولا ً،</strong>
+                            </div>
+                            <div class="col-2">ساعات العمل ،</div>
+                            <div class="col-2"></div>
+                            <div class="col-2">( مادة 33 )</div>
+                            <div class="col-5"></div>
+                        </div>
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-3"></div>
+                            <div class="col-2" style="text-align: center;">8</div>
+                            <div class="col-1"></div>
+                            <div class="col-3">ساعات في اليوم</div>
+                            <div class="col-3"></div>
+                        </div>
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-3"></div>
+                            <div class="col-2" style="text-align: center;">48</div>
+                            <div class="col-1"></div>
+                            <div class="col-3">ساعة في الأسبوع</div>
+                            <div class="col-3"></div>
+                        </div>
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-3"></div>
+                            <div class="col-2" style="text-align: center;">مواعيد العمل ،</div>
+                            <div class="col-1"></div>
+                            <div class="col-3"></div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-2"></div>
+                            <div class="col-2">أ. الدوام الصباحي من الساعة</div>
+                            <div class="col-1"></div>
+                            <div class="col-3">إلى الساعة</div>
+                            <div class="col-4"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-2"></div>
+                            <div class="col-2">ب. الدوام المسائي من الساعة</div>
+                            <div class="col-1"></div>
+                            <div class="col-3">إلى الساعة</div>
+                            <div class="col-4"></div>
+                        </div>
+
+
+                        <div class="row" style="margin: 20px 0;">
+                            <div class="col-1">
+                                <strong>ثانياًً ،</strong>
+                            </div>
+                            <div class="col-2">مدة الراحة الأسبوعية ،</div>
+                            <div class="col-2"></div>
+                            <div class="col-4">( لا تقل عن ساعة ولا تدخل ضمن ساعات العمل )</div>
+                            <div class="col-3"></div>
+                        </div>
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-4"></div>
+                            <div class="col-2">من الساعة</div>
+                            <div class="col-1"></div>
+                            <div class="col-3">إلى الساعة</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 20px 0;">
+                            <div class="col-1">
+                                <strong>ثالثاً ،</strong>
+                            </div>
+                            <div class="col-2">الراحة الأسبوعية ،</div>
+                            <div class="col-2"></div>
+                            <div class="col-2">يوم</div>
+                            <div class="col-1"></div>
+                            <div class="col-4">( غير مدفوع الأجر )</div>
+                        </div>
+
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-2"></div>
+                            <div class="col-10">وإذا استدعت ظروف العمل تشغيل العامل في هذا اليوم فإنه يراعي :-</div>
+                        </div>
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-2"></div>
+                            <div class="col-10">أ - يدفع العامل أجرا عنه يوازي الأجر العادي الذي يستحقه مضافا إليه ( %50
+                                )<br/>على الأقل من هذا الأجر .
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-2"></div>
+                            <div class="col-10">ب - يمنح العامل يوماً آخر بدلاً للراحة خلال الأسبوع التالي مباشرة ( مادة
+                                1 من<br/>القرار الوزاري رقم 64 لسنة 1982 ) ويكون بدون أجر .
+                            </div>
+                        </div>
+
+
+                        <div class="row" style="margin: 20px 0;">
+                            <div class="col-1">
+                                <strong>رابعاً ،</strong>
+                            </div>
+                            <div class="col-2">الإجازات الرسمية ،</div>
+                            <div class="col-2"></div>
+                            <div class="col-2">( مادة 36 )</div>
+                            <div class="col-5"></div>
+                        </div>
+
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-3"></div>
+                            <div class="col-3" style="text-align: center;">المناسبة</div>
+                            <div class="col-3" style="text-align: center;">عدد الأيام</div>
+                            <div class="col-3"></div>
+                        </div>
+
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-2">1 -</div>
+                            <div class="col-3" style="text-align: center;">عيد رأس السنه الهجرية</div>
+                            <div class="col-3" style="text-align: center;">يوم واحد</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-2">2 -</div>
+                            <div class="col-3" style="text-align: center;">عرد الإسرار</div>
+                            <div class="col-3" style="text-align: center;">يوم واحد</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-2">3 -</div>
+                            <div class="col-3" style="text-align: center;">عيد الفطر</div>
+                            <div class="col-3" style="text-align: center;">يومان</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-2">4 -</div>
+                            <div class="col-3" style="text-align: center;">عيد الأضحى</div>
+                            <div class="col-3" style="text-align: center;">يومان</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-2">5 -</div>
+                            <div class="col-3" style="text-align: center;">المولد النبوي</div>
+                            <div class="col-3" style="text-align: center;">يوم واحد</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-2">6 -</div>
+                            <div class="col-3" style="text-align: center;">العيد الوطني</div>
+                            <div class="col-3" style="text-align: center;">يوم واحد</div>
+                            <div class="col-3"></div>
+                        </div>
+
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-1"></div>
+                            <div class="col-11">وإذا استدعت ظروف العمل لتشغيل العامل في أحد هذه الأيام فرانه يستحق أجرا
+                                <br/>مضاعفا للأجر اليومي الذي يتقاضاه .
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-2"></div>
+                            <div class="col-8">تحرير فى</div>
+                            <div class="col-2">المدير المسؤول</div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

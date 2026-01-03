@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="warning_letter_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; direction: rtl; text-align: right;">
+
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h3 style="margin: 5px 0; direction: rtl;">كتاب إنذار</h3>
+                            <h3 style="margin: 5px 0;">Warning Letter</h3>
+                        </div>
+
+                        <div style="border: 4px solid #FF6600; padding: 20px; margin-bottom: 30px;">
+                            <div class="row" style="margin-bottom: 20px;">
+                                <div class="col-6" style="text-align: left;">
+                                    <div>
+                                        <span style="font-weight: bold;">Date :</span>
+                                        <span style="margin-left: 20px;">
+                                            <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <div>
+                                        <span style="font-weight: bold;">التاريخ :</span>
+                                        <span style="margin-right: 20px;">
+                                            <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-6" style="text-align: left;">
+                                    <span style="font-weight: bold;">Mr./</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.name"/>
+                                    </span>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span style="font-weight: bold;">السيد /</span>
+                                    <span>
+                                        <t t-esc="o.employee_id.name"/>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 30px;">
+                            <div class="col-6" style="text-align: left; padding-left:15px">
+                                <span style="font-weight: bold;">GREETINGS ...</span>
+                            </div>
+                            <div class="col-6" style="text-align: right; padding-right:15px">
+                                <span style="font-weight: bold;">...تحية طيبة وبعد</span>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 40px;">
+                            <div class="col-6" style="text-align: left;">
+                                <p style="margin-bottom: 20px;">Due to your doing the following acts
+                                    :
+                                </p>
+
+                                <div style="margin-left: 20px;">
+                                    <p>(1)</p>
+                                    <p>(2)</p>
+                                    <p>(3)</p>
+                                    <p>(4)</p>
+                                    <p>(5)</p>
+                                </div>
+                            </div>
+
+                            <div class="col-6" style="text-align: right;">
+                                <p style="margin-bottom: 20px;">:نظرا لثبوت ارتكابك الأعمال التالية</p>
+
+                                <div style="margin-right: 20px;">
+                                    <p>(١)</p>
+                                    <p>(٢)</p>
+                                    <p>(٣)</p>
+                                    <p>(٤)</p>
+                                    <p>(٥)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 80px;">
+                            <div class="col-6" style="text-align: left;">
+                                <p style="font-weight: bold; margin-bottom: 15px;">The administration decided follows
+                                    :
+                                </p>
+                                <div style="border-bottom: 1px solid #ccc; margin-bottom: 10px; padding-bottom: 30px;"></div>
+                                <div style="border-bottom: 1px solid #ccc; margin-bottom: 10px; padding-bottom: 30px;"></div>
+                            </div>
+
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <p style="font-weight: bold; margin-bottom: 15px;">وقد قررت الإدارة :</p>
+                                <div style="border-bottom: 1px solid #ccc; margin-bottom: 10px; padding-bottom: 30px;"></div>
+                                <div style="border-bottom: 1px solid #ccc; margin-bottom: 10px; padding-bottom: 30px;"></div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-top: 60px;">
+                            <div class="col-4" style="text-align: center;">
+                                <div style="margin-bottom: 10px;">
+                                    <p style="margin: 0; direction: rtl;">مدير الشئون الإدارية</p>
+                                    <p style="margin: 0; font-weight: bold;">H.R Manager</p>
+                                </div>
+                                <div style="border-bottom: 2px solid #000; width: 80%; margin: 60px auto 0 auto;"></div>
+                            </div>
+
+                            <div class="col-4" style="text-align: center;">
+                                <div style="margin-bottom: 10px;">
+                                    <p style="margin: 0; direction: rtl;">مدير العمليات</p>
+                                    <p style="margin: 0; font-weight: bold;">Director Operation</p>
+                                </div>
+                                <div style="border-bottom: 2px solid #000; width: 80%; margin: 60px auto 0 auto;"></div>
+                            </div>
+
+                            <div class="col-4" style="text-align: center;">
+                                <div style="margin-bottom: 10px;">
+                                    <p style="margin: 0; direction: rtl;">توقيع الموظف</p>
+                                    <p style="margin: 0; font-weight: bold;">Employee</p>
+                                </div>
+                                <div style="border-bottom: 2px solid #000; width: 80%; margin: 60px auto 0 auto;"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

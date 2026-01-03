@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates>
+    <t t-name="ManageActivity" t-inherit="ManageActivity" t-inherit-mode="extension">
+        <xpath expr="//div[@class='activity_dash_card row']" position="inside">
+            <!-- Own Activities -->
+            <div class="col-sm-6 col-md-4" t-if="canSeeOwnActivities()">
+                <div class="activity-dashboard-card nx-activity-dashboard-card" t-on-click="show_own_activities">
+                    <div class="activity-dashboard-card__icon-container d-flex">
+                        <i class="fa fa-user text-mauve"/>
+                    </div>
+                    <div class="dashboard-card__detail">
+                        <h2 class="head">Own Activities</h2>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Team Activities -->
+            <div class="col-sm-6 col-md-4" t-if="canSeeTeamActivities()">
+                <div class="activity-dashboard-card nx-activity-dashboard-card" t-on-click="show_team_activities">
+                    <div class="activity-dashboard-card__icon-container d-flex">
+                        <i class="fa fa-users text-mauve"/>
+                    </div>
+                    <div class="dashboard-card__detail">
+                        <h2 class="head">Team Activities</h2>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- All Activities -->
+            <div class="col-sm-6 col-md-4" t-if="canSeeAllActivities()">
+                <div class="activity-dashboard-card nx-activity-dashboard-card" t-on-click="show_all_activities">
+                    <div class="activity-dashboard-card__icon-container d-flex">
+                        <i class="fa fa-globe text-mauve"/>
+                    </div>
+                    <div class="dashboard-card__detail">
+                        <h2 class="head">All Activities</h2>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </t>
+</templates>

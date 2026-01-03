@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Extend HR Employee Form View -->
+    <record id="view_hr_form_inherit_salary_modification" model="ir.ui.view">
+        <field name="name">hr.employee.form.inherit.salary.modification</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='public']//group[@name='managers']" position="after">
+                <group string="Compensation" name="compensation">
+                    <group string="Compensation Information">
+                        <field name="contract_id" optional="show"/>
+                        <field name="allowances"/>
+                        <field name="total_compensation"/>
+                        <field name="currency_id" invisible="1"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Extend HR Employee Tree View -->
+    <record id="view_hr_tree_inherit_salary_modification" model="ir.ui.view">
+        <field name="name">hr.employee.tree.inherit.salary.modification</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='job_id']" position="after">
+                <field name="contract_id" optional="show"/>
+                <field name="allowances" optional="show"/>
+                <field name="total_compensation" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Extend HR Employee Search View -->
+    <record id="view_hr_search_inherit_salary_modification" model="ir.ui.view">
+        <field name="name">hr.employee.search.inherit.salary.modification</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='job_id']" position="after">
+                <field name="contract_id" optional="show"/>
+                <field name="allowances"/>
+                <field name="total_compensation"/>
+            </xpath>
+            
+            <xpath expr="//filter[@name='group_job']" position="after">
+                <filter string="With Allowances" name="with_allowances" domain="[('allowances', '>', 0)]"/>
+                <filter string="Without Allowances" name="without_allowances" domain="[('allowances', '=', 0)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="work_commencement_advice_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div style="border: 3px solid #FF6600; padding: 20px; margin: 20px;">
+
+                            <div style="text-align: center; margin-bottom: 30px;">
+                                <h3 style="margin: 5px 0;">WORK COMMENCEMENT ADVICE</h3>
+                                <h4 style="margin: 5px 0; direction: rtl;">إشعار إلتحاق موظف جديد بالعمل</h4>
+                            </div>
+
+                            <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 8px;">Employee Name:</td>
+
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: center;" colspan="4">
+                                        <t t-esc="o.employee_id.name"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        إسم الموظف :
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 8px;">job Title:</td>
+
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: center;" colspan="4">
+                                        <t t-esc="o.job_id.name"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        الوظيفة :
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 8px;">Department \ sec:</td>
+
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: center;" colspan="4">
+                                        <t t-esc="o.department_id.name"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        الإدارة / القسم :
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 8px;">Mobile Allowance:</td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: center;">
+                                        <t t-esc="'%.2f' % o.employee_id.contract_id.mobile_internet_allowance"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        بدل تليفون :
+                                    </td>
+
+                                    <td style="border: 1px solid #000; padding: 8px;">Basic Salary:</td>
+                                    <td style="border: 1px solid #000; padding: 8px; width: 20%; text-align: center;">
+                                        <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        الراتب الأساسي :
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 8px;">Car Allowance:</td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: center;">
+                                        <t t-esc="'%.2f' % o.employee_id.contract_id.car_allowance"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        بدل سيارة :
+                                    </td>
+
+                                    <td style="border: 1px solid #000; padding: 8px;">House Allowance:</td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: center;">
+                                        <t t-esc="'%.2f' % o.employee_id.contract_id.housing_allowance"/>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 8px; text-align: right; direction: rtl;">
+                                        بدل سكن :
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div class="row">
+                                <div class="col-6" style="text-align: left;">
+                                    KINDLY BE ADVISED THAT I COMMENCE MY WORK OFFICIALLY :
+                                </div>
+
+                                <div class="col-6" style="text-align: right;">
+                                    يرجى التفضل بالإحاطة علما بأنني قد إلتحقت بالعمل رسميا:
+                                </div>
+                            </div>
+
+                            <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+                                <tr>
+                                    <td style="padding: 8px; width: 30%;">Today</td>
+                                    <td style="padding: 8px; text-align: center;">
+                                        <t t-esc="datetime.datetime.now().strftime('%A')"/>
+                                    </td>
+                                    <td style="padding: 8px; text-align: right; direction: rtl; width: 30%;">اليوم :
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 8px;">Date</td>
+                                    <td style="padding: 8px; text-align: center;">
+                                        <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                    </td>
+                                    <td style="padding: 8px; text-align: right; direction: rtl;">التاريخ :</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 8px;">Time</td>
+                                    <td style="padding: 8px; text-align: center;">
+                                        <t t-esc="datetime.datetime.now().strftime('%H:%M')"/>
+                                    </td>
+                                    <td style="padding: 8px; text-align: right; direction: rtl;">الوقت :</td>
+                                </tr>
+                            </table>
+                        </div>
+
+                        <div class="row" style="border-bottom: 2px solid #000;">
+                            <div class="col-6" style=" padding: 10px; text-align: left;">
+                                <span>DEPT SIGNATURE</span>
+                                <span>توقيع المدير المختص</span>
+
+                            </div>
+                            <div class="col-6" style=" padding: 10px; text-align: right;">
+                                <span>EMPLOYEE SIGNATURE</span>
+                                <span>توقيع الموظف</span>
+                            </div>
+                        </div>
+                        <div class="row" style="border-bottom: 2px solid #000;">
+                            <br/>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6" style=" padding: 10px; text-align: left;">
+                                <span>FOR HR DEPT. USE ONLY</span>
+
+                            </div>
+                            <div class="col-6" style=" padding: 10px; text-align: right;">
+                                <span>لإستخدام إدارة الموارد البشرية</span>
+                            </div>
+                        </div>
+
+                        <br/>
+
+                        <div class="row">
+                            <div class="col-6" style=" padding: 10px; text-align: left;">
+                                <span>Notes:</span>
+
+                            </div>
+                            <div class="col-6" style=" padding: 10px; text-align: right;">
+                                <span>:ملاحظات</span>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6" style=" padding: 10px; text-align: left;">
+                                <span>- New appointment with effect from:</span>
+
+                            </div>
+                            <div class="col-6" style=" padding: 10px; text-align: right;">
+                                <span>:تعيين جديد إعتبارا من -</span>
+                            </div>
+                        </div>
+
+
+                        <div class="row">
+                            <div class="col-6" style=" padding: 10px; text-align: left;">
+                                <span>- Will be included in the salaries of the month:</span>
+
+                            </div>
+                            <div class="col-6" style=" padding: 10px; text-align: right;">
+                                <span>:سيتم إدراجة ضمن رواتب شهر -</span>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

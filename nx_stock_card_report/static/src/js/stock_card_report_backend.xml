@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates>
+
+    <t t-name="nx_stock_card_report.StockCardReportBackendTemplate">
+        <div class="o_stock_card_reports_page">
+            <div class="button_row">
+                <button class="o_stock_card_reports_print btn btn-sm oe_button" t-on-click="print">
+                    <span class="fa fa-print" />Print
+                </button>
+                <button class="o_stock_card_reports_export btn btn-sm oe_button" t-on-click="export">
+                    <span class="fa fa-download" />Export
+                </button>
+            </div>
+            <div class="o_content" t-out="html" />
+        </div>
+    </t>
+
+</templates>

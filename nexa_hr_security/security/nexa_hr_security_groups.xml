@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <!-- Security Category -->
+        <record id="module_category_nexa_hr_security" model="ir.module.category">
+            <field name="name">HR Security</field>
+            <field name="description">HR Security Groups for Employee, Manager, and Admin access</field>
+            <field name="sequence">10</field>
+        </record>
+        
+        <!-- Security Groups -->
+        <record id="group_hr_employee" model="res.groups">
+            <field name="name">HR Employee</field>
+            <field name="category_id" ref="module_category_nexa_hr_security"/>
+            <field name="comment">Employees can view only their own records</field>
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+
+        <record id="group_hr_manager" model="res.groups">
+            <field name="name">HR Manager</field>
+            <field name="category_id" ref="module_category_nexa_hr_security"/>
+            <field name="comment">Managers can view all records in their department</field>
+            <field name="implied_ids" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <record id="group_hr_admin" model="res.groups">
+            <field name="name">HR Admin</field>
+            <field name="category_id" ref="module_category_nexa_hr_security"/>
+            <field name="comment">HR Admins can view all records for all employees</field>
+            <field name="implied_ids" eval="[(4, ref('group_hr_manager')), (4, ref('hr.group_hr_user')), (4, ref('hr.group_hr_manager'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Employee Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own employee record -->
+        <record id="hr_employee_rule_employee" model="ir.rule">
+            <field name="name">HR Employee: Own Records Only</field>
+            <field name="model_id" ref="hr.model_hr_employee"/>
+            <field name="domain_force">[('user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all employees in their department -->
+        <record id="hr_employee_rule_manager" model="ir.rule">
+            <field name="name">HR Employee: Department Records</field>
+            <field name="model_id" ref="hr.model_hr_employee"/>
+            <field name="domain_force">['|', '|', ('user_id', '=', user.id), ('department_id.manager_id.user_id', '=', user.id), ('parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all employees -->
+        <record id="hr_employee_rule_admin" model="ir.rule">
+            <field name="name">HR Employee: All Records</field>
+            <field name="model_id" ref="hr.model_hr_employee"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Contract Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own contracts -->
+        <record id="hr_contract_rule_employee" model="ir.rule">
+            <field name="name">HR Contract: Own Records Only</field>
+            <field name="model_id" ref="hr_contract.model_hr_contract"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all contracts in their department -->
+        <record id="hr_contract_rule_manager" model="ir.rule">
+            <field name="name">HR Contract: Department Records</field>
+            <field name="model_id" ref="hr_contract.model_hr_contract"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all contracts -->
+        <record id="hr_contract_rule_admin" model="ir.rule">
+            <field name="name">HR Contract: All Records</field>
+            <field name="model_id" ref="hr_contract.model_hr_contract"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Leave (Timeoff) Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own leave requests -->
+        <record id="hr_leave_rule_employee" model="ir.rule">
+            <field name="name">HR Leave: Own Records Only</field>
+            <field name="model_id" ref="hr_holidays.model_hr_leave"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all leave requests in their department -->
+        <record id="hr_leave_rule_manager" model="ir.rule">
+            <field name="name">HR Leave: Department Records</field>
+            <field name="model_id" ref="hr_holidays.model_hr_leave"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all leave requests -->
+        <record id="hr_leave_rule_admin" model="ir.rule">
+            <field name="name">HR Leave: All Records</field>
+            <field name="model_id" ref="hr_holidays.model_hr_leave"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Attendance Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own attendance records -->
+        <record id="hr_attendance_rule_employee" model="ir.rule">
+            <field name="name">HR Attendance: Own Records Only</field>
+            <field name="model_id" ref="hr_attendance.model_hr_attendance"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all attendance records in their department -->
+        <record id="hr_attendance_rule_manager" model="ir.rule">
+            <field name="name">HR Attendance: Department Records</field>
+            <field name="model_id" ref="hr_attendance.model_hr_attendance"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all attendance records -->
+        <record id="hr_attendance_rule_admin" model="ir.rule">
+            <field name="name">HR Attendance: All Records</field>
+            <field name="model_id" ref="hr_attendance.model_hr_attendance"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Employee Loan Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own loans -->
+        <!-- Note: The loan management module has a rule for base.group_user that allows
+             seeing own loans OR parent's loans. Since group_hr_employee implies base.group_user,
+             users get both rules. The Python override in models/ir_rule.py ensures that
+             group_hr_employee users only see their own loans by applying an additional
+             AND restriction. -->
+        <record id="hr_employee_loan_rule_employee" model="ir.rule">
+            <field name="name">HR Employee Loan: Own Records Only</field>
+            <field name="model_id" ref="nexa_hr_loan_management.model_hr_employee_loan"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all loans in their department -->
+        <record id="hr_employee_loan_rule_manager" model="ir.rule">
+            <field name="name">HR Employee Loan: Department Records</field>
+            <field name="model_id" ref="nexa_hr_loan_management.model_hr_employee_loan"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all loans -->
+        <!-- Note: This works alongside existing nexa_hr_loan_management.group_hr_loan_management group -->
+        <record id="hr_employee_loan_rule_admin" model="ir.rule">
+            <field name="name">HR Employee Loan: All Records</field>
+            <field name="model_id" ref="nexa_hr_loan_management.model_hr_employee_loan"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Loan Installment Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own loan installments -->
+        <record id="hr_loan_installment_rule_employee" model="ir.rule">
+            <field name="name">HR Loan Installment: Own Records Only</field>
+            <field name="model_id" ref="nexa_hr_loan_management.model_hr_loan_installment"/>
+            <field name="domain_force">[('loan_id.employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all loan installments in their department -->
+        <record id="hr_loan_installment_rule_manager" model="ir.rule">
+            <field name="name">HR Loan Installment: Department Records</field>
+            <field name="model_id" ref="nexa_hr_loan_management.model_hr_loan_installment"/>
+            <field name="domain_force">['|', '|', ('loan_id.employee_id.user_id', '=', user.id), ('loan_id.employee_id.department_id.manager_id.user_id', '=', user.id), ('loan_id.employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all loan installments -->
+        <record id="hr_loan_installment_rule_admin" model="ir.rule">
+            <field name="name">HR Loan Installment: All Records</field>
+            <field name="model_id" ref="nexa_hr_loan_management.model_hr_loan_installment"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Clearance Request Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own clearance requests -->
+        <record id="hr_clearance_request_rule_employee" model="ir.rule">
+            <field name="name">HR Clearance Request: Own Records Only</field>
+            <field name="model_id" ref="nx_hr_employee_clearance.model_hr_clearance_request"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all clearance requests in their department -->
+        <record id="hr_clearance_request_rule_manager" model="ir.rule">
+            <field name="name">HR Clearance Request: Department Records</field>
+            <field name="model_id" ref="nx_hr_employee_clearance.model_hr_clearance_request"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all clearance requests -->
+        <record id="hr_clearance_request_rule_admin" model="ir.rule">
+            <field name="name">HR Clearance Request: All Records</field>
+            <field name="model_id" ref="nx_hr_employee_clearance.model_hr_clearance_request"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Clearance Line Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own clearance lines -->
+        <record id="hr_clearance_line_rule_employee" model="ir.rule">
+            <field name="name">HR Clearance Line: Own Records Only</field>
+            <field name="model_id" ref="nx_hr_employee_clearance.model_hr_clearance_line"/>
+            <field name="domain_force">[('request_id.employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all clearance lines in their department -->
+        <record id="hr_clearance_line_rule_manager" model="ir.rule">
+            <field name="name">HR Clearance Line: Department Records</field>
+            <field name="model_id" ref="nx_hr_employee_clearance.model_hr_clearance_line"/>
+            <field name="domain_force">['|', '|', ('request_id.employee_id.user_id', '=', user.id), ('request_id.employee_id.department_id.manager_id.user_id', '=', user.id), ('request_id.employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all clearance lines -->
+        <record id="hr_clearance_line_rule_admin" model="ir.rule">
+            <field name="name">HR Clearance Line: All Records</field>
+            <field name="model_id" ref="nx_hr_employee_clearance.model_hr_clearance_line"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- Employee Transfer Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own transfers -->
+        <record id="employee_transfer_rule_employee" model="ir.rule">
+            <field name="name">Employee Transfer: Own Records Only</field>
+            <field name="model_id" ref="nx_hr_employee_transfer.model_employee_transfer"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all transfers in their department -->
+        <record id="employee_transfer_rule_manager" model="ir.rule">
+            <field name="name">Employee Transfer: Department Records</field>
+            <field name="model_id" ref="nx_hr_employee_transfer.model_employee_transfer"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all transfers -->
+        <record id="employee_transfer_rule_admin" model="ir.rule">
+            <field name="name">Employee Transfer: All Records</field>
+            <field name="model_id" ref="nx_hr_employee_transfer.model_employee_transfer"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Salary Modification Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own salary modifications -->
+        <record id="nexa_hr_salary_modification_rule_employee" model="ir.rule">
+            <field name="name">HR Salary Modification: Own Records Only</field>
+            <field name="model_id" ref="nexa_hr_salary_modification.model_nexa_hr_salary_modification"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all salary modifications in their department -->
+        <record id="nexa_hr_salary_modification_rule_manager" model="ir.rule">
+            <field name="name">HR Salary Modification: Department Records</field>
+            <field name="model_id" ref="nexa_hr_salary_modification.model_nexa_hr_salary_modification"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all salary modifications -->
+        <record id="nexa_hr_salary_modification_rule_admin" model="ir.rule">
+            <field name="name">HR Salary Modification: All Records</field>
+            <field name="model_id" ref="nexa_hr_salary_modification.model_nexa_hr_salary_modification"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Payslip Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own payslips -->
+        <record id="hr_payslip_rule_employee" model="ir.rule">
+            <field name="name">HR Payslip: Own Records Only</field>
+            <field name="model_id" ref="hr_payroll.model_hr_payslip"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all payslips in their department -->
+        <record id="hr_payslip_rule_manager" model="ir.rule">
+            <field name="name">HR Payslip: Department Records</field>
+            <field name="model_id" ref="hr_payroll.model_hr_payslip"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all payslips -->
+        <record id="hr_payslip_rule_admin" model="ir.rule">
+            <field name="name">HR Payslip: All Records</field>
+            <field name="model_id" ref="hr_payroll.model_hr_payslip"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Payslip Run Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only payslip runs with their own payslips -->
+        <record id="hr_payslip_run_rule_employee" model="ir.rule">
+            <field name="name">HR Payslip Run: Own Records Only</field>
+            <field name="model_id" ref="hr_payroll.model_hr_payslip_run"/>
+            <field name="domain_force">[('slip_ids.employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all payslip runs in their department -->
+        <record id="hr_payslip_run_rule_manager" model="ir.rule">
+            <field name="name">HR Payslip Run: Department Records</field>
+            <field name="model_id" ref="hr_payroll.model_hr_payslip_run"/>
+            <field name="domain_force">['|', '|', ('slip_ids.employee_id.user_id', '=', user.id), ('slip_ids.employee_id.department_id.manager_id.user_id', '=', user.id), ('slip_ids.employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all payslip runs -->
+        <record id="hr_payslip_run_rule_admin" model="ir.rule">
+            <field name="name">HR Payslip Run: All Records</field>
+            <field name="model_id" ref="hr_payroll.model_hr_payslip_run"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- HR Appraisal Record Rules (if hr_appraisal module is installed) -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only their own appraisals -->
+        <record id="hr_appraisal_rule_employee" model="ir.rule">
+            <field name="name">HR Appraisal: Own Records Only</field>
+            <field name="model_id" ref="hr_appraisal.model_hr_appraisal"/>
+            <field name="domain_force">[('employee_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all appraisals in their department -->
+        <record id="hr_appraisal_rule_manager" model="ir.rule">
+            <field name="name">HR Appraisal: Department Records</field>
+            <field name="model_id" ref="hr_appraisal.model_hr_appraisal"/>
+            <field name="domain_force">['|', '|', ('employee_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all appraisals -->
+        <record id="hr_appraisal_rule_admin" model="ir.rule">
+            <field name="name">HR Appraisal: All Records</field>
+            <field name="model_id" ref="hr_appraisal.model_hr_appraisal"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- Project Record Rules -->
+        <!-- ============================================ -->
+        
+        <!-- Employee: Can see only projects assigned to them or where they are project manager -->
+        <!-- Note: The project module has a rule for base.group_user that allows seeing
+             projects where privacy_visibility != 'followers' OR where user is a follower.
+             Since group_hr_employee implies base.group_user, users get both rules.
+             The Python override in models/ir_rule.py ensures that group_hr_employee users
+             only see projects where they are manager or assigned employee by applying an
+             additional AND restriction. -->
+        <record id="project_project_rule_employee" model="ir.rule">
+            <field name="name">Project: Own Records Only</field>
+            <field name="model_id" ref="project.model_project_project"/>
+            <field name="domain_force">['|', 
+                ('user_id', '=', user.id),
+                ('employee_ids.user_id', '=', user.id)
+            ]</field>
+            <field name="groups" eval="[(4, ref('group_hr_employee'))]"/>
+        </record>
+
+        <!-- Manager: Can see all projects in their department -->
+        <record id="project_project_rule_manager" model="ir.rule">
+            <field name="name">Project: Department Records</field>
+            <field name="model_id" ref="project.model_project_project"/>
+            <field name="domain_force">['|', '|',
+                ('user_id', '=', user.id),
+                ('employee_ids.user_id', '=', user.id),
+                ('employee_ids.parent_id.user_id', '=', user.id)
+            ]</field>
+            <field name="groups" eval="[(4, ref('group_hr_manager'))]"/>
+        </record>
+
+        <!-- Admin: Can see all projects -->
+        <record id="project_project_rule_admin" model="ir.rule">
+            <field name="name">Project: All Records</field>
+            <field name="model_id" ref="project.model_project_project"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="groups" eval="[(4, ref('group_hr_admin'))]"/>
+        </record>
+
+    </data>
+</odoo>
+

@@ -1,0 +1,504 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_access_rights
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-18 08:00+0000\n"
+"PO-Revision-Date: 2025-09-18 08:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__action_type
+msgid "Action Type"
+msgstr "نوع الإجراء"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_purchase_request__assigned_to
+msgid "Approver"
+msgstr "موافقة بواسطة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields.selection,name:nexa_access_rights.selection__nexa_confirmation_wizard__action_type__bill
+msgid "Bill Confirmation"
+msgstr "تأكيد الفاتورة"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_bill_confirmer
+msgid "Bill Confirmer"
+msgstr "تاكيد الفاتورة المورد"
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/confirmation_wizard.py:0
+#: model:ir.actions.act_window,name:nexa_access_rights.action_nexa_confirmation_wizard
+#: model_terms:ir.ui.view,arch_db:nexa_access_rights.view_nexa_confirmation_wizard_form
+msgid "Confirmation Required"
+msgstr "التأكيد مطلوب"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_nexa_confirmation_wizard
+msgid "Confirmation Wizard"
+msgstr "معالج التأكيد"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__create_uid
+msgid "Created by"
+msgstr "تم الإنشاء بواسطة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_stock_scrap__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__id
+msgid "ID"
+msgstr "الرقم التعريفي"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_stock_scrap__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields.selection,name:nexa_access_rights.selection__nexa_confirmation_wizard__action_type__invoice
+msgid "Invoice Confirmation"
+msgstr "تأكيد الفاتورة"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_invoice_confirmer
+msgid "Invoice Confirmer"
+msgstr "تاكيد الفاتورة العميل"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields.selection,name:nexa_access_rights.selection__nexa_confirmation_wizard__action_type__journal
+msgid "Journal Entry Confirmation"
+msgstr "تأكيد قيد اليومية"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_journal_entry_confirmer
+msgid "Journal Entry Confirmer"
+msgstr "تاكيد قيد اليومية"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: nexa_access_rights
+#: model:ir.module.category,description:nexa_access_rights.module_category_nexa_access_rights
+msgid "Manage access rights for product, project, and accounting operations"
+msgstr "ادارة الصلاحيات علي المنتجات والمشاريع والمحاسبة والمشتريات والمبيعات"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.module.category,name:nexa_access_rights.module_category_nexa_access_rights
+msgid "Nexa Access Rights"
+msgstr "ادارة الصلاحيات من نكسا"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model_terms:ir.ui.view,arch_db:nexa_access_rights.view_nexa_confirmation_wizard_form
+msgid "OK"
+msgstr "موافق"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_account_payment_register
+msgid "Pay"
+msgstr "الدفع "
+
+#. module: nexa_access_rights
+#: model:ir.model.fields.selection,name:nexa_access_rights.selection__nexa_confirmation_wizard__action_type__payment
+msgid "Payment Confirmation"
+msgstr "تأكيد الدفع"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_payment_confirmer
+msgid "Payment Confirmer"
+msgstr "تاكيد المدفوعات"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_account_payment
+msgid "Payments"
+msgstr "الدفعات"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_product_template
+msgid "Product"
+msgstr "المنتج "
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_product_category
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_product_category_creator
+msgid "Product Category Creator"
+msgstr "انشاء فئة المنتج"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_product_creator
+msgid "Product Creator"
+msgstr "انشاء المنتج"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_project_project
+msgid "Project"
+msgstr "المشروع"
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_project_creator
+msgid "Project Creator"
+msgstr "انشاء مشروع"
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_purchase_request
+msgid "Purchase Request"
+msgstr "طلب شراء المواد (MRF)"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__record_id
+msgid "Record ID"
+msgstr "الرقم التعريفي للسجل"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_nexa_confirmation_wizard__record_model
+msgid "Record Model"
+msgstr "نموذج السجل"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_stock_scrap__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_stock_scrap
+msgid "Scrap"
+msgstr "مخلفات التصنيع "
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_scrap_approver
+msgid "Scrap Approver"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields.selection,name:nexa_access_rights.selection__nexa_confirmation_wizard__action_type__scrap
+msgid "Scrap Validation"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_stock_scrap__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_team_leader
+msgid "Team Leader"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_team_leader
+msgid ""
+"Team leaders can view and manage their direct team members based on manager "
+"hierarchy. Can see all their approved PR and their requested PR."
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_stock_scrap__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_scrap_approver
+msgid "Users with this group can approve scrap operations."
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_bill_confirmer
+msgid "Users with this group can confirm bills."
+msgstr "يمكن لمستخدمي هذه المجموعة تأكيد الفواتير الموردين."
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_invoice_confirmer
+msgid "Users with this group can confirm invoices."
+msgstr "يمكن لمستخدمي هذه المجموعة تأكيد الفواتير العملاء."
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_journal_entry_confirmer
+msgid "Users with this group can confirm journal entries."
+msgstr "يمكن لمستخدمي هذه المجموعة تأكيد قيود اليومية."
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_payment_confirmer
+msgid "Users with this group can confirm payments."
+msgstr "يمكن لمستخدمي هذه المجموعة تأكيد المدفوعات."
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_product_category_creator
+msgid "Users with this group can create product categories."
+msgstr "يمكن لمستخدمي هذه المجموعة إنشاء فئات المنتجات."
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_product_creator
+msgid "Users with this group can create products."
+msgstr "يمكن للمستخدمين الذين لديهم هذه المجموعة إنشاء المنتجات."
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_project_creator
+msgid "Users with this group can create projects."
+msgstr "يمكن للمستخدمين الذين لديهم هذه المجموعة إنشاء مشاريع."
+
+#. module: nexa_access_rights
+#: model:ir.model,name:nexa_access_rights.model_stock_warn_insufficient_qty_scrap
+msgid "Warn Insufficient Scrap Quantity"
+msgstr "التحذير عندما تكون كمية مخلفات التصنيع غير كافية "
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/confirmation_wizard.py:0
+msgid ""
+"You do not have permission to validate scrap operations.\n"
+"Please contact %s to approve the scrap operation."
+msgstr ""
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/confirmation_wizard.py:0
+msgid ""
+"You don't have permission to confirm %s.\n"
+"Please contact %s to confirm the transaction."
+msgstr ""
+"ليس لديك الإذن لتأكيد %s.\n"
+"يرجى الاتصال بـ %s لتأكيد المعاملة."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid ""
+"You don't have permission to confirm bills. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لتأكيد الفواتير. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid ""
+"You don't have permission to confirm invoices. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لتأكيد الفواتير. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid ""
+"You don't have permission to confirm journal entries. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لتأكيد قيود اليومية. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid ""
+"You don't have permission to confirm payments. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لتأكيد المدفوعات. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/product.py:0
+msgid ""
+"You don't have permission to create product categories. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لإنشاء فئات المنتجات. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/product.py:0
+msgid ""
+"You don't have permission to create products. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لإنشاء منتجات. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/project.py:0
+msgid ""
+"You don't have permission to create projects. Please contact your "
+"administrator."
+msgstr "ليس لديك الإذن لإنشاء مشاريع. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/stock_scrap.py:0
+msgid "your administrator"
+msgstr ""
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_invoice_reset_draft
+msgid "Reset to Draft (Invoice/Bill)"
+msgstr "إعادة إلى المسودة (فاتورة/فاتورة مورد)"
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_invoice_reset_draft
+msgid "Users with this group can reset invoices and bills to draft."
+msgstr "يمكن لمستخدمي هذه المجموعة إعادة الفواتير وفواتير الموردين إلى المسودة."
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_payment_reset_draft
+msgid "Reset to Draft (Payment)"
+msgstr "إعادة إلى المسودة (دفعة)"
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_payment_reset_draft
+msgid "Users with this group can reset payments to draft."
+msgstr "يمكن لمستخدمي هذه المجموعة إعادة المدفوعات إلى المسودة."
+
+#. module: nexa_access_rights
+#: model:res.groups,name:nexa_access_rights.group_nexa_journal_entry_reset_draft
+msgid "Reset to Draft (Journal Entry)"
+msgstr "إعادة إلى المسودة (قيد اليومية)"
+
+#. module: nexa_access_rights
+#: model:res.groups,comment:nexa_access_rights.group_nexa_journal_entry_reset_draft
+msgid "Users with this group can reset journal entries to draft."
+msgstr "يمكن لمستخدمي هذه المجموعة إعادة قيود اليومية إلى المسودة."
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_account_move__can_reset_invoice_to_draft
+msgid "Can Reset Invoice to Draft"
+msgstr "يمكن إعادة الفاتورة إلى المسودة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_account_move__can_reset_invoice_to_draft
+msgid "True if user can reset invoices/bills to draft"
+msgstr "صحيح إذا كان المستخدم يمكنه إعادة الفواتير/فواتير الموردين إلى المسودة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_account_move__can_reset_journal_to_draft
+msgid "Can Reset Journal to Draft"
+msgstr "يمكن إعادة قيد اليومية إلى المسودة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_account_move__can_reset_journal_to_draft
+msgid "True if user can reset journal entries to draft"
+msgstr "صحيح إذا كان المستخدم يمكنه إعادة قيود اليومية إلى المسودة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,field_description:nexa_access_rights.field_account_payment__can_reset_payment_to_draft
+msgid "Can Reset Payment to Draft"
+msgstr "يمكن إعادة الدفعة إلى المسودة"
+
+#. module: nexa_access_rights
+#: model:ir.model.fields,help:nexa_access_rights.field_account_payment__can_reset_payment_to_draft
+msgid "True if user can reset payments to draft"
+msgstr "صحيح إذا كان المستخدم يمكنه إعادة المدفوعات إلى المسودة"
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid "You don't have permission to reset invoices to draft. Please contact your administrator."
+msgstr "ليس لديك الإذن لإعادة الفواتير إلى المسودة. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid "You don't have permission to reset bills to draft. Please contact your administrator."
+msgstr "ليس لديك الإذن لإعادة فواتير الموردين إلى المسودة. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid "You don't have permission to reset journal entries to draft. Please contact your administrator."
+msgstr "ليس لديك الإذن لإعادة قيود اليومية إلى المسودة. يرجى الاتصال بمسؤول النظام."
+
+#. module: nexa_access_rights
+#. odoo-python
+#: code:addons/nexa_access_rights/models/account.py:0
+msgid "You don't have permission to reset payments to draft. Please contact your administrator."
+msgstr "ليس لديك الإذن لإعادة المدفوعات إلى المسودة. يرجى الاتصال بمسؤول النظام."

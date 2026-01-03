@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nexa_confirmation_wizard,nexa.confirmation.wizard,model_nexa_confirmation_wizard,,1,1,1,1
+access_mail_activity_nexa_confirmer,mail.activity.nexa.confirmer,mail.model_mail_activity,nexa_access_rights.group_nexa_invoice_confirmer,1,1,1,1
+access_mail_activity_nexa_bill_confirmer,mail.activity.nexa.bill.confirmer,mail.model_mail_activity,nexa_access_rights.group_nexa_bill_confirmer,1,1,1,1
+access_mail_activity_nexa_payment_confirmer,mail.activity.nexa.payment.confirmer,mail.model_mail_activity,nexa_access_rights.group_nexa_payment_confirmer,1,1,1,1
+access_mail_activity_nexa_journal_confirmer,mail.activity.nexa.journal.confirmer,mail.model_mail_activity,nexa_access_rights.group_nexa_journal_entry_confirmer,1,1,1,1
+access_mail_activity_type_nexa_confirmer,mail.activity.type.nexa.confirmer,mail.model_mail_activity_type,nexa_access_rights.group_nexa_invoice_confirmer,1,1,1,1
+access_mail_activity_type_nexa_bill_confirmer,mail.activity.type.nexa.bill.confirmer,mail.model_mail_activity_type,nexa_access_rights.group_nexa_bill_confirmer,1,1,1,1
+access_mail_activity_type_nexa_payment_confirmer,mail.activity.type.nexa.payment.confirmer,mail.model_mail_activity_type,nexa_access_rights.group_nexa_payment_confirmer,1,1,1,1
+access_mail_activity_type_nexa_journal_confirmer,mail.activity.type.nexa.journal.confirmer,mail.model_mail_activity_type,nexa_access_rights.group_nexa_journal_entry_confirmer,1,1,1,1
+access_stock_scrap_approver,stock.scrap.approver,stock.model_stock_scrap,group_nexa_scrap_approver,1,1,1,0
+access_account_move_invoice_reset_draft,account.move.invoice.reset.draft,account.model_account_move,nexa_access_rights.group_nexa_invoice_reset_draft,1,1,1,1
+access_account_payment_reset_draft,account.payment.reset.draft,account.model_account_payment,nexa_access_rights.group_nexa_payment_reset_draft,1,1,1,1
+access_account_move_journal_reset_draft,account.move.journal.reset.draft,account.model_account_move,nexa_access_rights.group_nexa_journal_entry_reset_draft,1,1,1,1

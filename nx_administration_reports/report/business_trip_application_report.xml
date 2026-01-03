@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="business_trip_application_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; font-size: 13px;">
+                        <div style="text-align: center; margin: 20px 0;">
+                            <h4>نموذج رحلة عمل</h4>
+                            <h5>Business Trip Application</h5>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-6">This to inform you that we decided to choose the mentioned employee to
+                                travel in business trip
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">نحيطكم علماً بأنة قد تقرر
+                                تكليف الموظف المذكور بالقيام برحلة عمل
+                            </div>
+                        </div>
+
+                        <table style="width: 100%; margin: 5px 0;">
+                            <tr>
+                                <td wstyle="width: 10%; border: 1px solid #000; text-align: center;">Order No :
+                                </td>
+                                <td style="width: 30%; border: 1px solid #000; text-align: center;">
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">:
+                                    رقم الطلب
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">Date
+                                    :
+                                </td>
+                                <td style="width: 30% border: 1px solid #000; text-align: center;">
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">:
+                                    التاريخ
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">Emp. No :</td>
+                                <td style="width: 30% border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.barcode"/>
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">: رقم الموظف</td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">Name :</td>
+                                <td style="width: 30% border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.employee_id.name"/>
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">: الإسم</td>
+                            </tr>
+                            <tr>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">Dept. :</td>
+                                <td style="width: 30% border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.department_id.name"/>
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">: الإدارة</td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">Title :</td>
+                                <td style="width: 30% border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.job_id.name"/>
+                                </td>
+                                <td style="width: 10%; border: 1px solid #000; text-align: center;">: الوظيفة</td>
+
+                            </tr>
+                        </table>
+
+                        <table style="width: 100%; border-collapse: collapse; margin: 1px 0; border: 1px solid #000;">
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;"></td>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;">عدد
+                                    أيام / ليلى السفر<br/>No. of Days / nights
+                                </td>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;"></td>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;">بلد
+                                    السفر<br/>Country of Travel
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;"></td>
+
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;">آخر يوم في رحلة
+                                    العمل<br/>Last day of duty
+                                </td>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;"></td>
+                                <td style="border: 1px solid #000; text-align: center; width: 25%;">أول يوم في رحلة
+                                    العمل<br/>First day of duty
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center;">رحلة العودة
+                                    <br/>
+                                    Return Details
+                                </td>
+                                <td style="border: 1px solid #000; text-align: center;">رحلة الذهاب
+                                    <br/>Travel Details
+                                </td>
+                                <td colspan="2" style="border: 1px solid #000; text-align: center;">تفاصيل رحلة السفر
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center;"></td>
+                                <td style="border: 1px solid #000; text-align: center;"></td>
+                                <td colspan="2" style="border: 1px solid #000; text-align: center;">Date التاريخ</td>
+                            </tr>
+                            <tr>
+
+                                <td style="border: 1px solid #000; text-align: center;"></td>
+                                <td style="border: 1px solid #000; text-align: center;"></td>
+                                <td colspan="2" style="border: 1px solid #000; text-align: center;">Time الساعة</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" style="border: 1px solid #000;"></td>
+                                <td colspan="2" style="border: 1px solid #000; text-align: center;">Purpose
+                                    of the trip سبب الرحلة
+                                </td>
+                            </tr>
+                            <tr>
+
+                                <td style="border: 1px solid #000; text-align: center; direction: ltr;" colspan="2">
+                                    <span>To be arranged by the Company</span>
+                                    <span>تم ترتيبها بمعرفة الشركة ☐</span>
+                                </td>
+                                <td colspan="2" style="border: 1px solid #000; text-align: center;" rowspan="2">السكن /
+                                    الإقامة<br/>Accommodation
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center; direction: ltr;" colspan="2">
+                                    <span>To be arranged by the Employee</span>
+                                    <span>تم ترتيبها بمعرفة الموظف ☐</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center; direction: ltr;" colspan="2">
+                                    <span>To be arranged by the Company</span>
+                                    <span>تم ترتيبها بمعرفة الشركة ☐</span>
+                                </td>
+                                <td colspan="2" style="border: 1px solid #000; text-align: center;" rowspan="2">
+                                    التأشيرة<br/>Visa
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center; direction: ltr;" colspan="2">
+                                    <span>To be arranged by the Employee</span>
+                                    <span>تم ترتيبها بمعرفة الموظف ☐</span>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <strong>Remarks</strong>
+                            </div>
+                            <div class="col-6" style="text-align: right;">
+                                <strong>ملاحظات</strong>
+                            </div>
+                        </div>
+
+                        <table style="width: 100%; margin: 5px 0; border: 1px solid #000;">
+                            <tr>
+                                <td style="border: 1px solid #000; text-align: center; width: 33%;">
+                                    <strong>العضو المنتدب / المدير التنفيذى / العام<br/>Head of the Dept.
+                                    </strong>
+                                    <br/>
+                                    <div>
+                                        ☐ No objectectio
+                                        <br/>
+                                        ☐ Rejection
+                                    </div>
+                                </td>
+                                <td style="border: 1px solid #000; text-align: center; width: 34%;">
+                                    <strong>مدير الدائرة / القسم<br/>Head of the Dept.
+                                    </strong>
+                                    <br/>
+                                    <div>
+                                        ☐ No objectectio
+                                        <br/>
+                                        ☐ Rejection
+                                    </div>
+                                </td>
+                                <td style="border: 1px solid #000; text-align: center; width: 33%;">
+                                    <strong>توقيع الموظف<br/>Emp. Sign
+                                    </strong>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <!-- HRG Section -->
+                        <div style="border: 1px solid #000; margin: 5px 0;">
+                            <div style="text-align: center;">
+                                <strong>To be Completed by HRG</strong>
+                                <strong>تملأ من قبل إدارة الموارد البشرية</strong>
+                            </div>
+
+                            <div>
+                                <div style="text-align: right; direction: rtl;">السيد / المدير المالى</div>
+                                <div style="text-align: right; direction: rtl;">
+                                    <span>يرجى دفع مبلغ وقدرة</span>
+                                    <span style="padding: 0 50px;"></span>
+                                    <span>د.ك كعلاوة سفر للموظف اعلاه لعدد</span>
+                                    <span style="padding: 0 50px;"></span>
+                                    <span>ليلة / يوم</span>
+                                </div>
+                                <div>To : Finance Manger</div>
+                                <div>please arrange to pay above- named employee a per Diem allowance of
+                                    <span style="padding: 0 50px;"></span>
+                                    KD for
+                                    <span style="padding: 0 50px;"></span>
+                                    night / day.
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 30px 0;">
+                                <div class="col-6" style="text-align: center;">
+                                    <div style="border-bottom: 2px solid #000; width: 200px; margin: 0 auto;"></div>
+                                    <div>
+                                        <span>HR Mannger</span>
+                                        مدير الموارد البشرية
+                                    </div>
+                                </div>
+                                <div class="col-6" style="text-align: center; direction: rtl;">
+                                    <div style="border-bottom: 2px solid #000; width: 200px; margin: 0 auto;"></div>
+                                    <div>مسئول شؤون الموظفين
+                                        <span>Personnal Office</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div style="border: 1px solid #000; margin: 5px 0;">
+                            <div style="text-align: center;">
+                                <strong>To be Completed Upon Employee Return</strong>
+                                <strong>تستكمل بعد عودة الموظف</strong>
+                            </div>
+                            <div class="row">
+                                <div class="col-4">
+                                    <span>* Employee resumes duty on</span>
+                                </div>
+                                <div class="col-4" style="text-align: center;">
+                                    <span style="padding: 0 10px;">/</span>
+                                    <span style="padding: 0 10px;">/</span>
+                                </div>
+
+                                <div class="col-4" style="text-align: right; direction: rtl;">
+                                    <span>* التحق الموظف بعمله بتاريخ</span>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-6">
+                                    Remarks
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    ملاحظات
+                                </div>
+                            </div>
+
+                            <div class="row" style="margin: 30px 0;">
+                                <div class="col-6" style="text-align: center;">
+                                    <div style="border-bottom: 2px solid #000; width: 200px; margin: 0 auto;"></div>
+                                    <div>
+                                        <span>HR Mannger</span>
+                                        مدير الموارد البشرية
+                                    </div>
+                                </div>
+                                <div class="col-6" style="text-align: center; direction: rtl;">
+                                    <div style="border-bottom: 2px solid #000; width: 200px; margin: 0 auto;"></div>
+                                    <div>مدير الدائرة المباشرة
+                                        <span>Head of the Department</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

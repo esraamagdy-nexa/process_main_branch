@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="clearance_request_en_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="doc">
+                    <t t-set="has_approved_by" t-value="any(line.approved_by for line in doc.line_ids)"/>
+                    <t t-set="has_rejection_reason" t-value="any(line.rejection_reason for line in doc.line_ids)"/>
+                    <t t-set="has_notes" t-value="any(line.notes for line in doc.line_ids)"/>
+
+                    <div class="page">
+                        <div class="row">
+                            <div class="col-12">
+                                <h2 class="text-center">Employee Clearance Request</h2>
+                                <h4 class="text-center text-muted" t-esc="doc.name"/>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6">
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td>
+                                            <strong>Requested By:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.requested_by.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Employee Name:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.employee_id.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Department:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.department_id.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Job Title:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.job_id.name"/>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="col-6">
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td>
+                                            <strong>Request Date:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.request_date"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Last Working Date:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.last_working_date"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Status:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-if="doc.state == 'draft'">Draft</span>
+                                            <span t-elif="doc.state == 'in_progress'">In Progress</span>
+                                            <span t-elif="doc.state == 'done'">Completed</span>
+                                            <span t-else="">Cancelled</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Confirmed Date:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.confirmed_date"/>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        <br/>
+                        <div t-if="doc.clearance_reason_id or doc.clearance_reason">
+                            <h5>Clearance Reason</h5>
+                            <div class="row">
+                                <div class="col-4" t-if="doc.clearance_reason_id">
+                                    <strong>Reason:</strong>
+                                    <span t-esc="doc.clearance_reason_id.name"/>
+                                </div>
+                                <div class="col-4" t-if="doc.clearance_reason">
+                                    <strong>Description:</strong>
+                                    <span t-esc="doc.clearance_reason"/>
+                                </div>
+                            </div>
+                        </div>
+                        <br/>
+                        <div class="row">
+                            <div class="col-12">
+                                <h5>Clearance Items</h5>
+                                <table class="table table-bordered">
+                                    <thead>
+                                        <tr class="table-light">
+                                            <th class="text-center">Item</th>
+                                            <th class="text-center">Type</th>
+                                            <th class="text-center">Department</th>
+                                            <th class="text-center">Responsible User</th>
+                                            <th class="text-center">Status</th>
+                                            <th t-if="has_approved_by" class="text-center">Approved By</th>
+                                            <th t-if="has_rejection_reason" class="text-center">Rejection Reason</th>
+                                            <th t-if="has_notes" class="text-center">Notes</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-center">
+                                        <tr t-foreach="doc.line_ids" t-as="line">
+                                            <td>
+                                                <span t-esc="line.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-if="line.item_type == 'asset_return'">Asset Return</span>
+                                                <span t-elif="line.item_type == 'document'">Document</span>
+                                                <span t-else="">Approval</span>
+                                            </td>
+                                            <td>
+                                                <span t-esc="line.department_id.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-esc="line.user_id.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-if="line.state == 'approved'">Approved</span>
+                                                <span t-elif="line.state == 'rejected'">Rejected</span>
+                                                <span t-else="">Pending</span>
+                                            </td>
+                                            <td t-if="has_approved_by">
+                                                <span t-esc="line.approved_by.name"/>
+                                            </td>
+                                            <td t-if="has_rejection_reason">
+                                                <span t-esc="line.rejection_reason"/>
+                                            </td>
+                                            <td t-if="has_notes">
+                                                <span t-esc="line.notes"/>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

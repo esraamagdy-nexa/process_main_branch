@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Tender Division Lines Wizard List View -->
+    <record id="view_tender_division_lines_wizard_list" model="ir.ui.view">
+        <field name="name">tender.division.lines.wizard.list</field>
+        <field name="model">tender.division.lines.wizard.line</field>
+        <field name="arch" type="xml">
+            <list string="Division Lines" default_group_by="division_name">
+                <field name="division_name"/>
+                <field name="code"/>
+                <field name="item_name"/>
+                <field name="unit"/>
+                <field name="quantity" sum="Total"/>
+                <field name="cost" sum="Total"/>
+                <field name="unit_cost"/>
+                <field name="margin"/>
+                <field name="price" sum="Total"/>
+                <field name="total_amount" sum="Total"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Tender Division Lines Wizard Search View -->
+    <record id="view_tender_division_lines_wizard_search" model="ir.ui.view">
+        <field name="name">tender.division.lines.wizard.line.search</field>
+        <field name="model">tender.division.lines.wizard.line</field>
+        <field name="arch" type="xml">
+            <search string="Search Division Lines">
+                <field name="division_name"/>
+                <field name="code"/>
+                <field name="item_name"/>
+                <group expand="0" string="Group By">
+                    <filter string="Division" name="group_by_division_name" context="{'group_by': 'division_name'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- Tender Division Lines Wizard Pivot View -->
+    <record id="view_tender_division_lines_wizard_pivot" model="ir.ui.view">
+        <field name="name">tender.division.lines.wizard.pivot</field>
+        <field name="model">tender.division.lines.wizard.line</field>
+        <field name="arch" type="xml">
+            <pivot string="Division Lines Analysis">
+                <field name="division_name" type="row"/>
+                <field name="code" type="row"/>
+                <field name="quantity" type="measure"/>
+                <field name="cost" type="measure"/>
+                <field name="unit_cost" type="measure"/>
+                <field name="price" type="measure"/>
+                <field name="total_amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Tender Division Lines Wizard Form View -->
+    <record id="view_tender_division_lines_wizard_form" model="ir.ui.view">
+        <field name="name">tender.division.lines.wizard.form</field>
+        <field name="model">tender.division.lines.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Division Lines">
+                <sheet>
+                    <group>
+                        <field name="tender_id" readonly="1"/>
+                    </group>
+                    <field name="division_line_ids" nolabel="1">
+                        <list string="Division Lines" default_group_by="division_name">
+                            <field name="division_name"/>
+                            <field name="code"/>
+                            <field name="item_name"/>
+                            <field name="unit"/>
+                            <field name="quantity" sum="Total"/>
+                            <field name="cost" sum="Total"/>
+                            <field name="unit_cost"/>
+                            <field name="margin"/>
+                            <field name="price" sum="Total"/>
+                            <field name="total_amount" sum="Total"/>
+                        </list>
+                    </field>
+                </sheet>
+                <footer>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Tender Division Lines Wizard Action -->
+    <record id="action_tender_division_lines_wizard" model="ir.actions.act_window">
+        <field name="name">Division Lines</field>
+        <field name="res_model">tender.division.lines.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+</odoo>
+

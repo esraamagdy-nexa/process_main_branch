@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Stock Picking Form View -->
+        <record id="view_picking_form_project_integration" model="ir.ui.view">
+            <field name="name">stock.picking.form.project.integration</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+                <!-- Add project_id after partner_id if it exists -->
+                <xpath expr="//field[@name='partner_id']" position="after">
+                    <field name="project_id" string="Project"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Stock Picking Tree View -->
+        <record id="view_picking_tree_project_integration" model="ir.ui.view">
+            <field name="name">stock.picking.tree.project.integration</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.vpicktree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='origin']" position="after">
+                    <field name="project_id" string="Project Delivery" optional="hide"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Stock Picking Search View -->
+        <record id="view_picking_search_project_integration" model="ir.ui.view">
+            <field name="name">stock.picking.search.project.integration</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_internal_search"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='origin']" position="after">
+                    <field name="project_id" string="Project"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_administration_reports_wizard_form" model="ir.ui.view">
+        <field name="name">administration.reports.wizard.form</field>
+        <field name="model">administration.reports.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="employee_id"/>
+                    <field name="job_id"/>
+                    <field name="department_id"/>
+                    <field name="barcode"/>
+                    <field name="model_type"/>
+                </group>
+
+                <footer>
+                    <button string="Print" name="action_print_report" type="object" class="btn-primary"/>
+                    <button string="Cancel" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_administration_reports_wizard" model="ir.actions.act_window">
+        <field name="name">Administration Reports</field>
+        <field name="res_model">administration.reports.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_administration_reports" name="Administration Reports" parent="hr.menu_hr_root"
+              action="action_administration_reports_wizard" sequence="60"/>
+
+</odoo>

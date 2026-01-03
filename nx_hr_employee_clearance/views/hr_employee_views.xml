@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Extend HR Employee Form View -->
+    <record id="view_employee_form_clearance" model="ir.ui.view">
+        <field name="name">hr.employee.form.clearance</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_clearances" type="object" class="oe_stat_button" icon="fa-list-check">
+                    <field name="clearance_count" widget="statinfo" string="Clearances"/>
+                </button>
+            </div>
+
+            <xpath expr="//header" position="inside">
+                <button name="action_create_clearance" type="object" class="btn-secondary"
+                        string="Create Clearance Request"/>
+            </xpath>
+
+            <xpath expr="//page[@name='hr_settings']" position="after">
+                <page string="Clearance" name="clearance"
+                      invisible="not clearance_request_ids">
+                    <field name="clearance_request_ids" readonly="1">
+                        <list>
+                            <field name="name"/>
+                            <field name="plan_id"/>
+                            <field name="request_date"/>
+                            <field name="progress" widget="progressbar"/>
+                            <field name="state"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

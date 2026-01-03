@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <!-- Inherit the original activity dashboard tree view -->
+    <record id="mail_activity_view_tree_nx" model="ir.ui.view">
+        <field name="name">mail.activity.view.tree.nx</field>
+        <field name="model">mail.activity</field>
+        <field name="inherit_id" ref="activity_dashboard_mngmnt.mail_activity_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='activity_tag_ids']" position="after">
+                <field name="user_id" string="Assigned To"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Action for Own Activities - extends original mail activity action -->
+    <record id="nx_mail_activity_own_action" model="ir.actions.act_window">
+        <field name="name">Own Activities</field>
+        <field name="res_model">mail.activity</field>
+        <field name="view_mode">tree,form</field>
+        <field name="domain">[('user_id', '=', user.id)]</field>
+        <field name="context">{'search_default_my_activities': 1}</field>
+        <field name="view_id" ref="activity_dashboard_mngmnt.mail_activity_view_tree"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first activity!
+            </p>
+            <p>
+                Track and manage your personal activities efficiently.
+            </p>
+        </field>
+    </record>
+
+    <!-- Action for Team Activities - extends original mail activity action -->
+    <record id="nx_mail_activity_team_action" model="ir.actions.act_window">
+        <field name="name">Team Activities</field>
+        <field name="res_model">mail.activity</field>
+        <field name="view_mode">tree,form</field>
+        <field name="domain">['|', ('user_id', '=', user.id), ('user_id', 'in', user.employee_id.child_ids.user_id.ids)]</field>
+        <field name="context">{'search_default_team_activities': 1}</field>
+        <field name="view_id" ref="activity_dashboard_mngmnt.mail_activity_view_tree"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Manage your team's activities!
+            </p>
+            <p>
+                View and manage activities for your team members.
+            </p>
+        </field>
+    </record>
+
+    <!-- Action for All Activities - extends original mail activity action -->
+    <record id="nx_mail_activity_all_action" model="ir.actions.act_window">
+        <field name="name">All Activities</field>
+        <field name="res_model">mail.activity</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{'search_default_all_activities': 1}</field>
+        <field name="view_id" ref="activity_dashboard_mngmnt.mail_activity_view_tree"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Manage all activities!
+            </p>
+            <p>
+                View and manage all activities in the system.
+            </p>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Extend Employee Form -->
+    <record id="view_employee_form_inherit_documents" model="ir.ui.view">
+        <field name="name">hr.employee.form.inherit.documents</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <notebook position="inside">
+                <page string="Documents">
+                    <field name="document_line_ids">
+                        <list editable="bottom" decoration-danger="expiry_status == 'expired'" decoration-warning="expiry_status=='near'">
+                            <field name="document_id"/>
+                            <field name="expiry_date"/>
+                            <field name="document_file" widget="binary" filename="document_filename" string="Document" readonly="1" optional="show"/>
+                            <field name="document_filename" readonly="1" optional="hide"/>
+                            <field name="drive_url" readonly="1" widget="url" optional="show"/>
+                            <field name="document_document_id" string="Documents Record" optional="show"/>
+                            <button name="action_download_document" type="object" string="Download" icon="fa-download" 
+                                    invisible="not document_file" title="Download Document"/>
+                            <button name="%(employee_document_upload_action)d" type="action" string="Upload Document 📎" icon="fa-upload" 
+                                    invisible="not id" context="{'form_view_ref': 'nexa_employee_documents.employee_document_upload_form'}"
+                                    title="Save the line first to upload a document"/>
+                        </list>
+                    </field>
+                </page>
+            </notebook>
+        </field>
+    </record>
+</odoo>

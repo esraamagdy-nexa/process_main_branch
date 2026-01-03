@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="purchase_request_arabic_report_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" dir="rtl">
+                        <div class="text-center">
+                            <strong style="border-bottom:2px solid black;">
+                                <span style="margin-left:7px;">طلب الشراء</span>
+                                <span style="margin-right:7px;">Purchase Request</span>
+                            </strong>
+                        </div>
+                        <br/>
+                        <div class="row">
+                            <div class="col-6" style="margin-left:5px;">
+                                <div style="text-align:center; background-color:yellow">بيانات المورد</div>
+                                <table class="table" width="100%">
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">اسم المورد المقترح</td>
+                                        <td width="70%">
+                                            <span t-field="o.partner_id.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">رقم التواصل</td>
+                                        <td width="70%">
+                                            <span t-field="o.partner_id.phone"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">العنوان</td>
+                                        <td width="70%">
+                                            <div t-field="o.partner_id"
+                                                 t-options='{"widget": "contact", "fields": ["address"], "no_marker": True}'/>
+                                        </td>
+                                    </tr>
+                                    <!--                                    <tr>-->
+                                    <!--                                        <td width="30%" style="background-color:#C5C5C5"></td>-->
+                                    <!--                                        <td width="70%">-->
+                                    <!--                                        </td>-->
+                                    <!--                                    </tr>-->
+                                </table>
+                            </div>
+
+                            <div class="col-6" style="margin-right:5px;">
+                                <div style="text-align:center; background-color:yellow">بيانات المشروع</div>
+                                <table class="table" width="100%">
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">طلب رقم</td>
+                                        <td width="70%">
+                                            <span t-field="o.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">تاريخ الطلب</td>
+                                        <td width="70%">
+                                            <span t-field="o.date_start"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">اسم المشروع</td>
+                                        <td width="70%">
+                                            <span t-field="o.project_id.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="30%" style="background-color:#C5C5C5">رقم التواصل</td>
+                                        <td width="70%">
+                                            <span t-field="o.project_id.phone"/>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        <br/>
+
+                        <div class="col-5" style="text-align:right; background-color:yellow">
+                            <span>يرجى لكم بتزويد المواد المرسالة في طلب الشراء.</span>
+                        </div>
+                        <br/>
+
+                        <table class="table table-bordered">
+                            <thead>
+                                <tr class="table-header">
+                                    <th class="text-center">
+                                        <div>Code</div>
+                                        <div>كود</div>
+                                    </th>
+                                    <th class="text-center">
+                                        <div>Item</div>
+                                        <div>البند</div>
+                                    </th>
+                                    <th class="text-center">
+                                        <div>Unit</div>
+                                        <div>الوحدة</div>
+                                    </th>
+                                    <th class="text-center">
+                                        <div>Quantity</div>
+                                        <div>الكميه</div>
+                                    </th>
+                                    <!--                                    <th class="text-center">-->
+                                    <!--                                        <div>Unit Price</div>-->
+                                    <!--                                        <div>سعر الوحدة</div>-->
+                                    <!--                                    </th>-->
+                                    <th class="text-center">
+                                        <div>Required Date</div>
+                                        <div>التاريخ المطلوب</div>
+                                    </th>
+                                    <th class="text-center">
+                                        <div>(Est. Amount(KD</div>
+                                        <div>القيمه المقدرة(د.ك)</div>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-foreach="o.line_ids" t-as="line">
+                                    <tr>
+                                        <td class="text-center">
+                                            <span t-field="line.product_id.default_code"/>
+                                        </td>
+                                        <td class="text-center">
+                                            <span t-field="line.product_id.name"/>
+                                            <t t-if="line.name != line.product_id.name">
+                                                <br/>
+                                                <small t-field="line.name"/>
+                                            </t>
+                                        </td>
+                                        <td class="text-center">
+                                            <span t-field="line.product_uom_id.name"/>
+                                        </td>
+                                        <td class="text-center">
+                                            <span t-field="line.product_qty"/>
+                                        </td>
+                                        <!--                                        <td class="text-center">-->
+                                        <!--                                            <span t-field="line.price_unit"/>-->
+                                        <!--                                        </td>-->
+                                        <td class="text-center">
+                                            <span t-field="line.date_required"/>
+                                        </td>
+                                        <td class="text-center">
+                                            <span t-field="line.estimated_cost"
+                                                  t-options='{"widget": "monetary", "display_currency": line.currency_id}'/>
+                                        </td>
+                                    </tr>
+                                </t>
+                                <tr class="total-row">
+                                    <td colspan="5" class="text-center">Total Estimated Cost - إجمالي التكلفة المقدرة
+                                    </td>
+                                    <td class="text-center">
+                                        <strong>
+                                            <span t-field="o.estimated_cost"
+                                                  t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                        </strong>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div>
+                            <div>
+                                <strong style="background-color:yellow">الشروط الخاصة:</strong>
+                            </div>
+                            <p t-field="o.payment_term_id"/>
+                        </div>
+
+                        <br/>
+                        <br/>
+                        <br/>
+
+                        <div class="row">
+                            <div class="col-6 text-center">مسئول المشتريات</div>
+                            <div class="col-6 text-center">المدير التنفيذى</div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

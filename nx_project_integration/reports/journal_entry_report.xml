@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Journal Entry Report Template - Uses invoice template for journal entries -->
+        <template id="report_journal_entry_document_project_integration" inherit_id="account.report_invoice_document">
+            <!-- Update the t-if condition to include project_id for journal entries -->
+            <xpath expr="//div[@id='informations']" position="attributes">
+                <attribute name="t-if">o.invoice_date or (o.invoice_date_due and o.move_type == 'out_invoice' and o.state == 'posted') or o.delivery_date or o.invoice_origin or o.partner_id.ref or o.ref or o.invoice_incoterm_id or (o.project_id and o.move_type == 'entry')</attribute>
+            </xpath>
+            <!-- Add project field to informations section -->
+            <xpath expr="//div[@id='informations']" position="inside">
+                <div class="col" t-if="o.project_id and o.move_type == 'entry'" name="project_journal">
+                    <strong>Project</strong>
+                    <div t-out="o.project_id.sudo().name if o.project_id else ''"/>
+                </div>
+            </xpath>
+        </template>
+
+        <!-- Add project field to nexa_journal_entries_print template after reference -->
+        <template id="report_journal_entries_template_project" inherit_id="nexa_journal_entries_print.report_journal_entries_template">
+            <xpath expr="//strong[text()='Reference:']/parent::div" position="after">
+                <div class="col-4" t-if="o.project_id and o.move_type == 'entry'">
+                    <strong>Project:</strong>
+                    <span t-out="o.project_id.sudo().name if o.project_id else ''"/>
+                </div>
+            </xpath>
+        </template>
+
+        <!-- Fix for nexa_journal_entries_print template to handle comma-separated analytic distribution keys -->
+        <template id="report_journal_entries_template_fix" inherit_id="nexa_journal_entries_print.report_journal_entries_template">
+            <xpath expr="//span[@t-if='line.analytic_distribution']/div" position="replace">
+                <div t-foreach="line.analytic_distribution" t-as="distribution">
+                    <t t-set="account_ids" t-value="distribution.split(',')"/>
+                    <t t-foreach="account_ids" t-as="account_id">
+                        <t t-esc="line.env['account.analytic.account'].browse(int(account_id.strip()))[0].name"/>
+                        <t t-if="account_id != account_ids[-1]">, </t>
+                    </t>
+                    :
+                    <t t-esc="line.analytic_distribution.get(distribution)"/>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

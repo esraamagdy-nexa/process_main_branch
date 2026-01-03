@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Override Account Move Form View to add groups to reset to draft button -->
+    <record id="account_move_form_inherit_nexa_access_rights" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.nexa.access.rights</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <!-- Override button_draft for invoices and bills -->
+            <button name="button_draft" position="attributes">
+                <attribute name="invisible">not can_reset_invoice_to_draft or state == 'draft'</attribute>
+            </button>
+        </field>
+    </record>
+
+    <!-- Override Account Move Form View for Journal Entries -->
+    <record id="account_move_form_journal_inherit_nexa_access_rights" model="ir.ui.view">
+        <field name="name">account.move.form.journal.inherit.nexa.access.rights</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <!-- Override button_draft for journal entries -->
+            <button name="button_draft" position="attributes">
+                <attribute name="invisible">not can_reset_journal_to_draft or state == 'draft'</attribute>
+            </button>
+        </field>
+    </record>
+</odoo>

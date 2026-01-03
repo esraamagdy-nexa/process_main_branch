@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="vehicle_receipt_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h3 style="border: 2px double #000; display: inline-block; padding: 10px 30px;">إقرار وتعهد باستلام سيارة</h3>
+                        </div>
+
+                        <div style="border: 1px solid #000; padding: 15px; margin-bottom: 20px;">
+                            <div class="row" style="margin-bottom: 10px;">
+                                <div class="col-3" style="text-align: left;">
+                                </div>
+                                <div class="col-3" style="direction: rtl;">
+                                    <span>الجنسية : </span>
+                                    <t t-esc="o.employee_id.country_id.name"/>
+                                </div>
+                                <div class="col-3">
+                                </div>
+                                <div class="col-3" style="text-align: right; direction: rtl;">
+                                    <span>أقر أنا الموقع أدناه / </span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                            </div>
+                            <p style="text-align: right;">بأنني استلمت من شركة الشرق العربي للتجارة العامة والمقاولات </p>
+                            <p style="text-align: right;">بصفتي عاملاً لديها بوظيفة <t t-esc="o.job_id.name"/></p>
+                            <div class="row" style="margin-bottom: 10px; direction: rtl;">
+                                <div class="col-4" style="text-align: right;">
+                                    <span>قسم </span>
+                                    <t t-esc="o.department_id.name"/>
+                                </div>
+                                <div class="col-4" style="text-align: right;">
+                                    <span>سيارة رقم </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                </div>
+                                <div class="col-4" style="text-align: right;">
+                                </div>
+                            </div>
+                            <div class="row" style="direction: rtl;">
+                                <div class="col-4" style="text-align: right;">
+                                    <span>نوع </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                </div>
+                                <div class="col-4" style="text-align: right;">
+                                    <span>سنة الصنع </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                </div>
+                                <div class="col-4" style="text-align: right;">
+                                    <span>رقم العمل </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="line-height: 2; margin-bottom: 20px; text-align: right;">
+                            <p>وألتزم بالمحافظة عليها وعلى أجهزتها الأساسية والمضافة إليها كجهاز اللاسلكي وجهاز المراقبة وأية أجهزة أخرى قد تزود بها من قبل الشركة طالما هي في عهدتي وأتعهد بعدم استخدامها إلا لأغراض العمل .</p>
+
+                            <p>وأتحمل كافة المسئولية القانونية والمادية التي قد تترتب عن الأضرار التي تلحق بالسيارة سواء لسوء الاستعمال أو حوادث الطرق أو مخالفات مرورية .</p>
+
+                            <p>وأتعهد بإحضار تقرير شرطة عن أي حادثة مرورية قد تقع للسيارة خلال ثلاثة أيام من الحادثة .</p>
+
+                            <p>وفي حالة إخفاقي أتعهد بتحمل ودفع كامل قيمة الإصلاحات المطلوبة والناتجة عن الحادث.</p>
+
+                            <p>كما و أتعهد بعدم تركيب أي إضافات على السيارة مثل مسجلات أو أجهزة أو أعمال كهربائية من طرفي غير المقررة من الشركة ، وفي جميع الأحوال للشركة الحق بمطالبتي بتسديد قيمة أي خسارة أو أضرار مهما كانت الأسباب لها سواء بالدفع نقداً أو الخصم من مستحقاتي لديها.</p>
+                        </div>
+
+                        <div style="text-align: center; margin: 40px 0;">
+                            <p style="font-weight: bold;">وعليه أوقع ،،،</p>
+                        </div>
+                        <div class="row">
+                            <div style="margin-top: 40px; text-align: right; direction: rtl;" class="col-4">
+                                <div style="margin-bottom: 15px;">
+                                    <span>الاسم : </span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                                <div style="margin-bottom: 15px;">
+                                    <span>التاريخ : </span>
+                                    <span style="border-bottom: 1px solid #000; display: inline-block; width: 200px;"><t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/></span>
+                                </div>
+                                <div>
+                                    <span>التوقيع : </span>
+                                    <span style="border-bottom: 1px solid #000; display: inline-block; width: 200px;"></span>
+                                </div>
+                            </div>
+                            <div class="col-4" style="text-align: right;">
+                            </div>
+                            <div class="col-4" style="text-align: right;">
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>
+

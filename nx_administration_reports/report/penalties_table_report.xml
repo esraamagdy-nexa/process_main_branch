@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="penalties_table_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; font-size: 9px; direction: rtl;">
+                        <table style="width: 100%; border-collapse: collapse; border: 2px solid #000;">
+                            <thead>
+                                <tr>
+                                    <th rowspan="2" style="border: 2px solid #000; padding: 10px; text-align: center; width: 20%; vertical-align: middle;">
+                                        <strong style="font-size: 13px;">أنواع المخالفات</strong>
+                                    </th>
+                                    <th colspan="5" style="border: 2px solid #000; padding: 10px; text-align: center; vertical-align: middle;">
+                                        <strong style="font-size: 13px;">الجزاءات</strong>
+                                    </th>
+                                    <th rowspan="2" style="border: 2px solid #000; padding: 10px; text-align: center; width: 28%; vertical-align: middle;">
+                                        <strong style="font-size: 13px;">ملاحظات</strong>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th style="border: 2px solid #000; padding: 8px; text-align: center; width: 9%; vertical-align: middle;">
+                                        <strong>أول مرة</strong>
+                                    </th>
+                                    <th style="border: 2px solid #000; padding: 8px; text-align: center; width: 9%; vertical-align: middle;">
+                                        <strong>ثاني مرة</strong>
+                                    </th>
+                                    <th style="border: 2px solid #000; padding: 8px; text-align: center; width: 9%; vertical-align: middle;">
+                                        <strong>ثالث مرة</strong>
+                                    </th>
+                                    <th style="border: 2px solid #000; padding: 8px; text-align: center; width: 9%; vertical-align: middle;">
+                                        <strong>رابع مرة</strong>
+                                    </th>
+                                    <th style="border: 2px solid #000; padding: 8px; text-align: center; width: 9%; vertical-align: middle;">
+                                        <strong>خامس مرة</strong>
+                                    </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td style="border-right: 2px solid #000; border-left: 2px solid #000; padding: 0;">
+                                        <div style="padding: 8px; text-align: right; line-height: 1.8;">
+                                            <strong>مخالفات تتعلق بمواعيد العمل :</strong><br/>
+                                            - التأخر بدون عذر عن مواعيد العمل .<br/>
+                                            - الغياب بدون عذر عن العمل .<br/>
+                                            - ترك العمل قبل الموعد بدون إذن .
+                                        </div>
+                                        <div style="padding: 8px; text-align: right; line-height: 1.8;">
+                                            <strong>مخالفات تتعلق بنظام العمل :</strong><br/>
+                                            - التسكع أو النوم أثناء العمل .<br/>
+                                            - الأكل أثناء العمل فى غير المكان<br/>
+                                            المخصص له .<br/>
+                                            - استقبال الزائرين بمكان العمل .<br/>
+                                            - رفض تنفيذ التعليمات والأوامر<br/>
+                                            الخاصة بالعمل .<br/>
+                                            - تعمد تخفيض الإنتاج .<br/>
+                                        </div>
+                                        <div style="padding: 8px; text-align: right; line-height: 1.8;">
+                                            <strong>مخالفات تتعلق بسلوك العامل :</strong><br/>
+                                            - مخالفة التعليمات الصحية والوقائية<br/>
+                                            في مكان العمل .<br/>
+                                            - التشاجر في مكان العمل .<br/>
+                                            - التعدي بالقول أو الضرب على أحد .<br/>
+                                            - التمارض أثناء العمل .
+                                        </div>
+                                    </td>
+
+                                    <td style="border-left: 2px solid #000;  padding: 0; text-align: center;">
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">إنذار كتابي<br/>خصم 10%<br/>خصم 10%</div>
+                                          <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم 25%<br/>خصم 25%<br/><br/>خصم 25%<br/>خصم يوم<br/><br/>خصم يوم</div>
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم يوم<br/><br/>خصم يوم<br/>خصم يوم<br/>خصم يوم</div>
+                                    </td>
+
+                                   <td style="border-left: 2px solid #000; padding: 0; text-align: center;">
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم 10%<br/>خصم 25%<br/>خصم 25%</div>
+                                          <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم نصف يوم<br/>خصم نصف يوم<br/><br/>خصم نصف يوم<br/>خصم يومين<br/><br/>خصم يومين</div>
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم يومين<br/><br/>خصم يومين<br/>خصم يومين<br/>خصم يومين</div>
+                                   </td>
+
+                                    <td style="border-left: 2px solid #000;  padding: 0; text-align: center;">
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم 25%<br/>خصم نصف يوم<br/>خصم نصف يوم</div>
+                                          <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم يوم<br/>خصم يوم<br/><br/>خصم يوم<br/>خصم ثلاثة أيام<br/><br/>خصم ثلاثة أيام</div>
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم ثلاثة أيام<br/><br/>خصم ثلاثة أيام<br/>خصم ثلاثة أيام<br/>خصم ثلاثة أيام</div>
+                                    </td>
+
+                                    <td style="border-left: 2px solid #000;  padding: 0; text-align: center;">
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم نصف يوم<br/>خصم يوم<br/>خصم يوم</div>
+                                          <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم يومين<br/>خصم يومين<br/><br/>خصم يومين<br/>خصم أربعة أيام<br/><br/>خصم أربعة أيام</div>
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم أربعة أيام<br/><br/>خصم أربعة أيام<br/>خصم أربعة أيام<br/>خصم أربعة أيام</div>
+                                    </td>
+
+                                    <td style="border-left: 2px solid #000;  padding: 0; text-align: center;">
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم يوم<br/>خصم يومين<br/>خصم يومين</div>
+                                          <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم أربعة أيام<br/>خصم أربعة أيام<br/><br/>خصم أربعة أيام<br/>خصم خمسة أيام<br/><br/>خصم خمسة أيام</div>
+                                        <br/>
+                                        <div style="padding: 8px; line-height: 1.8;">خصم خمسة أيام<br/><br/>خصم خمسة أيام<br/>خصم خمسة أيام<br/>خصم خمسة أيام</div>
+                                    </td>
+
+                                    <td style="border-left: 2px solid #000; padding: 0; vertical-align: top;">
+                                        <div style="padding: 8px; text-align: right;">
+                                            1 - إذا وقعت المخالفة بعد ثلاثة أشهر على<br/>
+                                            الأقل من تاريخ ارتكاب مخالفة سابقة اعتبرت<br/>
+                                            الأولى .
+                                        </div>
+                                        <div style="padding: 8px; text-align: right;">
+                                            2 - إذا تكررت نفس المخلفة لأكثر من خامس مرة<br/>
+                                            خلال ثلاثة أشهر جاز فصل العامل مع صرف ،<br/>
+                                            ما عدا الحالات 3 ، 4 ، 5 ، 6 <br/>
+                                            فيكني مضاعفة العقوبة أو إيقافه لمدة اقصاها<br/>
+                                            عشرة أيام .
+                                        </div>
+                                        <div style="padding: 8px; text-align: right;">
+                                            3 - يجوز إستبدال عقوبة الخصم بعقوبة الإيقاف
+                                        </div>
+                                        <div style="padding: 8px; text-align: right;">
+                                            44 - العقوبة المنصوص عليها لمخالقة الغياب بدون<br/>
+                                            إذن أو عذر مقبول لا تتعدد بعدد أيام الغياب<br/>
+                                            وتوقع تلك العقوبة بناء على حرمان العامل<br/>
+                                            من أجره عند أيام الغياب .
+                                        </div>
+                                        <div style="padding: 8px; text-align: right;">
+                                            5 - لا توقع العقوبة على العامل بعد 15<br/>
+                                            يوماً من تاريخ ثبوتها أو موعد دفع الأجور عامه .
+                                        </div>
+                                        <div style="padding: 8px; text-align: right;">
+                                            6 - العقوبات المنوه عنها في هذه اللائحة هي<br/>
+                                            الحد الأقصى ويجوز توقيع عقوبات أخف منها .
+                                        </div>
+                                        <div style="padding: 8px; text-align: right;">
+                                            7 - حصيلة الجزاءات المترتبة على تطبيق هذه<br/>
+                                            اللائحة توضع في صندوق خاص للصرف منها
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

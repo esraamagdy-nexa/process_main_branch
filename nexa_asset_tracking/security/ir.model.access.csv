@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nexa_asset_transfer_user,nexa.asset.transfer.user,model_nexa_asset_transfer,group_asset_tracking_user,1,1,1,0
+access_nexa_asset_transfer_manager,nexa.asset.transfer.manager,model_nexa_asset_transfer,group_asset_tracking_manager,1,1,1,1
+access_nexa_asset_transfer_wizard_user,nexa.asset.transfer.wizard.user,model_nexa_asset_transfer_wizard,group_asset_tracking_user,1,1,1,0
+access_nexa_asset_label_wizard_user,nexa.asset.label.wizard.user,model_nexa_asset_label_wizard,group_asset_tracking_user,1,1,1,0
+access_hr_employee_asset_user,hr.employee.asset.user,hr.model_hr_employee,group_asset_tracking_user,1,0,0,0
+access_hr_department_asset_user,hr.department.asset.user,hr.model_hr_department,group_asset_tracking_user,1,0,0,0

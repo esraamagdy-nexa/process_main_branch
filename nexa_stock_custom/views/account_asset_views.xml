@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="account_asset_spare_parts_view_form_inherit" model="ir.ui.view">
+        <field name="name">account.asset.spare.parts.form.inherit</field>
+        <field name="model">account.asset</field>
+        <field name="inherit_id" ref="account_asset.view_account_asset_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">    
+                <button class="oe_stat_button" name="action_open_stock_picking" invisible="not count_stock_picking" type="object" icon="fa-truck">
+                    <field string="Internal Transfers" name="count_stock_picking" widget="statinfo"/>
+                </button>
+            </div>
+        </field>
+    </record>
+
+</odoo>

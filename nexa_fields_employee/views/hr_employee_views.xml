@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Employee Form View -->
+        <record id="view_employee_form_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit.nexa</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <!-- Move Employee Name English to be first under Employee name -->
+                <xpath expr="//field[@name='work_email']" position="before">
+                    <field name="name_english" placeholder="Enter employee name in English"/>
+                </xpath>
+                
+                <!-- Move projects and analytic account to employee info section under coach_id -->
+                <xpath expr="//field[@name='coach_id']" position="after">
+                    <field name="project_id"/>
+                    <field name="analytic_account_id" readonly="1" placeholder="Auto-populated from selected projects"/>
+                </xpath>
+                
+                <!-- Add Employee Sponsor to personal_information page above visa_no -->
+                <xpath expr="//field[@name='visa_no']" position="before">
+                    <field name="selected_sponsor_id" placeholder="Select an employee sponsor"/>
+                </xpath>
+                
+                <!-- Add Profession - Work Permit to personal_information page above visa_no -->
+                <xpath expr="//field[@name='job_id']" position="after">
+                    <field name="selected_profession_id" placeholder="Select a profession"/>
+                </xpath>
+                
+                <!-- Add Passport Expiration Date after passport_id field -->
+                <xpath expr="//field[@name='passport_id']" position="after">
+                    <field name="passport_expiration_date" widget="date"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Employee Tree View -->
+        <record id="view_employee_tree_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.employee.tree.inherit.nexa</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="name_english" optional="hide"/>
+                    <field name="analytic_account_id" optional="hide"/>
+                    <field name="selected_sponsor_id" optional="hide"/>
+                    <field name="selected_profession_id" optional="hide"/>
+                    <field name="passport_expiration_date" optional="hide"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Employee Search View -->
+        <record id="view_employee_search_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.employee.search.inherit.nexa</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_filter"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="name_english"/>
+                    <field name="project_id"/>
+                    <field name="analytic_account_id"/>
+                    <field name="selected_sponsor_id"/>
+                    <field name="selected_profession_id"/>
+                    <field name="passport_expiration_date"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

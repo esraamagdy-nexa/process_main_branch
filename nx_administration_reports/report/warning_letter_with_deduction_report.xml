@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="warning_letter_with_deduction_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; direction: rtl; text-align: right;">
+
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h3 style="border: 2px solid #000; display: inline-block; padding: 5px 20px;">كتاب إنذار مع
+                                الخصم
+                            </h3>
+                        </div>
+
+                        <div style="margin-bottom: 20px;">
+                            <div style="text-align: right;">
+                                <span>التاريخ :</span>
+                                <span>
+                                    <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                                </span>
+                            </div>
+                            <div style="text-align: right;">
+                                <strong>السيد/</strong>
+                                <span style="padding: 0 5px;">
+                                    <t t-esc="o.employee_id.name"/>
+                                </span>
+                                <span style="padding-right: 70px;">المحترم</span>
+                            </div>
+                        </div>
+
+                        <div style="text-align: right; margin-bottom: 20px;">
+                            <span>... تحية طيبة وبعد</span>
+                        </div>
+
+                        <div style="margin-bottom: 20px;">
+                            <div class="row"
+                                 style="border-bottom: 2px solid #000; padding-bottom: 10px; margin-bottom: 20px;">
+                                <div class="col-2"></div>
+                                <div class="col-4">نظراً لثبوت ارتكابك الأعمال التالية :</div>
+                                <div class="col-3">عدد المرات</div>
+                                <div class="col-3">الجزاء</div>
+                            </div>
+
+                            <div>
+                                <p>(١)</p>
+                                <p>(٢)</p>
+                                <p>(٣)</p>
+                                <p>(٤)</p>
+                                <p>(٥)</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 20px;">
+                            <p>وبما أننا لفتنا نظرك إلى ذلك من قبل، فقد تقرر مجازاتك بعقوبة الإنذار مع الخصم .</p>
+                            <p>آملين عدم تكرار ذلك ،،،</p>
+                        </div>
+
+                        <div style="margin-bottom: 20px;">
+                            <div>
+                                <span>إجمالي الخصم :</span>
+                                <span style="margin-right: 90px;">دينار كويتي</span>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-top: 60px;">
+                            <div class="col-3" style="text-align: center;">
+                                <span>توقيع الموظف</span>
+                            </div>
+                            <div class="col-3" style="text-align: center;">
+                                <span>مدير الفرع</span>
+                            </div>
+                            <div class="col-3" style="text-align: center;">
+                                <span>مدير الشئون الإدارية</span>
+                            </div>
+                            <div class="col-3" style="text-align: center;">
+                                <span>المدير العام</span>
+                            </div>
+                        </div>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <p>
+                            نسخة إلى :
+                            <br/>
+                            ملف العامل بالشئون الإدارية
+                            <br/>
+                            الشئون المالية
+                            <br/>
+                            الملف
+                        </p>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

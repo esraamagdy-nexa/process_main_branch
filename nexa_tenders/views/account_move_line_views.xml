@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Invoice Lines in Invoice Form View Extension -->
+    <record id="view_account_move_invoice_line_tender_quantities" model="ir.ui.view">
+        <field name="name">account.move.invoice.line.tender.quantities</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <!-- Replace quantity field in list view - show 3 fields for tender invoices -->
+            <xpath expr="//field[@name='invoice_line_ids']//list//field[@name='quantity']" position="replace">
+                <!-- Show normal quantity for non-tender invoices -->
+                <field name="quantity" string="Quantity" column_invisible="parent.is_tender_invoice"/>
+                <!-- Show 3 fields for tender invoices -->
+                <field name="previous_quantity" string="Previous Qty" readonly="1" column_invisible="not parent.is_tender_invoice"/>
+                <field name="quantity" string="Current Qty" column_invisible="not parent.is_tender_invoice"/>
+                <field name="remaining_quantity" string="Remaining Qty" readonly="1" column_invisible="not parent.is_tender_invoice"/>
+            </xpath>
+            <!-- Replace quantity field in form view of invoice lines -->
+            <xpath expr="//field[@name='invoice_line_ids']//form//field[@name='quantity']" position="replace">
+                <field name="quantity" invisible="is_tender_invoice"/>
+                <group invisible="not is_tender_invoice" col="3">
+                    <field name="previous_quantity" string="Previous Quantity" readonly="1"/>
+                    <field name="quantity" string="Current Quantity"/>
+                    <field name="remaining_quantity" string="Remaining Quantity" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
+

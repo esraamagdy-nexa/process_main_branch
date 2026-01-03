@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="end_of_service_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; text-align: right;">
+
+                        <div style="padding: 10px; margin-bottom: 10px; text-align:right;">
+                            <span>التاريخ : </span>
+                            <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-4" style="text-align: right;">
+                            </div>
+                            <div class="col-4" style="text-align: right;">
+                            </div>
+                            <div style="margin-top: 40px; text-align: right; direction: rtl;" class="col-4">
+                                <div style="margin-bottom: 15px;">
+                                    <span style="text-align: right;">السيد / </span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                                <div style="margin-bottom: 15px;">
+                                    <span style="text-align: right;">رقم الموظف : </span>
+                                    <t t-esc="o.barcode"/>
+                                </div>
+                                <div style="margin-bottom: 15px;">
+                                    <span style="text-align: right;">الوظيفة : </span>
+                                    <t t-esc="o.job_id.name"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h3 style="display: inline-block; border-bottom: 1px solid #000; padding-bottom: 5px;">الموضوع : إنهاء خدمة</h3>
+                        </div>
+
+                        <div style="line-height: 2; margin-bottom: 30px;">
+                            <p>إنـــه لمـــن دواعي أســـفنا إبلاغـــك بقـــرار الشــركة بإنهـــاء خـــدماتك لـــدى شركة نظـــم الإنشـــاءات الهندسية إعتباراً من تاريخ</p>
+                            <p direction="rtl">
+                                <span> .</span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 50px;"></span>
+                            </p>
+
+                            <p>
+                                <span> .</span>
+                                <span>وسيتم إعتبار الفترة من </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                <span> وحتى </span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                                <span> بمثابة فترة الإنذار القانونية</span>
+                            </p>
+
+                            <p>يـــرجى العمـــل علـــى تسليم الأوراق والبيانـــات والمسـتندات والبيانـــات المالية والعهـــد مهمـــا كان نوعهـــا أو طبيعتهـــا والـــتي وصلـــت الى حيازتـــك أثناء فـــترة عملـك لـــدى الشـــركة للمـــوظفين المعنيين</p>
+                            <p>
+                                <span> .</span>
+                                <span style="border-bottom: 1px solid #000; padding: 0 50px;"></span>
+                                <span>في موعد أقصاه </span>
+                            </p>
+
+                            <p>
+                                <span> .</span>
+                                <span>إن إدارة الشـــركة تشـــكر لـــك جهـــودك المبذولة خـــلال فـــترة عملك معنا ، ونتمنى لـــك كل النجـــاح في مساعيك المستقبلية</span>
+                            </p>
+                        </div>
+
+                        <div style="margin-top: 50px; text-align: left;">
+                            <p style="font-weight: bold;">زاهر سمير زاهر</p>
+                            <p>المدير التنفيذي</p>
+                        </div>
+
+                        <div style="margin-top: 80px; text-align: right;">
+                            <p style="display: inline-block; border-bottom: 1px solid #000; font-weight: bold;">التوقيع بالاستلام</p>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>
+

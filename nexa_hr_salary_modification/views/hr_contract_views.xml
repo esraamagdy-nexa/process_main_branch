@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Extend HR Contract Form View -->
+    <record id="view_hr_contract_form_inherit_salary_modification" model="ir.ui.view">
+        <field name="name">hr.contract.form.inherit.salary.modification</field>
+        <field name="model">hr.contract</field>
+        <field name="inherit_id" ref="hr_contract.hr_contract_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_salary_modifications" type="object" 
+                        class="oe_stat_button" icon="fa-money">
+                    <field name="salary_modification_count" widget="statinfo" string="Salary Modifications"/>
+                </button>
+            </xpath>
+              <xpath expr="//page[@name='information']" position="attributes">
+                <attribute name="groups">nexa_hr_salary_modification.group_salary_information</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

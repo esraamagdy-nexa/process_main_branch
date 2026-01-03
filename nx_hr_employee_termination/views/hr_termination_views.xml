@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- HR Termination Tree View -->
+    <record id="view_hr_termination_tree" model="ir.ui.view">
+        <field name="name">hr.termination.tree</field>
+        <field name="model">hr.termination</field>
+        <field name="arch" type="xml">
+            <list string="Termination &amp; EOS Request" duplicate="false">
+                <field name="name"/>
+                <field name="employee_id"/>
+                <field name="department_id" optional="show"/>
+                <field name="company_id" optional="hide"/>
+                <field name="termination_type_id" optional="show"/>
+                <field name="termination_reason_id" optional="hide"/>
+                <field name="request_date"/>
+                <field name="last_working_date"/>
+                <field name="service_years_display" optional="hide"/>
+                <field name="eos_amount" widget="monetary" optional="show"/>
+                <field name="compensatory_bonus" widget="monetary" optional="hide"/>
+                <field name="total_settlement" widget="monetary"/>
+                <field name="state" widget="badge"
+                       decoration-info="state=='draft'"
+                       decoration-warning="state=='confirm'"
+                       decoration-success="state=='done'"
+                       decoration-muted="state=='cancel'"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- HR Termination Form View -->
+    <record id="view_hr_termination_form" model="ir.ui.view">
+        <field name="name">hr.termination.form</field>
+        <field name="model">hr.termination</field>
+        <field name="arch" type="xml">
+            <form string="Termination &amp; EOS Request" duplicate="false">
+
+                <header>
+                    <button name="action_confirm" string="Confirm" type="object"
+                            class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_complete_termination" string="Complete" type="object"
+                            class="btn-primary" invisible="state != 'confirm' or journal_entry_count == 0"
+                            groups="hr.group_hr_manager"/>
+                    <button name="action_cancel_termination" string="Cancel" type="object" class="btn-secondary"
+                            invisible="state in ['done', 'cancel']"/>
+                    <button name="action_reset_to_draft" string="Reset to Draft" type="object" class="btn-secondary"
+                            invisible="state != 'cancel'"
+                            groups="hr.group_hr_manager"/>
+                    <button name="action_create_journal_entry" string="Create Journal Entry" type="object"
+                            class="btn-primary" invisible="state != 'confirm' or journal_entry_count > 0"
+                            groups="account.group_account_user"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,confirm,done"/>
+                </header>
+
+
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_clearance" type="object"
+                                class="oe_stat_button" icon="fa-check-square"
+                                invisible="not clearance_request_id">
+                            <div class="o_stat_info">
+                                <span class="o_stat_text">Clearance</span>
+                            </div>
+                        </button>
+                        <button name="action_view_journal_entries" type="object"
+                                class="oe_stat_button" icon="fa-book"
+                                invisible="journal_entry_count == 0">
+                            <field name="journal_entry_count" widget="statinfo" string="Journal Entries"/>
+                        </button>
+                    </div>
+
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Employee Information">
+                            <field name="employee_id" readonly="state != 'draft'"/>
+                            <field name="department_id"/>
+                            <field name="job_id"/>
+                            <field name="contract_id"/>
+                        </group>
+                        <group string="Termination Details">
+                            <field name="request_date" invisible="1"/>
+                            <field name="last_working_date" readonly="state != 'draft'"/>
+                            <field name="termination_type_id" readonly="state != 'draft'"/>
+                            <field name="termination_reason_id" readonly="state != 'draft'"/>
+                            <field name="company_id"/>
+                        </group>
+                        <field name="rule_set_id" readonly="state != 'draft'" required="1"/>
+                    </group>
+
+                    <group string="Service Period">
+                        <group>
+                            <field name="contract_start_date" readonly="1"/>
+                            <field name="service_years_display" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="service_years" readonly="1"/>
+                        </group>
+                    </group>
+
+                    <group string="Salary Breakdown">
+                        <group string="Allowances">
+                            <field name="allowance_line_ids" nolabel="1" readonly="1">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="amount" widget="monetary"/>
+                                </list>
+                            </field>
+                        </group>
+                        <group string="Base &amp; Total Monthly Wage">
+                            <field name="base_wage" widget="monetary" readonly="1"/>
+                            <field name="basic_salary" widget="monetary" readonly="1" class="fw-bold"
+                                   string="Total Monthly Wage"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Settlement Calculation" name="settlement">
+                            <group string="End of Service">
+                                <group>
+                                    <label for="eos_base_amount" string="Base Benefit Amount"/>
+                                    <div>
+                                        <field name="eos_base_amount" widget="monetary" readonly="1" class="oe_inline"/>
+                                    </div>
+                                    <field name="eos_percentage" readonly="1"/>
+                                    <field name="eos_amount" widget="monetary" readonly="1" class="fw-bold"/>
+                                    <field name="compensatory_bonus" widget="monetary" readonly="1" class="fw-bold"
+                                           invisible="compensatory_bonus == 0"/>
+                                </group>
+                                <group>
+                                    <field name="last_month_salary" widget="monetary" readonly="1"
+                                           invisible="last_month_salary == 0"/>
+                                    <label for="unused_leave_amount" string="Unused Leave Payment"/>
+                                    <div>
+                                        <field name="unused_leave_amount" widget="monetary" readonly="1"
+                                               class="oe_inline" invisible="unused_leave_amount == 0"/>
+                                        <span class="text-muted" invisible="unused_leave_amount == 0">
+                                            (<field name="unused_leave_days" readonly="1" class="oe_inline"/>days)
+                                        </span>
+                                    </div>
+                                </group>
+                            </group>
+
+                            <group string="Additional Amounts">
+                                <group>
+                                    <field name="other_allowances" widget="monetary" readonly="state == 'done'"/>
+                                </group>
+                                <group>
+                                    <field name="other_deductions" widget="monetary" readonly="state == 'done'"/>
+                                </group>
+                            </group>
+                            <group>
+                                <group>
+                                    <field name="total_settlement" widget="monetary"
+                                           readonly="1" class="oe_subtotal_footer_separator fw-bold"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Accounting" name="accounting" groups="account.group_account_user">
+                            <group>
+                                <group string="Employee Payable Account">
+                                    <field name="employee_payable_account"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="notes" placeholder="Add termination notes and details..."/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- HR Termination Search View -->
+    <record id="view_hr_termination_search" model="ir.ui.view">
+        <field name="name">hr.termination.search</field>
+        <field name="model">hr.termination</field>
+        <field name="arch" type="xml">
+            <search string="Search Termination &amp; EOS Request">
+                <field name="name"/>
+                <field name="employee_id"
+                       filter_domain="['|', '|', '|',('employee_id.work_email', 'ilike', self), ('employee_id.name', 'ilike', self), ('employee_id.barcode', 'ilike', self), ('employee_id.name_english', 'ilike', self)]"/>
+                <field name="department_id"/>
+                <field name="termination_reason_id"/>
+                <separator/>
+
+                <filter string="Draft" name="draft" domain="[('state', '=', 'draft')]"/>
+                <filter string="Confirmed" name="confirmed" domain="[('state', '=', 'confirm')]"/>
+                <filter string="Completed" name="done" domain="[('state', '=', 'done')]"/>
+                <separator/>
+
+
+                <group expand="0" string="Group By">
+                    <filter string="Termination Type" name="group_type"
+                            context="{'group_by': 'termination_type_id'}"/>
+                    <filter string="Employee" name="group_employee"
+                            context="{'group_by': 'employee_id'}"/>
+                    <filter string="Department" name="group_department"
+                            context="{'group_by': 'department_id'}"/>
+                    <filter string="Reason" name="group_reason"
+                            context="{'group_by': 'termination_reason_id'}"/>
+                    <filter string="Status" name="group_state"
+                            context="{'group_by': 'state'}"/>
+                    <filter string="Request Date" name="group_date"
+                            context="{'group_by': 'request_date'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- HR Termination Action -->
+    <record id="action_hr_termination" model="ir.actions.act_window">
+        <field name="name">Termination &amp; EOS Request</field>
+        <field name="res_model">hr.termination</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_hr_termination_search"/>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new termination
+            </p>
+        </field>
+    </record>
+
+    <!-- HR Termination Main Menu -->
+    <menuitem id="menu_hr_termination_root" name="Employee Termination &amp; EOS" parent="hr.menu_hr_root"
+              sequence="56"/>
+    <!-- HR Termination Menu -->
+    <menuitem id="menu_hr_termination" name="Termination &amp; EOS Request" parent="menu_hr_termination_root"
+              action="action_hr_termination" sequence="3"/>
+
+</odoo>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- HR Leave Return List View -->
+    <record id="view_hr_leave_return_tree" model="ir.ui.view">
+        <field name="name">hr.leave.return.tree</field>
+        <field name="model">hr.leave.return</field>
+        <field name="arch" type="xml">
+            <list string="Leave Returns" create="false">
+                <field name="name"/>
+                <field name="employee_id"/>
+                <field name="leave_type_id"/>
+                <field name="planned_return_date"/>
+                <field name="actual_return_date"/>
+                <field name="early_return_days"/>
+                <!--                <field name="late_return_days"/>-->
+                <field name="state" widget="badge"
+                       decoration-info="state=='draft'"
+                       decoration-warning="state=='hr_approval'"
+                       decoration-success="state=='approved'"
+                       decoration-danger="state=='refused'"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- HR Leave Return Form View -->
+    <record id="view_hr_leave_return_form" model="ir.ui.view">
+        <field name="name">hr.leave.return.form</field>
+        <field name="model">hr.leave.return</field>
+        <field name="arch" type="xml">
+            <form string="Leave Return" create="false">
+                <header>
+                    <button name="action_submit" string="Submit" type="object" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_hr_approve" string="HR Approve" type="object" class="btn-primary"
+                            invisible="state in ('draft', 'manager_approve','approved', 'refused')"
+                            groups="hr.group_hr_user"/>
+                    <button name="action_manager_approve" string="Manager Approve" type="object" class="btn-primary"
+                            invisible="state in ('draft', 'hr_approval','approved', 'refused')"
+                            groups="hr.group_hr_manager"/>
+                    <button name="action_refuse" string="Refuse" type="object" class="btn-secondary"
+                            invisible="state in ('approved', 'refused')"/>
+                    <button name="action_reset_to_draft" string="Reset to Draft" type="object" class="btn-secondary"
+                            invisible="state in ('approved', 'draft')"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,hr_approval,manager_approve,approved"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_time_off" string="Time Off" type="object" class="oe_stat_button"
+                                icon="fa-calendar"
+                                invisible="not leave_id">
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="employee_id" readonly="state != 'draft'"/>
+                            <field name="leave_id" invisible="1"/>
+                            <field name="leave_type_id" readonly="1"/>
+                            <field name="leave_duration" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="planned_return_date" readonly="1"/>
+                            <field name="actual_return_date" readonly="state != 'draft'"/>
+                            <field name="company_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <group string="Return Info">
+                        <group>
+                            <field name="early_return_days" readonly="1" invisible="early_return_days == 0"/>
+                        </group>
+                        <!--                        <group>-->
+                        <!--                            <field name="late_return_days" readonly="1" invisible="late_return_days == 0"/>-->
+                        <!--                        </group>-->
+                    </group>
+                    <group string="Notes">
+                        <field name="notes" nolabel="1" placeholder="Add any notes or comments..."
+                               readonly="state == 'approved'"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- HR Leave Return Search View -->
+    <record id="view_hr_leave_return_search" model="ir.ui.view">
+        <field name="name">hr.leave.return.search</field>
+        <field name="model">hr.leave.return</field>
+        <field name="arch" type="xml">
+            <search string="Leave Returns">
+                <field name="name" string="Reference"/>
+                <field name="employee_id" string="Employee"
+                       filter_domain="['|', '|', '|',('employee_id.work_email', 'ilike', self), ('employee_id.name', 'ilike', self), ('employee_id.barcode', 'ilike', self), ('employee_id.name_english', 'ilike', self)]"/>
+                <field name="leave_type_id" string="Leave Type"/>
+
+                <group expand="0" string="Group By">
+                    <filter string="Employee" name="group_employee"
+                            context="{'group_by': 'employee_id'}"/>
+                    <filter string="Leave Type" name="group_leave_type"
+                            context="{'group_by': 'leave_type_id'}"/>
+                    <filter string="Status" name="group_state"
+                            context="{'group_by': 'state'}"/>
+                    <filter string="Actual Return Date" name="group_actual_return_date"
+                            context="{'group_by': 'actual_return_date'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- HR Leave Return Action -->
+    <record id="action_leave_return" model="ir.actions.act_window">
+        <field name="name">Leave Returns</field>
+        <field name="res_model">hr.leave.return</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new leave return record
+            </p>
+        </field>
+    </record>
+
+    <!-- HR Leave Return Menu -->
+    <menuitem id="menu_leave_return" name="Leave Returns" parent="hr_holidays.menu_hr_holidays_management"
+              action="action_leave_return" sequence="10"/>
+
+</odoo>

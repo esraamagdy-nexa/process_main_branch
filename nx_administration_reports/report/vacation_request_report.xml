@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="vacation_request_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; direction: rtl; text-align: right;">
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h4>إدارة شئون الموظفين</h4>
+                            <h3>
+                                ( طلب إجازة )
+                            </h3>
+                        </div>
+
+                        <div style="text-align: right;">
+                            <span>التاريخ :</span>
+                            <span>
+                                <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                            </span>
+                        </div>
+
+                        <div>
+                            <span>السيد / مدير عام الشركة</span>
+                            <span style="padding-right: 50px;">المحترم</span>
+                        </div>
+
+                        <div>
+                            <p>تحية طيبة وبعد</p>
+                        </div>
+
+                        <div>
+                            <p>
+                                <span>أرجو التفضل بالموافقة على منحى إجازة مدتها (</span>
+                                <span style="padding: 0 20px;"></span>
+                                <span>) يوم وحسب الآتى :</span>
+                            </p>
+
+                            <div class="row">
+                                <span>(</span>
+                                <span style="padding: 0 20px;"></span>
+                                <span>)</span>
+                                <span>يوم إجازتي السنوية المستحقة اعتباراً من</span>
+                                <span style="padding: 0 50px;"></span>
+                                <span>حتى</span>
+                                <span style="padding: 0 50px;"></span>
+                            </div>
+
+                            <div class="row">
+                                <span>(</span>
+                                <span style="padding: 0 20px;"></span>
+                                <span>)</span>
+                                <span>يوم بدون راتب اعتبارا من</span>
+                                <span style="padding: 0 50px;"></span>
+                                <span>حتى</span>
+                                <span style="padding: 0 50px;"></span>
+                            </div>
+
+                            <div style="margin: 10px 0;">
+                                وأتعهد بالتزامي التام بمدة الإجازة التى توافق على منحها لى إدارة الشركة وعدم التأخير ،
+                                وإدارة الشركة كل
+                                الحق بتطبيق الإجراءات التى تراها مناسبة طبقاً لقانون العمل الكويتى فى عدم التزامى بموعد
+                                الإجازة المصرح لى .
+                            </div>
+                        </div>
+
+                        <div style="margin: 10px 0;">
+                            <div style="margin: 10px 0;">
+                                <span>اسم الموظف :</span>
+                                <t t-esc="o.employee_id.name"/>
+                            </div>
+                            <div style="margin: 10px 0;">
+                                <span>الوظيفة :</span>
+                                <t t-esc="o.job_id.name"/>
+                            </div>
+                            <div style="margin: 10px 0;">
+                                <span>القسم :</span>
+                                <t t-esc="o.department_id.name"/>
+                            </div>
+                            <div style="margin: 10px 0;">
+                                <span>العنوان ورقم الهاتف أثناء الإجازة :</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style="text-decoration: underline; font-weight: bold;">ملاحظات مسئول القسم :</div>
+
+                            <div>
+                                <span>• أوافق على منح الموظف إجازة مدة السنوية المستحقة ، بالاضافة الى (</span>
+                                <span style="padding: 0 20px;"></span>
+                                <span>) إجازة بدون مرتب .</span>
+                            </div>
+
+                            <div>
+                                <span>• لا أوافق على منح الموظف الإجازة المطلوبة بالوقت الحاضر وذلك بسبب :</span>
+                            </div>
+
+                            <div style="border-bottom: 1px solid #000; margin: 20px 0; height: 30px;"></div>
+
+                            <div class="row" style="margin: 20px 0;">
+                                <div class="col-6" style="text-align: right;">
+                                    <span>مسئول القسم</span>
+                                </div>
+                                <div class="col-6" style="text-align: left;">
+                                    <span>المدير</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="row">
+                                <div class="col-3" style="font-weight: bold;">ملاحظات قسم الحسابية :</div>
+                                <div class="col-9" style="text-align: right;">
+                                    <span>المذكور مقدمين للشركة مبلغ وقدرة (</span>
+                                    <span style="padding: 0 30px;"></span>
+                                    <span>) د.ك</span>
+                                </div>
+                            </div>
+                            <div class="row" style="text-align: left;">
+                                <div class="col-6" style="text-align: right;">
+                                </div>
+                                <div class="col-6" style="text-align: left;">
+                                    <span>مدير المحاسبة</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div>
+                            <p style="font-weight: bold; margin-bottom: 10px;">ملاحظات قسم شئون الموظفين :</p>
+
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>تاريخ التعيين :</span>
+                                    <t t-esc="o.employee_id.contract_id.date_end"/>
+                                </div>
+                                <div class="col-6">
+                                    <span>الراتب الشهرى : (</span>
+                                    <t t-esc="'%.2f' % o.employee_id.contract_id.wage"/>
+                                    <span>)</span>
+                                    <span>د.ك</span>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>تاريخ آخر إجازة :</span>
+                                </div>
+                                <div class="col-6">
+                                    <span>مطابقة الإجازة مع جدول الإجازات :</span>
+                                </div>
+                            </div>
+
+                            <div style="margin: 10px 0;">موقف من الإجازة السنويه :</div>
+                        </div>
+
+                        <div style="text-align: center; ">
+                            <div style="font-weight: bold;">مدير شئون الموظفين</div>
+                            <div style="font-weight: bold;">الموافقة النهائية</div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

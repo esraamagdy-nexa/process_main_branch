@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="business_trip_form_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div style="text-align: center; margin: 30px 0;">
+                            <h3>نموذج مهمة رسمية خارج البلاد</h3>
+                            <h4>Business Trip Form</h4>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 3px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Date :
+                                        <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                    </span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>التاريخ :</span>
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>From Dept./ Dev.:</span>
+                                    <t t-esc="o.department_id.name"/>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <t t-esc="o.department_id.name"/>
+                                    <span>: من إدارة / قسم</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>To : Personnel Manager</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>إلى السيد / مدير قسم شئون الموظفين</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>It is decided to grant Mr.:</span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>تقرر إيفاد السيد /</span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>on a business trip to :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: في مهمة رسمية إلى</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>For the period</span>
+                                    <span>from :</span>
+                                    <span style="padding: 0 70px;">Till :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>في الفترة</span>
+                                    <span>من</span>
+                                    <span style="padding: 0 70px;">إلى</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Kindly take the following procedures</strong>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <strong>يرجى اتخاذ الإجراءات التالية</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>• Acquire the entry visa to the country</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>الحصول على تاشيرة لدخول البلد •</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>• Book round trip frist / business / economy class ticket</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>حجز تذكرة سفر درجة أولى / رجال / اعمال سياحية •</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Head of Department :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: رئيس القسم</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>○ Full Allowance ○ Half Allowance</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>بدل كامل ○ نصف بدل ○</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Remarks :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: ملاحظات</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>General Manager :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: المدير العام</span>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>For the use of Personnel Dept</strong>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <strong>لإستعمال شئون الموظفين</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Daily allowance :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: بدل السفر اليومي</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Days of mission:</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: أيام المهمة</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Entitlement :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: المستحقات</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Remarks:</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: ملاحظات</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Personnel Manager :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: مدير شئون الموظفين</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0; ">
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>For the use of Accounts Dept.</strong>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <strong>لإستعمال قسم المحاسبة</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 1px 0;">
+                            <div style="margin: 5px 0;">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <span>A sum of:</span>
+                                        <span style="padding: 50px;">Only Zero K.D and Zero Fils K.D</span>
+                                    </div>
+                                    <div class="col-6" style="text-align: right;">
+                                        <span>تم صرف مبلغ:</span>
+                                        <span style="padding: 50px;"/>
+                                        <span>فقط د.ك</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>paid by payment voucher No :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: بموجب سند الصرف رقم</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Dated :</span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>: بتاريخ</span>
+                                </div>
+                            </div>
+                            <div style="margin: 5px 0;">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <span>Head of Accounts Dept. :</span>
+                                    </div>
+                                    <div class="col-6" style="text-align: right;">
+                                        <span>: رئيس المحاسبة</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="margin: 5px 0;">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <span>Payment Approval :</span>
+                                    </div>
+                                    <div class="col-6" style="text-align: right;">
+                                        <span>: اعتماد الصرف</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

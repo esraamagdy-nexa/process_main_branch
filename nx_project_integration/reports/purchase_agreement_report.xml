@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Purchase Requisition (Agreement) Report Template -->
+        <template id="report_purchase_requisition_document_project_integration" inherit_id="purchase_requisition.report_purchaserequisition_document">
+            <!-- Add extra info to the header row without replacing the base layout -->
+            <!-- Keep project on the first row -->
+            <xpath expr="//div[@class='row my-2']" position="inside">
+                <div t-if="o.project_id" class="col-3">
+                    <strong>Project:</strong><br/>
+                    <span t-out="o.project_id.sudo().name if o.project_id else ''"/>
+                </div>
+            </xpath>
+
+            <!-- Add a second row for vendor and currency to avoid overflow -->
+            <xpath expr="//div[@class='row my-2']" position="after">
+                <div class="row my-2">
+                    <div t-if="o.vendor_id" class="col-3">
+                        <strong>Vendor:</strong><br/>
+                        <span t-field="o.vendor_id"/>
+                    </div>
+                    <div t-if="o.currency_id" class="col-3">
+                        <strong>Currency:</strong><br/>
+                        <span t-field="o.currency_id"/>
+                    </div>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

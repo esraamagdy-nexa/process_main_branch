@@ -1,0 +1,1297 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_hr_salary_modification
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-02 12:32+0000\n"
+"PO-Revision-Date: 2025-11-02 15:42+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.actions.report,print_report_name:nexa_hr_salary_modification.action_nexa_hr_salary_modification_report
+msgid "'Salary_Modification_%s' % (object.name or 'Report')"
+msgstr "تعديل_الراتب_%s"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid ""
+"<small>\n"
+"                                        For any questions, please contact "
+"the HR department.\n"
+"                                    </small>"
+msgstr ""
+"<small>\n"
+"    لأي استفسارات، يُرجى التواصل مع قسم الموارد البشرية.\n"
+"</small>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Approved</strong>"
+msgstr "<strong>تمت الموافقة</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Basic Salary</strong>"
+msgstr "<strong>الراتب الأساسي</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>CEO Approval</strong>"
+msgstr "<strong>موافقة المدير التنفيذي</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Cancelled</strong>"
+msgstr "<strong>تم الإلغاء</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Company:</strong>"
+msgstr "<strong>الشركة:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Contract:</strong>"
+msgstr "<strong>العقد:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Created Date:</strong>"
+msgstr "<strong>تاريخ الإنشاء:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Department:</strong>"
+msgstr "<strong>القسم:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Direct Manager:</strong>"
+msgstr "<strong>المدير المباشر:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Draft</strong>"
+msgstr "<strong>مسودة</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Employee Badge:</strong>"
+msgstr "<strong>شارات الموظف:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Employee Name:</strong>"
+msgstr "<strong>اسم الموظف:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Execution Date:</strong>"
+msgstr "<strong>تاريخ التنفيذ:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>HR Approval</strong>"
+msgstr "<strong>موافقة الموارد البشرية</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Housing Allowance</strong>"
+msgstr "<strong>بدل السكن</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Job Position:</strong>"
+msgstr "<strong>المسمى الوظيفي:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Manager Approval</strong>"
+msgstr "<strong>موافقة المدير</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Meal Allowance</strong>"
+msgstr "<strong>بدل الوجبات</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Mobile/Internet Allowance</strong>"
+msgstr "<strong>بدل الهاتف/الإنترنت</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Name (English):</strong>"
+msgstr "<strong>الاسم (بالإنجليزية):</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Other Allowances</strong>"
+msgstr "<strong>بدلات أخرى</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Reference:</strong>"
+msgstr "<strong>المرجع:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Rejected</strong>"
+msgstr "<strong>مرفوض</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Status:</strong>"
+msgstr "<strong>الحالة:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Total Allowances</strong>"
+msgstr "<strong>إجمالي البدلات</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Total Compensation</strong>"
+msgstr "<strong>إجمالي التعويض</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Transportation Allowance</strong>"
+msgstr "<strong>بدل المواصلات</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Work Email:</strong>"
+msgstr "<strong>البريد الإلكتروني للعمل:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "<strong>Work Phone:</strong>"
+msgstr "<strong>هاتف العمل:</strong>"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_needaction
+msgid "Action Needed"
+msgstr "الإجراء مطلوب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_ids
+msgid "Activities"
+msgstr "أنشطة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "رمز نوع النشاط"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__allowance_change
+msgid "Allowance Change"
+msgstr "تغيير البدل"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Allowance Type"
+msgstr "نوع البدل"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_hr_employee__allowances
+msgid "Allowances (Legacy)"
+msgstr "المخصصات (توصية)"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Approval Date"
+msgstr "تاريخ الموافقة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Approval History"
+msgstr "تاريخ الموافقة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Approval Level"
+msgstr "مستوى الموافقة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Approve as CEO"
+msgstr "الموافقة على منصب الرئيس التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Approve as HR"
+msgstr "الموافقة على الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Approve as Manager"
+msgstr "الموافقة كمدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__ceo_approval_status__approved
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__hr_approval_status__approved
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__manager_approval_status__approved
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__approved
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Approved"
+msgstr "موافقة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Approved By"
+msgstr "Approved By"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__ceo_id
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "CEO"
+msgstr "المدير التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__ceo_approval
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "CEO Approval"
+msgstr "موافقة الرئيس التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__ceo_approval_date
+msgid "CEO Approval Date"
+msgstr "تاريخ موافقة الرئيس التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "CEO Approval Required for Salary Modification"
+msgstr "موافقة الرئيس التنفيذي مطلوبة لتعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__ceo_approval_status
+msgid "CEO Approval Status"
+msgstr "حالة موافقة الرئيس التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__ceo_approval_user_id
+msgid "CEO Approved By"
+msgstr "تمت الموافقة من قبل الرئيس التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#: model:res.groups,name:nexa_hr_salary_modification.group_ceo_approver
+msgid "CEO Approver"
+msgstr "الرئيس التنفيذي المعتمد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__can_ceo_approve
+msgid "Can CEO Approve"
+msgstr "هل يمكن للرئيس التنفيذي الموافقة؟"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__can_hr_approve
+msgid "Can HR Approve"
+msgstr "هل يمكن للموارد البشرية الموافقة؟"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__can_manager_approve
+msgid "Can Manager Approve"
+msgstr "هل يمكن للمدير الموافقة؟"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__can_submit_for_approval
+msgid "Can Submit for Approval"
+msgstr "يمكن تقديم الطلب للموافقة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Cancel"
+msgstr "يلغي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__cancelled
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Cancelled"
+msgstr "تم الإلغاء"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"Cannot delete salary modification that is not in draft or cancelled state."
+msgstr "لا يمكن حذف تعديل الراتب الذي ليس في حالة مسودة أو ملغاة."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Change"
+msgstr "يتغير"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Changes"
+msgstr "Changes"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__company_id
+msgid "Company"
+msgstr "شركة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_hr_form_inherit_salary_modification
+msgid "Compensation"
+msgstr "Compensation"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_hr_form_inherit_salary_modification
+msgid "Compensation Information"
+msgstr "معلومات التعويض"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.actions.act_window,help:nexa_hr_salary_modification.action_nexa_hr_salary_modification
+msgid "Create your first salary modification!"
+msgstr "قم بإنشاء أول تعديل على راتبك!"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__create_uid
+msgid "Created by"
+msgstr "تم إنشاؤها بواسطة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__create_date
+msgid "Created on"
+msgstr "تم الإنشاء بتاريخ"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_hr_employee__currency_id
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__currency_id
+msgid "Currency"
+msgstr "عملة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Current"
+msgstr "الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_allowances
+msgid "Current Allowances"
+msgstr "البدلات الحالية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__contract_id
+msgid "Current Contract"
+msgstr "العقد الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_housing_allowance
+msgid "Current Housing Allowance"
+msgstr "بدل السكن الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_meal_allowance
+msgid "Current Meal Allowance"
+msgstr "بدل الوجبات الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_mobile_internet_allowance
+msgid "Current Mobile/Internet Allowance"
+msgstr "بدل الهاتف المحمول/الإنترنت الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_other_allowances
+msgid "Current Other Allowances"
+msgstr "البدلات الأخرى الحالية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_traveling_allowance
+msgid "Current Traveling Allowance"
+msgstr "بدل السفر الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_car_allowance
+msgid "Current Car Allowance"
+msgstr "بدل السيارة الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_salary
+msgid "Current Salary"
+msgstr "Current Salary"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_total_compensation
+msgid "Current Total Compensation"
+msgstr "إجمالي التعويض الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__current_transportation_allowance
+msgid "Current Transportation Allowance"
+msgstr "بدل النقل الحالي"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Current Values"
+msgstr "القيم الحالية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__contract_id
+msgid "Current contract of the employee"
+msgstr "العقد الحالي للموظف"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__department_id
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Department"
+msgstr "قسم"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Description"
+msgstr "وصف"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__manager_id
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Direct Manager"
+msgstr "المدير المباشر"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__draft
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model,name:nexa_hr_salary_modification.model_hr_employee
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__employee_id
+msgid "Employee"
+msgstr "موظف"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model,name:nexa_hr_salary_modification.model_hr_contract
+msgid "Employee Contract"
+msgstr "عقد الموظف"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Employee Information"
+msgstr "معلومات الموظف"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model,name:nexa_hr_salary_modification.model_nexa_hr_salary_modification
+msgid "Employee Salary Modification"
+msgstr "تعديل راتب الموظف"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Employee Salary Modification Report"
+msgstr "تقرير تعديل رواتب الموظفين"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"Employee must have a direct manager assigned or belong to the CEO group to "
+"submit for approval."
+msgstr ""
+"يجب أن يكون لدى الموظف مدير مباشر معين أو ينتمي إلى مجموعة الرئيس التنفيذي "
+"لتقديمه للموافقة."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Error applying salary modification: %s"
+msgstr "خطأ في تطبيق تعديل الراتب: %s"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Error creating activity: %s"
+msgstr "خطأ في إنشاء النشاط: %s"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Error marking activity as done: %s"
+msgstr "حدث خطأ أثناء وضع علامة على النشاط بأنه تم: %s"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Error sending notification: %s"
+msgstr "خطأ في إرسال الإشعار: %s"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Error sending rejection notification: %s"
+msgstr "خطأ في إرسال إشعار الرفض: %s"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__execution_date
+msgid "Execution Date"
+msgstr "تاريخ التنفيذ"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Execution date cannot be in the past."
+msgstr "لا يجوز أن يكون تاريخ التنفيذ في الماضي."
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة الخط الرائعة مثل fa-tasks"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Group By"
+msgstr "المجموعة حسب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__hr_approval
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "HR Approval"
+msgstr "موافقة الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__hr_approval_date
+msgid "HR Approval Date"
+msgstr "تاريخ موافقة الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "HR Approval Required for Salary Modification"
+msgstr "موافقة الموارد البشرية مطلوبة لتعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__hr_approval_status
+msgid "HR Approval Status"
+msgstr "حالة موافقة الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__hr_approval_user_id
+msgid "HR Approved By"
+msgstr "تمت الموافقة على الموارد البشرية من قبل"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "HR Manager"
+msgstr "مدير الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__hr_manager_ids
+msgid "HR Managers"
+msgstr "مدراء الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Housing Allowance"
+msgstr "بدل السكن"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__housing_allowance_change
+msgid "Housing Allowance Change"
+msgstr "تغيير بدل السكن"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__id
+msgid "ID"
+msgstr "بطاقة تعريف"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_exception_icon
+msgid "Icon"
+msgstr "رمز"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثناء."
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديد هذا المربع، فإن الرسائل الجديدة تتطلب اهتمامك."
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_has_error
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديد هذا المربع، فقد يكون هناك خطأ في التسليم في بعض الرسائل."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Individual Allowances Breakdown"
+msgstr "تفاصيل المخصصات الفردية"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_is_follower
+msgid "Is Follower"
+msgstr "هو تابع"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Manager"
+msgstr "مدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__manager_approval
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Manager Approval"
+msgstr "موافقة المدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__manager_approval_date
+msgid "Manager Approval Date"
+msgstr "تاريخ موافقة المدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__manager_approval_status
+msgid "Manager Approval Status"
+msgstr "حالة موافقة المدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__manager_approval_user_id
+msgid "Manager Approved By"
+msgstr "تمت الموافقة من قبل المدير"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Meal Allowance"
+msgstr "بدل وجبة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__meal_allowance_change
+msgid "Meal Allowance Change"
+msgstr "تغيير بدل الوجبات"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_ids
+msgid "Messages"
+msgstr "رسائل"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Mobile/Internet Allowance"
+msgstr "بدل الهاتف المحمول/الإنترنت"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__mobile_internet_allowance_change
+msgid "Mobile/Internet Allowance Change"
+msgstr "تغيير بدل الهاتف المحمول/الإنترنت"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Modification Details"
+msgstr "تفاصيل التعديل"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Month"
+msgstr "شهر"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_hr_employee__allowances
+msgid "Monthly allowances amount (legacy field)"
+msgstr "مبلغ المخصصات الشهرية (الحقل القديم)"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "My Approvals"
+msgstr "موافقاتي"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "New"
+msgstr "جديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_allowances
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "New Allowances"
+msgstr "البدلات الجديدة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_housing_allowance
+msgid "New Housing Allowance"
+msgstr "بدل السكن الجديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_meal_allowance
+msgid "New Meal Allowance"
+msgstr "بدل وجبة جديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_mobile_internet_allowance
+msgid "New Mobile/Internet Allowance"
+msgstr "بدل الهاتف المحمول/الإنترنت الجديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_other_allowances
+msgid "New Other Allowances"
+msgstr "بدلات أخرى جديدة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_traveling_allowance
+msgid "New Traveling Allowance"
+msgstr "بدل سفر جديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_car_allowance
+msgid "New Car Allowance"
+msgstr "بدل سيارة جديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_salary
+msgid "New Salary"
+msgstr "الراتب الجديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_total_compensation
+msgid "New Total Compensation"
+msgstr "إجمالي التعويض الجديد"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__new_transportation_allowance
+msgid "New Transportation Allowance"
+msgstr "بدل مواصلات جديد"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "New Values"
+msgstr "قيم جديدة"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "New allowances cannot be negative."
+msgstr "لا يمكن أن تكون المخصصات الجديدة سلبية."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "New salary cannot be lower than current salary."
+msgstr "لا يجوز أن يكون الراتب الجديد أقل من الراتب الحالي."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "New salary cannot be negative."
+msgstr "الراتب الجديد لا يمكن أن يكون سلبيا."
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Next Month"
+msgstr "الشهر المقبل"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"No CEO found. Please ensure a CEO is properly configured in the system or "
+"assign users to the CEO Approver group."
+msgstr ""
+"لم يتم العثور على مدير تنفيذي. يُرجى التأكد من تكوين مدير تنفيذي بشكل صحيح "
+"في النظام أو تعيين مستخدمين لمجموعة مدير تنفيذي معتمد."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"No HR managers found. Please ensure HR managers are properly configured in "
+"the system."
+msgstr ""
+"لم يتم العثور على مديري موارد بشرية. يُرجى التأكد من إعداد مديري الموارد "
+"البشرية بشكل صحيح في النظام."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Not Assigned"
+msgstr "لم يتم تعيينه"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب اتخاذ إجراء"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Only rejected or cancelled salary modifications can be reset to draft."
+msgstr ""
+"لا يمكن إعادة تعيين سوى تعديلات الراتب المرفوضة أو الملغاة إلى المسودة."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Other Allowances"
+msgstr "البدلات الأخرى"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__other_allowances_change
+msgid "Other Allowances Change"
+msgstr "تغيير البدلات الأخرى"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__traveling_allowance_change
+msgid "Traveling Allowance Change"
+msgstr "تغيير بدل السفر"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__car_allowance_change
+msgid "Car Allowance Change"
+msgstr "تغيير بدل السيارة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Please provide a reason for the salary modification..."
+msgstr "يرجى تقديم سبب تعديل الراتب..."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Please review and approve the salary modification for %s"
+msgstr "يرجى مراجعة و الموافقة على تعديل الراتب لـ %s"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Reason"
+msgstr "سبب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__reason
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Reason for Modification"
+msgstr "سبب التعديل"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__name
+msgid "Reference"
+msgstr "مرجع"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Reference:"
+msgstr "مرجع:"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Reject as CEO"
+msgstr "رفض كا الرئيس التنفيذي"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Reject as HR"
+msgstr "رفض كموارد بشرية"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Reject as Manager"
+msgstr "رفض كمدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__ceo_approval_status__rejected
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__hr_approval_status__rejected
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__manager_approval_status__rejected
+#: model:ir.model.fields.selection,name:nexa_hr_salary_modification.selection__nexa_hr_salary_modification__state__rejected
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Reset to Draft"
+msgstr "إعادة التعيين إلى المسودة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__salary_change
+msgid "Salary Change"
+msgstr "تغيير الراتب"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Salary Comparison"
+msgstr "مقارنة الرواتب"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Salary Modification"
+msgstr "تعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary Modification Approval Required"
+msgstr "مطلوب موافقة على تعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary Modification Approved"
+msgstr "تمت الموافقة على تعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary Modification Rejected by CEO"
+msgstr "رفض الرئيس التنفيذي تعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary Modification Rejected by HR"
+msgstr "تم رفض تعديل الراتب من قبل قسم الموارد البشرية"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary Modification Rejected by Manager"
+msgstr "تم رفض تعديل الراتب من قبل المدير"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.actions.report,name:nexa_hr_salary_modification.action_nexa_hr_salary_modification_report
+msgid "Salary Modification Report"
+msgstr "تقرير تعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.actions.act_window,name:nexa_hr_salary_modification.action_nexa_hr_salary_modification
+#: model:ir.ui.menu,name:nexa_hr_salary_modification.menu_nexa_hr_salary_modification_employees
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_hr_contract_form_inherit_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_tree
+msgid "Salary Modifications"
+msgstr "تعديلات الرواتب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_hr_contract__salary_modification_count
+msgid "Salary Modifications Count"
+msgstr "عدد تعديلات الراتب"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary modification applied: New Salary: %s, New Allowances: %s"
+msgstr "تم تطبيق تعديل الراتب: الراتب الجديد: %s، البدلات الجديدة: %s"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Salary modification has been reset to draft by %s"
+msgstr "تم إعادة تعيين تعديل الراتب إلى المسودة بواسطة %s"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Search Salary Modifications"
+msgstr "البحث عن تعديلات الرواتب"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__state
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "Status"
+msgstr "حالة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد انقضى\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"المخطط له: أنشطة مستقبلية."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Submit for Approval"
+msgstr "تقديم للموافقة"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "Summary"
+msgstr "ملخص"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "The changes have been applied to the employee's contract."
+msgstr "لقد تم تطبيق التغييرات على عقد الموظف."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"The selected employee must have an active contract to create salary "
+"modifications."
+msgstr "يجب أن يكون لدى الموظف المختار عقد نشط لإجراء تعديلات على الراتب."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_search
+msgid "This Month"
+msgstr "هذا الشهر"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "This salary modification"
+msgstr "هذا تعديل الراتب"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.actions.act_window,help:nexa_hr_salary_modification.action_nexa_hr_salary_modification
+msgid ""
+"This screen allows you to manage employee salary modifications with proper "
+"approval workflow."
+msgstr ""
+"تتيح لك هذه الشاشة إدارة تعديلات رواتب الموظفين باستخدام سير عمل الموافقة "
+"المناسب."
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__total_change
+msgid "Total Change"
+msgstr "التغيير الكلي"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_hr_employee__total_compensation
+msgid "Total Compensation"
+msgstr "التعويض الإجمالي"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Transportation Allowance"
+msgstr "بدل النقل"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__transportation_allowance_change
+msgid "Transportation Allowance Change"
+msgstr "تغيير بدل النقل"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Traveling Allowance"
+msgstr "بدل السفر"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_nexa_hr_salary_modification_form
+msgid "Car Allowance"
+msgstr "بدل السيارة"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي المسجل."
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,field_description:nexa_hr_salary_modification.field_nexa_hr_salary_modification__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: nexa_hr_salary_modification
+#: model:ir.model.fields,help:nexa_hr_salary_modification.field_nexa_hr_salary_modification__website_message_ids
+msgid "Website communication history"
+msgstr "تاريخ اتصالات الموقع"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_hr_search_inherit_salary_modification
+msgid "With Allowances"
+msgstr ""
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.view_hr_search_inherit_salary_modification
+msgid "Without Allowances"
+msgstr "بدون علاوات"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "You are not authorized to approve this salary modification."
+msgstr "لا يحق لك الموافقة على تعديل هذا الراتب."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "You are not authorized to reject this salary modification."
+msgstr "ليس لديك الحق في رفض تعديل هذا الراتب."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"You can only create salary modifications for yourself. Managers and HR "
+"managers can create modifications for other employees."
+msgstr ""
+"يمكنك فقط تعديل رواتبك بنفسك. يمكن للمديرين ومديري الموارد البشرية تعديل "
+"رواتب الموظفين الآخرين."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid ""
+"Your salary modification has been approved and will be effective from %s"
+msgstr "لقد تمت الموافقة على تعديل راتبك وسيصبح ساري المفعول اعتبارًا من %s"
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Your salary modification request has been rejected by CEO."
+msgstr "لقد تم رفض طلب تعديل الراتب الخاص بك من قبل الرئيس التنفيذي."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Your salary modification request has been rejected by HR."
+msgstr "لقد تم رفض طلب تعديل الراتب الخاص بك من قبل قسم الموارد البشرية."
+
+#. module: nexa_hr_salary_modification
+#. odoo-python
+#: code:addons/nexa_hr_salary_modification/models/nexa_hr_salary_modification.py:0
+msgid "Your salary modification request has been rejected by your manager."
+msgstr "لقد تم رفض طلب تعديل الراتب الخاص بك من قبل مديرك."
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "and will be effective from"
+msgstr "وسوف تكون سارية المفعول من"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "has been approved"
+msgstr "تمت الموافقة عليه"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "has been rejected"
+msgstr "تم رفضه"
+
+#. module: nexa_hr_salary_modification
+#: model_terms:ir.ui.view,arch_db:nexa_hr_salary_modification.report_nexa_hr_salary_modification
+msgid "is pending approval"
+msgstr "في انتظار الموافقة"

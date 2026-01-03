@@ -1,0 +1,166 @@
+<odoo>
+    <record id="view_employee_loan_form" model="ir.ui.view">
+        <field name="name">hr.employee.loan.form</field>
+        <field name="model">hr.employee.loan</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_submit" string="Submit" type="object" class="btn-primary"
+                            invisible="status != 'draft'"/>
+                    <button name="action_first_approve" string="First Approve" type="object" class="btn-primary"
+                            invisible="status != 'first_approve'"
+                            groups="nexa_hr_loan_management.group_loan_first_approve"/>
+                    <button name="action_second_approve" string="Second Approve" type="object" class="btn-primary"
+                            invisible="status != 'second_approve'"
+                            groups="nexa_hr_loan_management.group_loan_second_approve"/>
+                    <button name="action_cancel" string="Cancel" type="object" class="btn-secondary"
+                            confirm="Are you sure you want to cancel this loan request?"
+                            invisible="status in ['approved', 'cancel']"/>
+                    <button name="action_set_draft" string="Rest to Draft" type="object" class="btn-secondary"
+                            invisible="status in ['draft', 'approved', 'cancel']"/>
+                    <button name="action_register_payment" string="Register Payment" type="object"
+                            class="btn-success" invisible="status != 'approved' or payment_registered == True"
+                            confirm="Are you sure you want to create this register payment for the rest of the installments?"
+                            groups="hr.group_hr_manager"/>
+                    <button name="action_postpone_next_payment" string="Postpone Next Payment" type="object"
+                            class="btn-warning" groups="hr.group_hr_manager"
+                            confirm="Are you sure you want to postpone the next installments?"
+                            invisible="status != 'approved'"/>
+                    <field name="status" widget="statusbar"
+                           statusbar_visible="draft,submit,first_approve,second_approve,approved"
+                           invisible="status == 'cancel'"/>
+                    <field name="status" widget="statusbar"
+                           statusbar_visible="draft,submit,first_approve,second_approve,approved,cancel"
+                           invisible="status != 'cancel'"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" type="object" name="action_view_journal_entry"
+                                icon="fa-book" invisible="move_count == 0">
+                            <field name="move_count" widget="statinfo" string="Journal Entry"/>
+                        </button>
+                        <button class="oe_stat_button" type="object" name="action_view_unpaid_installments"
+                                icon="fa-money">
+                            <div class="o_field_widget o_stat_info">
+                                <span class="o_stat_value">
+                                    <field name="total_unpaid_amount" widget="monetary"/>
+                                </span>
+                                <span class="o_stat_text">Total Unpaid</span>
+                            </div>
+                        </button>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="transaction_date"/>
+                            <field name="employee_id" readonly="status != 'draft'"/>
+                            <field name="department_id"/>
+                            <field name="job_id"/>
+                            <field name="loan_amount" readonly="status == 'approved'"/>
+                            <field name="unpaid_amount" readonly="1" widget="monetary"/>
+                            <field name="reason"/>
+                        </group>
+                        <group>
+                            <field name="loan_type_id" readonly="status == 'approved'"/>
+                            <!--                            <field name="deduction_type" readonly="status == 'approved'"/>-->
+                            <!--                            <field name="deduction_amount" string="Deduction Amount"-->
+                            <!--                                   invisible="deduction_type != 'amount'" readonly="status == 'approved'"/>-->
+                            <!--                            <field name="deduction_amount" string="Deduction Percentage"-->
+                            <!--                                   invisible="deduction_type != 'percentage'" readonly="status == 'approved'"/>-->
+                            <field name="deduction_type" invisible="1"/>
+                            <field name="deduction_amount" readonly="status == 'approved'"/>
+                            <field name="installment_count"/>
+                            <field name="status" invisible="1"/>
+                            <field name="journal_id" invisible="status != 'second_approve'"
+                                   required="status == 'second_approve'" readonly="status == 'approved'"/>
+                            <field name="payment_journal_id" invisible="status != 'approved'"
+                                   readonly="payment_registered == True"/>
+                            <field name="deduction_start_date" readonly="status == 'approved'"/>
+                            <field name="postpone_count" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="project_id"/>
+                            <field name="analytic_precision" invisible="1"/>
+                            <field name="analytic_distribution" widget="analytic_distribution"/>
+                            <field name="cancel_reason" readonly="1" invisible="status != 'cancel'"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Installments">
+                            <field name="installment_ids">
+                                <list create="false" delete="false">
+                                    <field name="installment_number"/>
+                                    <field name="due_date"/>
+                                    <field name="amount"/>
+                                    <field name="cleared"/>
+                                    <field name="payment_date" optional="hide"/>
+                                    <field name="payment_reference" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_employee_loan_list" model="ir.ui.view">
+        <field name="name">hr.employee.loan.list</field>
+        <field name="model">hr.employee.loan</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="transaction_date"/>
+                <field name="employee_id"/>
+                <field name="department_id"/>
+                <field name="loan_amount"/>
+                <field name="status"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_employee_loan_search" model="ir.ui.view">
+        <field name="name">hr.employee.loan.search</field>
+        <field name="model">hr.employee.loan</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="employee_id"
+                       filter_domain="['|', '|', '|',('employee_id.work_email', 'ilike', self), ('employee_id.name', 'ilike', self), ('employee_id.barcode', 'ilike', self), ('employee_id.name_english', 'ilike', self)]"/>
+                <field name="loan_type_id"/>
+
+                <filter name="my_loans" string="My Loans"
+                        domain="[('employee_id.user_id', '=', uid)]"/>
+                <filter name="pending" string="Pending Approval"
+                        domain="[('status', 'in', ['first_approve', 'second_approve'])]"/>
+                <filter name="approved" string="Approved"
+                        domain="[('status', '=', 'approved')]"/>
+
+                <group string="Group By">
+                    <filter name="group_employee" string="Employee" context="{'group_by': 'employee_id'}"/>
+                    <filter name="group_status" string="Status" context="{'group_by': 'status'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+
+    <record id="action_employee_loan" model="ir.actions.act_window">
+        <field name="name">Employee Loans</field>
+        <field name="res_model">hr.employee.loan</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first employee loan request
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="parent_menu_loans" name="Loans" sequence="22"
+              web_icon="nexa_hr_loan_management,static/description/icon.png"/>
+
+    <menuitem id="menu_employee_loan" name="Loan Requests" parent="parent_menu_loans"
+              action="action_employee_loan" sequence="1"/>
+
+</odoo>

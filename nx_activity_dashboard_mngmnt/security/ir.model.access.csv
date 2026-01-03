@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mail_activity_own,access.mail.activity.own,model_mail_activity,base.group_user,1,1,1,1
+access_mail_activity_team,access.mail.activity.team,model_mail_activity,base.group_user,1,1,1,1
+access_mail_activity_all,access.mail.activity.all,model_mail_activity,base.group_user,1,1,1,1

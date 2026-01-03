@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Purchase Requisition (Agreement) Form View -->
+        <record id="view_purchase_requisition_form_project_integration" model="ir.ui.view">
+            <field name="name">purchase.requisition.form.project.integration</field>
+            <field name="model">purchase.requisition</field>
+            <field name="inherit_id" ref="purchase_requisition.view_purchase_requisition_form"/>
+            <field name="arch" type="xml">
+                <!-- Add project_id after vendor_id (similar to partner_id) if it exists -->
+                <xpath expr="//field[@name='vendor_id']" position="after">
+                    <field name="project_id" string="Project"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Purchase Requisition (Agreement) Tree View -->
+        <record id="view_purchase_requisition_tree_project_integration" model="ir.ui.view">
+            <field name="name">purchase.requisition.tree.project.integration</field>
+            <field name="model">purchase.requisition</field>
+            <field name="inherit_id" ref="purchase_requisition.view_purchase_requisition_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='state']" position="after">
+                    <field name="project_id" string="Project" optional="hide"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Purchase Requisition (Agreement) Search View -->
+        <record id="view_purchase_requisition_search_project_integration" model="ir.ui.view">
+            <field name="name">purchase.requisition.search.project.integration</field>
+            <field name="model">purchase.requisition</field>
+            <field name="inherit_id" ref="purchase_requisition.view_purchase_requisition_filter"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='vendor_id']" position="after">
+                    <field name="project_id" string="Project"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

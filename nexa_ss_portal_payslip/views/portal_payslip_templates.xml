@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Custom portal card for payslips -->
+    <template id="portal_card_payslip" name="Portal Card Payslip">
+        <div class="col-lg-6 col-xl-4 o_portal_my_doc_container">
+            <a href="/my/payslips" class="o_portal_my_card d-block text-decoration-none">
+                <div class="card h-100">
+                    <div class="card-body d-flex align-items-center gap-3">
+                        <i class="fa fa-credit-card fa-2x text-muted"/>
+                        <div class="flex-grow-1">
+                            <h5 class="card-title mb-1">
+                                <t t-esc="payslip_title"/>
+                            </h5>
+                            <p class="card-text text-muted small mb-0">
+                                <t t-esc="payslip_text"/>
+                            </p>
+                        </div>
+                        <span t-if="portal_payslip" class="badge rounded-pill bg-primary">
+                            <t t-esc="portal_payslip"/>
+                        </span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </template>
+
+    <!-- Add payslips menu item to portal home page -->
+    <template id="portal_my_home_menu_payslips" inherit_id="nexa_self_service_base.portal_my_hr_home" priority="30">
+        <xpath expr="//div[hasclass('o_portal_category')]" position="inside">
+            <t t-if="request.env.user.portal_employee_id">
+                <t t-call="nexa_ss_portal_payslip.portal_card_payslip">
+                    <t t-set="title" t-value="payslip_title"/>
+                    <t t-set="text" t-value="payslip_text"/>
+                    <t t-set="url" t-value="'/my/payslips'"/>
+                    <t t-set="count" t-value="portal_payslip or 0"/>
+                </t>
+            </t>
+        </xpath>
+    </template>
+
+    <!-- Display list of employee payslips -->
+    <template id="portal_my_payslips" name="Portal: My Payslips">
+        <t t-call="portal.portal_layout">
+            <t t-set="breadcrumbs_searchbar" t-value="True"/>
+            <t t-call="portal.portal_searchbar">
+                <t t-set="title">Payslips</t>
+            </t>
+            <div class="row mb-3">
+                <div class="col-12 col-md-6">
+                    <form action="/my/payslips" method="get" class="d-flex align-items-center">
+                        <label for="period" class="me-2">Period:</label>
+                        <input type="month" id="period" name="period" class="form-control me-3" t-att-value="period"/>
+                        <button type="submit" class="btn btn-primary">Filter</button>
+                    </form>
+                </div>
+            </div>
+
+            <t t-if="payslips">
+                <t t-call="portal.portal_table">
+                    <thead>
+                        <tr class="active">
+                            <th>Payslip</th>
+                            <th>Period</th>
+                            <th class="text-end">Net Wage</th>
+                            <th class="text-end">Download</th>
+                        </tr>
+                    </thead>
+                    <t t-foreach="payslips" t-as="slip">
+                        <tr>
+                            <td>
+                                <t t-esc="slip.name"/>
+                            </td>
+                            <td>
+                                <t t-esc="slip.date_from.strftime('%B %Y') if slip.date_from else ''"/>
+                            </td>
+                            <td class="text-end">
+                                <t t-esc="sum(slip.line_ids.filtered(lambda l: l.code == 'NET').mapped('total'))"/>
+                            </td>
+                            <td class="text-end">
+                                <a t-att-href="'/my/payslip/%d/download' % slip.id" class="btn btn-secondary btn-sm">
+                                    <i class="fa fa-download"/>PDF
+                                </a>
+                            </td>
+                        </tr>
+                    </t>
+                </t>
+            </t>
+            <t t-else="">
+                <p>You have no payslips to display.</p>
+            </t>
+        </t>
+    </template>
+
+
+</odoo>

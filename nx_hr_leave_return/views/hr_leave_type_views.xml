@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Extend Leave Type Form View -->
+    <record id="edit_holiday_status_form_inherit" model="ir.ui.view">
+        <field name="name">edit.holiday.status.form.inherit</field>
+        <field name="model">hr.leave.type</field>
+        <field name="inherit_id" ref="hr_holidays.edit_holiday_status_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='configuration']" position="after">
+                <group string="Leave Return" name="leave_return">
+                    <field name="require_return"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

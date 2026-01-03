@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="leave_return_en_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <div class="text-center mb-4">
+                            <h2>Leave Return Report</h2>
+                            <h4 class="text-muted">
+                                <span t-field="o.name"/>
+                            </h4>
+                        </div>
+
+                        <div class="mt-4">
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Employee:</strong>
+                                    <span t-field="o.employee_id"/>
+                                </div>
+                                <div class="col-6">
+                                    <strong>Status:</strong>
+                                    <span t-field="o.state"/>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Leave Type:</strong>
+                                    <span t-field="o.leave_type_id"/>
+                                </div>
+                                <div class="col-6">
+                                    <strong>Leave Duration:</strong>
+                                    <span t-field="o.leave_duration"/>
+                                    Days
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <h4 class="pb-2">Return Information</h4>
+                            </div>
+                        </div>
+                        <table class="table table-sm">
+                            <tr>
+                                <td style="width: 60%;">Planned Return Date</td>
+                                <td class="text-end">
+                                    <span t-field="o.planned_return_date"/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Actual Return Date</td>
+                                <td class="text-end">
+                                    <span t-field="o.actual_return_date"/>
+                                </td>
+                            </tr>
+                            <tr t-if="o.early_return_days > 0">
+                                <td>
+                                    <strong>Early Return Days</strong>
+                                </td>
+                                <td class="text-end">
+                                    <strong>
+                                        <span t-field="o.early_return_days"/>
+                                        Days
+                                    </strong>
+                                </td>
+                            </tr>
+                            <tr t-if="o.early_return_days == 0 and o.actual_return_date == o.planned_return_date">
+                                <td>
+                                    <strong>Return Status</strong>
+                                </td>
+                                <td class="text-end">
+                                    <strong>On Time</strong>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <div class="row" t-if="o.notes">
+                            <div class="col-12">
+                                <strong>Notes:</strong>
+                                <span t-field="o.notes"/>
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

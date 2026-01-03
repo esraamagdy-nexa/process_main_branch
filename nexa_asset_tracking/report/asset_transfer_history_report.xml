@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <!-- Asset Transfer History Report -->
+        <record id="action_asset_transfer_history_report" model="ir.actions.report">
+            <field name="name">Asset Transfer History</field>
+            <field name="model">account.asset</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">nexa_asset_tracking.asset_transfer_history_report</field>
+            <field name="report_file">nexa_asset_tracking.asset_transfer_history_report</field>
+            <field name="print_report_name">'Asset Transfer History - %s' % (object.name)</field>
+            <field name="binding_model_id" ref="account_asset.model_account_asset"/>
+            <field name="binding_type">report</field>
+        </record>
+
+        <template id="asset_transfer_history_report">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <t t-call="nexa_asset_tracking.asset_transfer_history_document"/>
+                </t>
+            </t>
+        </template>
+
+        <template id="asset_transfer_history_document">
+            <main>
+                <div class="page">
+                    <div class="oe_structure"/>
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-12">
+                                <!-- Asset Title -->
+                                <div class="asset-title" style="margin-bottom: 30px;">
+                                    <h1 style="color: #dc3545; font-size: 24px; font-weight: bold;">
+                                        <span t-field="o.name"/>
+                                    </h1>
+                                </div>
+                                
+                                <!-- Asset Details -->
+                                <div class="asset-details" style="margin-bottom: 30px;">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div style="margin-bottom: 10px;">
+                                                <strong>Current Employee:</strong> <span t-field="o.employee_id.name"/>
+                                            </div>
+                                            <div style="margin-bottom: 10px;">
+                                                <strong>Serial Number:</strong> <span t-field="o.serial_number"/>
+                                            </div>
+                                            <div style="margin-bottom: 10px;">
+                                                <strong>Barcode:</strong> <span t-field="o.barcode"/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Transfer History Table -->
+                                <div class="transfer-history" style="margin-top: 30px;">
+                                    <h3 style="margin-bottom: 20px;">Transfer History</h3>
+                                    <div style="overflow-x: auto;">
+                                        <table class="table table-bordered" style="width: 100%; max-width: 100%; border-collapse: collapse; margin: 0 auto; font-size: 12px;">
+                                            <thead>
+                                                <tr style="background-color: #f8f9fa;">
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 12%;">Transfer By</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 10%;">Date</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 12%;">Old Employee</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 12%;">New Employee</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 12%;">Old Department</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 12%;">New Department</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 10%;">Old Assign Date</th>
+                                                    <th style="border: 1px solid #dee2e6; padding: 6px; text-align: left; text-decoration: underline; width: 10%;">New Assign Date</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <t t-if="o.transfer_ids">
+                                                    <t t-foreach="o.transfer_ids.sorted('transfer_date', reverse=True)" t-as="transfer">
+                                                        <tr>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.transferred_by.name"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.transfer_date"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.from_employee_id.name"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.to_employee_id.name"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.from_department_id.name"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.to_department_id.name"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.asset_id.assigned_date" t-if="transfer.from_type == 'employee' or transfer.from_type == 'department'"/>
+                                                            </td>
+                                                            <td style="border: 1px solid #dee2e6; padding: 6px;">
+                                                                <span t-field="transfer.transfer_date"/>
+                                                            </td>
+                                                        </tr>
+                                                    </t>
+                                                </t>
+                                                <t t-else="">
+                                                    <tr>
+                                                        <td colspan="8" style="border: 1px solid #dee2e6; padding: 6px; text-align: center; color: #666;">
+                                                            No transfer history available for this asset.
+                                                        </td>
+                                                    </tr>
+                                                </t>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </template>
+
+    </data>
+</odoo> 

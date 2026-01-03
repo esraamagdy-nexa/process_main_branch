@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Access Rights - Odoo Module</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .header p {
+            color: #7f8c8d;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        
+        .version {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .card h3 {
+            color: #34495e;
+            margin: 15px 0 10px 0;
+            font-size: 1.2em;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            background: #f8f9fa;
+            margin: 8px 0;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-list li:hover {
+            background: #e3f2fd;
+            transform: translateX(5px);
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .highlight {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .highlight h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .tech-item {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        
+        .footer {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .footer h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .footer p {
+            color: #7f8c8d;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Nexa Access Rights</h1>
+            <p>Comprehensive access rights and control for Odoo 18.0</p>
+            <div class="version">Version 18.0.1.0.0</div>
+        </div>
+        
+        <div class="content">
+            <div class="card">
+                <h2>🔐 Access Rights</h2>
+                <h3>Product Management</h3>
+                <ul class="feature-list">
+                    <li>Product Creator</li>
+                    <li>Product Category Creator</li>
+                </ul>
+                
+                <h3>Project Management</h3>
+                <ul class="feature-list">
+                    <li>Project Creator</li>
+                </ul>
+                
+                <h3>Accounting Operations</h3>
+                <ul class="feature-list">
+                    <li>Invoice Confirmer</li>
+                    <li>Payment Confirmer</li>
+                    <li>Bill Confirmer</li>
+                    <li>Journal Entry Confirmer</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>🔄 Reset to Draft Access Rights</h2>
+                <div class="highlight">
+                    <h3>New Feature!</h3>
+                    <p>Control who can reset records to draft state</p>
+                </div>
+                
+                <ul class="feature-list">
+                    <li>Reset to Draft (Invoice/Bill)</li>
+                    <li>Reset to Draft (Payment)</li>
+                    <li>Reset to Draft (Journal Entry)</li>
+                </ul>
+                
+                <h3>Smart Button Control</h3>
+                <ul class="feature-list">
+                    <li>Button visibility based on user groups</li>
+                    <li>Preserves original button behavior</li>
+                    <li>Combined security logic</li>
+                    <li>Real-time permission calculation</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>👥 Access Control</h2>
+                <h3>Team Leader Features</h3>
+                <ul class="feature-list">
+                    <li>View team's Purchase Requests</li>
+                    <li>Manager hierarchy based access</li>
+                    <li>Automatic field population</li>
+                </ul>
+                
+                <h3>Scrap Operations</h3>
+                <ul class="feature-list">
+                    <li>Scrap Approver rights</li>
+                    <li>Activity creation for approvals</li>
+                    <li>Confirmation workflow</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>⚡ Enhanced Workflows</h2>
+                <h3>Confirmation System</h3>
+                <ul class="feature-list">
+                    <li>Automatic activity creation</li>
+                    <li>Warning popups for unauthorized users</li>
+                    <li>Smart user notification system</li>
+                    <li>Activity completion tracking</li>
+                </ul>
+                
+                <h3>Security Features</h3>
+                <ul class="feature-list">
+                    <li>Permission-based access control</li>
+                    <li>Model-level security checks</li>
+                    <li>View-level button control</li>
+                    <li>Comprehensive error handling</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>🛠️ Technical Features</h2>
+                <h3>Smart Implementation</h3>
+                <ul class="feature-list">
+                    <li>Boolean computed fields</li>
+                    <li>View inheritance with attributes</li>
+                    <li>Model method overrides</li>
+                    <li>Context-based visibility</li>
+                </ul>
+                
+                <h3>Dependencies</h3>
+                <div class="tech-stack">
+                    <span class="tech-item">Odoo 18.0</span>
+                    <span class="tech-item">Account</span>
+                    <span class="tech-item">Product</span>
+                    <span class="tech-item">Project</span>
+                    <span class="tech-item">Purchase</span>
+                    <span class="tech-item">Stock</span>
+                    <span class="tech-item">Mail</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>🌍 Internationalization</h2>
+                <h3>Multi-language Support</h3>
+                <ul class="feature-list">
+                    <li>Arabic (ar_001) - Complete translation</li>
+                    <li>Extensible language support</li>
+                    <li>Professional terminology</li>
+                </ul>
+                
+                <h3>Translation Coverage</h3>
+                <ul class="feature-list">
+                    <li>Group names and descriptions</li>
+                    <li>Field labels and help text</li>
+                    <li>Error messages</li>
+                    <li>User interface elements</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <h3>About Nexa Access Rights</h3>
+            <p>This module provides comprehensive access rights and control for product, project, accounting operations, purchase requests, and scrap operations with enhanced confirmation workflows.</p>
+            <p>Developed by NEXA Solutions - Your trusted Odoo partner</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>🌐</span>
+                    <span>https://www.nexa-solutions.com</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

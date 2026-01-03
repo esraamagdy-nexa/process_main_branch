@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Employee Sponsor Form View -->
+        <record id="view_employee_sponsor_form" model="ir.ui.view">
+            <field name="name">employee.sponsor.form</field>
+            <field name="model">employee.sponsor</field>
+            <field name="arch" type="xml">
+                <form string="Employee Sponsor">
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button name="action_view_linked_employees" 
+                                    type="object" 
+                                    class="oe_stat_button" 
+                                    icon="fa-users"
+                                    string="Employees"
+                                    invisible="employee_count == 0">
+                                <field name="employee_count" widget="statinfo" string="Employees"/>
+                            </button>
+                        </div>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="Sponsor Name"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group string="Sponsor Information">
+                                <field name="company_id" placeholder="Company Name"/>
+                                <field name="sponsor_file_no" placeholder="Sponsor File Number"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter class="oe_chatter">
+                        <field name="message_follower_ids"/>
+                        <field name="activity_ids"/>
+                        <field name="message_ids"/>
+                    </chatter>
+                </form>
+            </field>
+        </record>
+
+        <!-- Employee Sponsor Tree View -->
+        <record id="view_employee_sponsor_tree" model="ir.ui.view">
+            <field name="name">employee.sponsor.tree</field>
+            <field name="model">employee.sponsor</field>
+            <field name="arch" type="xml">
+                <list string="Employee Sponsors">
+                    <field name="name"/>
+                    <field name="company_id"/>
+                    <field name="sponsor_file_no"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- Employee Sponsor Search View -->
+        <record id="view_employee_sponsor_search" model="ir.ui.view">
+            <field name="name">employee.sponsor.search</field>
+            <field name="model">employee.sponsor</field>
+            <field name="arch" type="xml">
+                <search string="Search Employee Sponsors">
+                    <!-- Search Fields -->
+                    <field name="name" string="Sponsor Name"/>
+                    <field name="company_id" string="Company Name"/>
+                    <field name="sponsor_file_no" string="File Number"/>
+                    
+                    <!-- Filters -->
+                    <filter string="All Sponsors" name="all_sponsors" domain="[]"/>
+                    
+                    <!-- Group By Options -->
+                    <group expand="0" string="Group By">
+                        <filter string="Company" name="group_by_company" context="{'group_by': 'company_id'}"/>
+                        <filter string="Sponsor Name" name="group_by_name" context="{'group_by': 'name'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <!-- Employee Sponsor Action -->
+        <record id="action_employee_sponsor" model="ir.actions.act_window">
+            <field name="name">Employee Sponsors</field>
+            <field name="res_model">employee.sponsor</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'search_default_all_sponsors': 1}</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Create your first employee sponsor!
+                </p>
+                <p>
+                    Employee sponsors are companies or organizations that sponsor employees for work permits and residency.
+                    Each sponsor should have a unique file number for official records.
+                </p>
+            </field>
+        </record>
+    </data>
+</odoo>

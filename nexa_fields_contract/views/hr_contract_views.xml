@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Inherit Contract Form View -->
+        <record id="hr_contract_view_form_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.contract.view.form.inherit.nexa</field>
+            <field name="model">hr.contract</field>
+            <field name="inherit_id" ref="hr_contract.hr_contract_view_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//notebook/page[@name='information']//group[@name='salary_info']" position="after">
+                    <group name="allowances" string="Allowances">
+                        <group>
+                            <field name="housing_allowance"/>
+                            <field name="transportation_allowance"/>
+                            <field name="meal_allowance"/>
+                        </group>
+                        <group>
+                            <field name="mobile_internet_allowance"/>
+                            <field name="other_allowances"/>
+                            <field name="traveling_allowance"/>
+                            <field name="car_allowance"/>
+                            <field name="total_allowances" readonly="1"/>
+                        </group>
+                    </group>
+                    
+                    <group name="work_permit_payment" string="Work Permit &amp; Payment">
+                        <group>
+                            <field name="work_permit_salary"/>
+                        </group>
+                        <group>
+                            <field name="payment_method"/>
+                        </group>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

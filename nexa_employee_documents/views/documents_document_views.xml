@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Inherit Documents form to show expiry date -->
+    <record id="view_documents_document_form_inherit_expiry" model="ir.ui.view">
+        <field name="name">documents.document.form.inherit.expiry</field>
+        <field name="model">documents.document</field>
+        <field name="inherit_id" ref="documents.document_view_form"/>
+        <field name="arch" type="xml">
+            <field name="partner_id" position="after">
+                <field name="expiry_date"/>
+            </field>
+        </field>
+    </record>
+</odoo>
+
+

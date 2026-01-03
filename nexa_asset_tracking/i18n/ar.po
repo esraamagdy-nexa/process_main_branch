@@ -1,0 +1,866 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_asset_tracking
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-01 07:36+0000\n"
+"PO-Revision-Date: 2025-09-01 07:36+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.report,print_report_name:nexa_asset_tracking.action_asset_label_report
+msgid "'Asset Label - %s' % (object.name).replace('/', '')"
+msgstr "'ملصق الأصل - %s' % (object.name).replace('/', '')"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.report,print_report_name:nexa_asset_tracking.action_asset_transfer_history_report
+msgid "'Asset Transfer History - %s' % (object.name)"
+msgstr "'سجل نقل الأصول - %s' % (object.name)"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.report,print_report_name:nexa_asset_tracking.action_asset_transfer_report
+msgid "'Asset Transfer Report'"
+msgstr "'تقرير نقل الأصول'"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_label_wizard__format__2x7
+msgid "2 x 7"
+msgstr "2 × 7"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_label_wizard__format__4x12
+msgid "4 x 12"
+msgstr "4 × 12"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_label_wizard__format__4x7
+msgid "4 x 7"
+msgstr "4 × 7"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+msgid "<strong>Barcode:</strong>"
+msgstr "<strong>الباركود:</strong>"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+msgid "<strong>Current Employee:</strong>"
+msgstr "<strong>الموظف الحالي:</strong>"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+msgid "<strong>Serial Number:</strong>"
+msgstr "<strong>الرقم التسلسلي:</strong>"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__asset_id
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__asset_id
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Asset"
+msgstr "الأصل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_hr_department__asset_count
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_hr_employee__asset_count
+msgid "Asset Count"
+msgstr "عدد الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.report,name:nexa_asset_tracking.action_asset_label_report
+msgid "Asset Label"
+msgstr "ملصق الأصل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model,name:nexa_asset_tracking.model_nexa_asset_label_wizard
+msgid "Asset Label Printing Wizard"
+msgstr "معالج طباعة ملصقات الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_asset_tracking_root
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Asset Tracking"
+msgstr "تتبع الأصول"
+
+#. module: nexa_asset_tracking
+#: model:res.groups,name:nexa_asset_tracking.group_asset_tracking_manager
+msgid "Asset Tracking Manager"
+msgstr "مدير تتبع الأصول"
+
+#. module: nexa_asset_tracking
+#: model:res.groups,name:nexa_asset_tracking.group_asset_tracking_user
+msgid "Asset Tracking User"
+msgstr "مستخدم تتبع الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.model,name:nexa_asset_tracking.model_nexa_asset_transfer
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_form
+msgid "Asset Transfer"
+msgstr "نقل الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.report,name:nexa_asset_tracking.action_asset_transfer_history_report
+msgid "Asset Transfer History"
+msgstr "سجل نقل الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.report,name:nexa_asset_tracking.action_asset_transfer_report
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+msgid "Asset Transfer Report"
+msgstr "تقرير نقل الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.model,name:nexa_asset_tracking.model_nexa_asset_transfer_wizard
+msgid "Asset Transfer Wizard"
+msgstr "معالج نقل الأصول"
+
+#. module: nexa_asset_tracking
+#. odoo-python
+#: code:addons/nexa_asset_tracking/models/asset_transfer.py:0
+msgid "Asset transferred successfully."
+msgstr "تم نقل الأصل بنجاح."
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.actions.act_window,help:nexa_asset_tracking.action_asset_transfer
+msgid ""
+"Asset transfers will appear here when assets are moved between employees or "
+"departments."
+msgstr "ستظهر عمليات نقل الأصول هنا عند نقل الأصول بين الموظفين أو الأقسام."
+
+#. module: nexa_asset_tracking
+#: model:ir.model,name:nexa_asset_tracking.model_account_asset
+msgid "Asset/Revenue Recognition"
+msgstr "إثبات الأصل/الإيرادات"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__asset_ids
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_asset
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_asset_tracking_assets
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_department_form_inherit_asset
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_employee_form_inherit_asset
+msgid "Assets"
+msgstr "الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.act_window,name:nexa_asset_tracking.action_asset_transfer
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_accounting_asset_transfer_history
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "Assets Transfer History"
+msgstr "سجل نقل الأصول"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Assets Transfer History Search"
+msgstr "بحث في سجل نقل الأصول"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__assign_to_type
+msgid "Assign To"
+msgstr "تعيين إلى"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_hr_department__asset_ids
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_hr_employee__asset_ids
+msgid "Assigned Assets"
+msgstr "الأصول المعينة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__assigned_date
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Assigned Date"
+msgstr "تاريخ التعيين"
+
+#. module: nexa_asset_tracking
+#. odoo-python
+#: code:addons/nexa_asset_tracking/models/asset_transfer.py:0
+msgid "Assigned Date must be greater than the previous Assigned Date (%s)."
+msgstr "يجب أن يكون تاريخ التعيين أكبر من تاريخ التعيين السابق (%s)."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__department_id
+msgid "Assigned Department"
+msgstr "القسم المعين"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__employee_id
+msgid "Assigned Employee"
+msgstr "الموظف المعين"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__assigned_to_type
+msgid "Assigned To Type"
+msgstr "نوع المعين له"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_search_inherit
+msgid "Assigned to Department"
+msgstr "معين للقسم"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_search_inherit
+msgid "Assigned to Employee"
+msgstr "معين للموظف"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Assignee Type"
+msgstr "نوع المعين له"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__barcode
+msgid "Barcode"
+msgstr "الباركود"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.constraint,message:nexa_asset_tracking.constraint_account_asset_unique_barcode
+msgid "Barcode must be unique!"
+msgstr "يجب أن يكون الباركود فريداً!"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Choose Labels Layout"
+msgstr "اختر تصميم الملصقات"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Click Generate Barcode if empty"
+msgstr "انقر فوق إنشاء باركود إذا كان فارغًا"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Comments under the barcode"
+msgstr "تعليقات تحت الباركود"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__company_id
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Company"
+msgstr "الشركة"
+
+#. module: nexa_asset_tracking
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_asset_tracking_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__create_uid
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__create_uid
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__create_uid
+msgid "Created by"
+msgstr "تم إنشاؤه بواسطة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__create_date
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__create_date
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__current_assignee
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__current_assignee
+msgid "Current Assignee"
+msgstr "المعين له الحالي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__current_type
+msgid "Current Type"
+msgstr "النوع الحالي"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: nexa_asset_tracking
+#: model:ir.model,name:nexa_asset_tracking.model_hr_department
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__department_id
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__account_asset__assigned_to_type__department
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer__from_type__department
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer__to_type__department
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer_wizard__assign_to_type__department
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer_wizard__current_type__department
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Department"
+msgstr "القسم"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Discard"
+msgstr "تجاهل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__display_name
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__display_name
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_label_wizard__format__dymo
+msgid "Dymo"
+msgstr "دايمو"
+
+#. module: nexa_asset_tracking
+#: model:ir.model,name:nexa_asset_tracking.model_hr_employee
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__employee_id
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__account_asset__assigned_to_type__employee
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer__from_type__employee
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer__to_type__employee
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer_wizard__assign_to_type__employee
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer_wizard__current_type__employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_form
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Enter additional notes..."
+msgstr "أدخل ملاحظات إضافية..."
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Enter serial number"
+msgstr "أدخل الرقم التسلسلي"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_form
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Enter transfer reason..."
+msgstr "أدخل سبب النقل..."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__extra_content
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Extra Content"
+msgstr "محتوى إضافي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font awesome مثال: fa-tasks"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__format
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Format"
+msgstr "التنسيق"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_form
+msgid "From"
+msgstr "من"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__from_department_id
+msgid "From Department"
+msgstr "من القسم"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__from_employee_id
+msgid "From Employee"
+msgstr "من الموظف"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__from_type
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "From Type"
+msgstr "من نوع"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Generate"
+msgstr "إنشاء"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+msgid "Generated on"
+msgstr "تم إنشاؤه في"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__id
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__id
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_exception_icon
+msgid "Icon"
+msgstr "أيقونة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، فإن الرسائل الجديدة تتطلب انتباهك."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__message_has_error
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، فإن بعض الرسائل بها خطأ في التسليم."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_is_follower
+msgid "Is Follower"
+msgstr "هل هو متابع"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Last Month"
+msgstr "الشهر الماضي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__last_transfer_date
+msgid "Last Transfer Date"
+msgstr "تاريخ آخر نقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__write_uid
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__write_uid
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__write_date
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__write_date
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "My Company"
+msgstr "شركتي"
+
+#. module: nexa_asset_tracking
+#. odoo-python
+#: code:addons/nexa_asset_tracking/models/asset_transfer.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "New Assig..."
+msgstr "المعين الجد..."
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+msgid "New Assign Date"
+msgstr "تاريخ التعيين الجديد"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "New Department"
+msgstr "القسم الجديد"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "New Employee"
+msgstr "الموظف الجديد"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.actions.act_window,help:nexa_asset_tracking.action_asset_transfer
+msgid "No asset transfers found!"
+msgstr "لم يتم العثور على عمليات نقل للأصول!"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_label_report
+msgid "No assets found to print labels for."
+msgstr "لم يتم العثور على أصول لطباعة ملصقات لها."
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+msgid "No transfer history available for this asset."
+msgstr "لا يوجد سجل نقل متاح لهذا الأصل."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__notes
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "OLD ASSIGNED INFO"
+msgstr "معلومات التعيين القديمة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__old_assigned_date
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Old Assign Date"
+msgstr "تاريخ التعيين القديم"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "Old Assign..."
+msgstr "التعيين القد..."
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Old Department"
+msgstr "القسم القديم"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Old Employee"
+msgstr "الموظف القديم"
+
+#. module: nexa_asset_tracking
+#. odoo-python
+#: code:addons/nexa_asset_tracking/models/asset_transfer.py:0
+msgid "Please select a department."
+msgstr "يرجى اختيار قسم."
+
+#. module: nexa_asset_tracking
+#. odoo-python
+#: code:addons/nexa_asset_tracking/models/asset_transfer.py:0
+msgid "Please select an employee."
+msgstr "يرجى اختيار موظف."
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.act_window,name:nexa_asset_tracking.action_asset_label_wizard
+msgid "Print Asset Labels"
+msgstr "طباعة ملصقات الأصول"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Print Asset Transfer History Report"
+msgstr "طباعة تقرير سجل نقل الأصول"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Print Label"
+msgstr "طباعة الملصق"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Print Transfer History"
+msgstr "طباعة سجل النقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_label_wizard__quantity
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_label_wizard_form
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Quick Print Label"
+msgstr "طباعة سريعة للملصق"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+msgid "Reason"
+msgstr "السبب"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__serial_number
+msgid "Serial Number"
+msgstr "الرقم التسلسلي"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "الحالة بناءً على الأنشطة\nمتأخر: لقد فات تاريخ الاستحقاق بالفعل\nاليوم: تاريخ النشاط هو اليوم\nمخطط له: أنشطة مستقبلية."
+
+#. module: nexa_asset_tracking
+#. odoo-python
+#: code:addons/nexa_asset_tracking/models/asset_transfer.py:0
+msgid "Success"
+msgstr "نجاح"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "TRANSFER INFO"
+msgstr "معلومات النقل"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "This Month"
+msgstr "هذا الشهر"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_form
+msgid "To"
+msgstr "إلى"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__to_department_id
+msgid "To Department"
+msgstr "إلى القسم"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__to_employee_id
+msgid "To Employee"
+msgstr "إلى الموظف"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__to_type
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "To Type"
+msgstr "إلى نوع"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Transfer"
+msgstr "نقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.actions.act_window,name:nexa_asset_tracking.action_asset_transfer_wizard
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_wizard_form
+msgid "Transfer Asset"
+msgstr "نقل الأصل"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+msgid "Transfer By"
+msgstr "تم النقل بواسطة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__transfer_date
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__transfer_date
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Transfer Date"
+msgstr "تاريخ النقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_account_asset__transfer_ids
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_asset_transfer
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_history_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+msgid "Transfer History"
+msgstr "سجل النقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__reason
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer_wizard__reason
+msgid "Transfer Reason"
+msgstr "سبب النقل"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+msgid "Transfer Ref"
+msgstr "مرجع النقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__name
+msgid "Transfer Reference"
+msgstr "مرجع النقل"
+
+#. module: nexa_asset_tracking
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_form_inherit
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_list
+msgid "Transfer by"
+msgstr "تم النقل بواسطة"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__transferred_by
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_asset_transfer_search
+msgid "Transferred By"
+msgstr "تم النقل بواسطة"
+
+#. module: nexa_asset_tracking
+#: model:ir.ui.menu,name:nexa_asset_tracking.menu_asset_tracking_transfers
+msgid "Transfers"
+msgstr "عمليات النقل"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_label_wizard__extra_content
+msgid "Type \"/\" for commands"
+msgstr "اكتب \"/\" للأوامر"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء في السجل."
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__account_asset__assigned_to_type__unassigned
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer__from_type__unassigned
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer__to_type__unassigned
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer_wizard__assign_to_type__unassigned
+#: model:ir.model.fields.selection,name:nexa_asset_tracking.selection__nexa_asset_transfer_wizard__current_type__unassigned
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.asset_transfer_document
+#: model_terms:ir.ui.view,arch_db:nexa_asset_tracking.view_account_asset_search_inherit
+msgid "Unassigned"
+msgstr "غير معين"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,field_description:nexa_asset_tracking.field_nexa_asset_transfer__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع الإلكتروني"
+
+#. module: nexa_asset_tracking
+#: model:ir.model.fields,help:nexa_asset_tracking.field_nexa_asset_transfer__website_message_ids
+msgid "Website communication history"
+msgstr "سجل اتصالات الموقع الإلكتروني"

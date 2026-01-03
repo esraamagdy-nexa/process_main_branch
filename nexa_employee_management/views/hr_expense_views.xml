@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Expense Search View -->
+        <record id="view_expense_filter_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.expense.search.inherit.nexa</field>
+            <field name="model">hr.expense</field>
+            <field name="inherit_id" ref="hr_expense.hr_expense_view_search"/>
+            <field name="arch" type="xml">
+                <!-- Add search by employee barcode (Badge ID) -->
+                <xpath expr="//field[@name='employee_id']" position="after">
+                    <field name="employee_barcode_int"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Expense Sheet Form View -->
+        <record id="view_hr_expense_sheet_form_inherit_nexa" model="ir.ui.view">
+            <field name="name">hr.expense.sheet.form.inherit.nexa</field>
+            <field name="model">hr.expense.sheet</field>
+            <field name="inherit_id" ref="hr_expense.view_hr_expense_sheet_form"/>
+            <field name="arch" type="xml">
+                <!-- Add analytic_distribution field after user_id -->
+                <xpath expr="//field[@name='user_id']" position="after">
+                    <field name="analytic_distribution" widget="analytic_distribution"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Expense Report Template -->
+        <template id="report_expense_sheet_inherit_nexa" inherit_id="hr_expense.report_expense_sheet">
+            <!-- Add analytic distribution column header -->
+            <xpath expr="//th[@class='text-start'][2]" position="after">
+                <th class="text-start">Analytic Distribution</th>
+            </xpath>
+            
+            <!-- Add analytic distribution column data -->
+            <xpath expr='//td[@t-att-class="&apos;text-start&apos; + (&apos; o_overflow&apos; if len(line.name) > 30 else &apos;&apos;)"]' position="after">
+                <td class="text-start">
+                    <span t-out="line.get_analytic_distribution_display()">Analytic Distribution</span>
+                </td>
+            </xpath>
+        </template>
+    </data>
+</odoo>

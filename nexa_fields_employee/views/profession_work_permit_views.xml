@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Profession Work Permit Form View -->
+        <record id="view_profession_work_permit_form" model="ir.ui.view">
+            <field name="name">profession.work.permit.form</field>
+            <field name="model">profession.work.permit</field>
+            <field name="arch" type="xml">
+                <form string="Profession - Work Permit">
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button name="action_view_linked_employees" 
+                                    type="object" 
+                                    class="oe_stat_button" 
+                                    icon="fa-users"
+                                    string="Employees"
+                                    invisible="employee_count == 0">
+                                <field name="employee_count" widget="statinfo" string="Employees"/>
+                            </button>
+                        </div>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="Profession Name"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group string="Profession Details">
+                                <field name="department" placeholder="Department"/>
+                                <field name="job_location" placeholder="Job Location"/>
+                            </group>
+                            <group string="Company Information">
+                                <field name="company_id" placeholder="Company Name"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter class="oe_chatter">
+                        <field name="message_follower_ids"/>
+                        <field name="activity_ids"/>
+                        <field name="message_ids"/>
+                    </chatter>
+                </form>
+            </field>
+        </record>
+
+        <!-- Profession Work Permit Tree View -->
+        <record id="view_profession_work_permit_tree" model="ir.ui.view">
+            <field name="name">profession.work.permit.tree</field>
+            <field name="model">profession.work.permit</field>
+            <field name="arch" type="xml">
+                <list string="Profession - Work Permits">
+                    <field name="name"/>
+                    <field name="department"/>
+                    <field name="job_location"/>
+                    <field name="company_id"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- Profession Work Permit Search View -->
+        <record id="view_profession_work_permit_search" model="ir.ui.view">
+            <field name="name">profession.work.permit.search</field>
+            <field name="model">profession.work.permit</field>
+            <field name="arch" type="xml">
+                <search string="Search Profession - Work Permits">
+                    <!-- Search Fields -->
+                    <field name="name" string="Profession Name"/>
+                    <field name="department" string="Department"/>
+                    <field name="job_location" string="Job Location"/>
+                    <field name="company_id" string="Company"/>
+                    
+                    <!-- Filters -->
+                    <filter string="All Professions" name="all_professions" domain="[]"/>
+                    
+                    <!-- Group By Options -->
+                    <group expand="0" string="Group By">
+                        <filter string="Department" name="group_by_department" context="{'group_by': 'department'}"/>
+                        <filter string="Company" name="group_by_company" context="{'group_by': 'company_id'}"/>
+                        <filter string="Profession Name" name="group_by_name" context="{'group_by': 'name'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <!-- Profession Work Permit Action -->
+        <record id="action_profession_work_permit" model="ir.actions.act_window">
+            <field name="name">Profession - Work Permit</field>
+            <field name="res_model">profession.work.permit</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'search_default_all_professions': 1}</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Create your first profession work permit!
+                </p>
+                <p>
+                    Profession work permits define job titles, departments, locations, and companies for employee work permits.
+                    Each profession should have clear details for official documentation.
+                </p>
+            </field>
+        </record>
+    </data>
+</odoo>

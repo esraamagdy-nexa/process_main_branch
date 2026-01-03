@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="salary_transfer_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; font-size: 14px;">
+
+                        <div style="text-align: center; margin: 20px 0;">
+                            <h3 style="margin: 5px 0;">طلب تحويل راتب</h3>
+                            <h4 style="margin: 5px 0;">Salary Transfer Form</h4>
+                        </div>
+
+                        <div style="border: 2px solid #000; padding: 5px; margin: 3px 0;">
+                            <div class="row">
+                                <div class="col-6">
+                                    <span>Date :
+                                        <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                    </span>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <span>التاريخ :</span>
+                                    <t t-esc="datetime.datetime.now().strftime('%Y/%m/%d')"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <table style="width: 100%; border: 2px solid #000; margin: 10px 0;">
+                            <tr>
+                                <td style="width: 16%; padding: 5px; border: 1px solid #000; text-align: left;">Emp. No
+                                    :
+                                </td>
+                                <td style="width: 17%; padding: 5px; border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.barcode"/>
+                                </td>
+                                <td style="width: 17%; padding: 5px; border: 1px solid #000; text-align: right; direction: rtl;">
+                                    رقم الموظف :
+                                </td>
+                                <td style="width: 16%; padding: 5px; border: 1px solid #000; text-align: left;">Name :
+                                </td>
+                                <td style="width: 17%; padding: 5px; border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.employee_id.name"/>
+                                </td>
+                                <td style="width: 17%; padding: 5px; border: 1px solid #000; text-align: right; direction: rtl;">
+                                    الإسم :
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 5px; border: 1px solid #000; text-align: left;">Dept. :</td>
+                                <td style="padding: 5px; border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.department_id.name"/>
+                                </td>
+                                <td style="padding: 5px; border: 1px solid #000; text-align: right; direction: rtl;">
+                                    الإدارة :
+                                </td>
+                                <td style="padding: 5px; border: 1px solid #000; text-align: left;">Title :</td>
+                                <td style="padding: 5px; border: 1px solid #000; text-align: center;">
+                                    <t t-esc="o.job_id.name"/>
+                                </td>
+                                <td style="padding: 5px; border: 1px solid #000; text-align: right; direction: rtl;">
+                                    الوظيفة :
+                                </td>
+                            </tr>
+                        </table>
+
+                        <div class="row" style="margin: 20px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <div>Kindly transfer my salary according to the following :</div>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div>يرجى التكرم بتحويل راتبي وفقا لما يلي :</div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <div>Bank :</div>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div>البنك :</div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <div>Branch :</div>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div>الفرع :</div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <div>Account # :</div>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div>رقم الحساب :</div>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 5px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <div>Starting :</div>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div>إبتداء من :</div>
+                            </div>
+                        </div>
+
+
+                        <div class="row" style="margin: 20px 0;">
+                            <div class="col-2">
+                            </div>
+                            <div class="col-2" style="text-align: left;">
+                                <div>Employee Sign :</div>
+                            </div>
+                            <div class="col-4">
+                            </div>
+                            <div class="col-2" style="text-align: right; direction: rtl;">
+                                <div>توقيع الموظف :</div>
+                            </div>
+                            <div class="col-2">
+                            </div>
+                        </div>
+
+                        <div style="border: 2px solid #000; margin: 20px 0;">
+                            <div style="text-align: center;">
+                                <strong>For Authorized Person Use Only</strong>
+                                <strong style="padding: 0 20px;">لإستعمال المختصين</strong>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-6" style="text-align: left;">
+                                <div>Personnel Div. Comments :</div>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div>ملاحظات قسم شؤون الموظفين :</div>
+                            </div>
+                        </div>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <div class="row" style="margin: 10px 0;">
+                            <div class="col-1">
+                            </div>
+                            <div class="col-3" style="text-align: left;">
+                                <div>Division Incharge Sign :</div>
+                            </div>
+                            <div class="col-4">
+                            </div>
+                            <div class="col-3" style="text-align: right; direction: rtl;">
+                                <div>توقيع مسؤول القسم :</div>
+                            </div>
+                            <div class="col-1">
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

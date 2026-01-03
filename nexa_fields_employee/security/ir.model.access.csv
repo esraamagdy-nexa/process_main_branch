@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_employee_sponsor_user,employee.sponsor.user,model_employee_sponsor,hr.group_hr_user,1,1,1,1
+access_employee_sponsor_manager,employee.sponsor.manager,model_employee_sponsor,hr.group_hr_manager,1,1,1,1
+access_profession_work_permit_user,profession.work.permit.user,model_profession_work_permit,hr.group_hr_user,1,1,1,1
+access_profession_work_permit_manager,profession.work.permit.manager,model_profession_work_permit,hr.group_hr_manager,1,1,1,1

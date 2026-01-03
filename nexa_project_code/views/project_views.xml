@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Project Form View -->
+        <record id="view_project_form_inherit_code" model="ir.ui.view">
+            <field name="name">project.project.form.inherit.code</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.edit_project"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='label_tasks']" position="before">
+                    <field name="code"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Project Tree View -->
+        <record id="view_project_tree_inherit_code" model="ir.ui.view">
+            <field name="name">project.project.tree.inherit.code</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.view_project"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='display_name']" position="before">
+                    <field name="code"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Project Kanban View -->
+        <record id="view_project_kanban_inherit_code" model="ir.ui.view">
+            <field name="name">project.project.kanban.inherit.code</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.view_project_kanban"/>
+            <field name="arch" type="xml">
+                <xpath expr="//span[@name='partner_name']" position="before">
+                    <span name="project_code" class="text-muted d-flex align-items-baseline">
+                        <span class="fa fa-tag me-2" aria-label="Project Code" title="Project Code"></span>
+                        <field class="text-truncate" name="code"/>
+                    </span>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Quick Create Project Form -->
+        <record id="quick_create_project_form_inherit_code" model="ir.ui.view">
+            <field name="name">project.form.quick_create.inherit.code</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.quick_create_project_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="code" string="Project Code" placeholder="e.g. PRJ00001"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Simplified Project Form -->
+        <record id="project_project_view_form_simplified_inherit_code" model="ir.ui.view">
+            <field name="name">project.project.view.form.simplified.inherit.code</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.project_project_view_form_simplified"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <group>
+                        <field name="code" string="Project Code" placeholder="e.g. PRJ00001"/>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo> 

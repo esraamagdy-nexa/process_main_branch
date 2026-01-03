@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="stock_picking_type_spare_parts_view_form_inherit" model="ir.ui.view">
+        <field name="name">stock.picking.type.spare.parts.form.inherit</field>
+        <field name="model">stock.picking.type</field>
+        <field name="inherit_id" ref="stock.view_picking_type_form"/>
+        <field name="arch" type="xml">
+            <field name="move_type" position="after">
+                <field name="is_spare_parts"/>
+                <field name="is_gl"/>
+            </field>
+        </field>
+    </record>
+
+</odoo>

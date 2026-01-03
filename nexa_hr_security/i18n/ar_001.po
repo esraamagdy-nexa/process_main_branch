@@ -1,0 +1,251 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_hr_security
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-24 07:54+0000\n"
+"PO-Revision-Date: 2025-11-24 10:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_hr_security
+#: model:res.groups,comment:nexa_hr_security.group_hr_employee
+msgid "Employees can view only their own records"
+msgstr "يمكن للموظفين عرض سجلاتهم الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:res.groups,name:nexa_hr_security.group_hr_admin
+msgid "HR Admin"
+msgstr "مدير الموارد البشرية"
+
+#. module: nexa_hr_security
+#: model:res.groups,comment:nexa_hr_security.group_hr_admin
+msgid "HR Admins can view all records for all employees"
+msgstr "يمكن لمديري الموارد البشرية عرض جميع السجلات لجميع الموظفين"
+
+#. module: nexa_hr_security
+#: model:res.groups,name:nexa_hr_security.group_hr_employee
+msgid "HR Employee"
+msgstr "موظف الموارد البشرية"
+
+#. module: nexa_hr_security
+#: model:res.groups,name:nexa_hr_security.group_hr_manager
+msgid "HR Manager"
+msgstr "مدير الموارد البشرية (قسم)"
+
+#. module: nexa_hr_security
+#: model:ir.module.category,name:nexa_hr_security.module_category_nexa_hr_security
+msgid "HR Security"
+msgstr "أمان الموارد البشرية"
+
+#. module: nexa_hr_security
+#: model:ir.module.category,description:nexa_hr_security.module_category_nexa_hr_security
+msgid "HR Security Groups for Employee, Manager, and Admin access"
+msgstr "مجموعات أمان الموارد البشرية للوصول للموظف والمدير والمسؤول"
+
+#. module: nexa_hr_security
+#: model:res.groups,comment:nexa_hr_security.group_hr_manager
+msgid "Managers can view all records in their department"
+msgstr "يمكن للمديرين عرض جميع السجلات في قسمهم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_employee_rule_employee
+msgid "HR Employee: Own Records Only"
+msgstr "موظف الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_employee_rule_manager
+msgid "HR Employee: Department Records"
+msgstr "موظف الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_employee_rule_admin
+msgid "HR Employee: All Records"
+msgstr "موظف الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_contract_rule_employee
+msgid "HR Contract: Own Records Only"
+msgstr "عقد الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_contract_rule_manager
+msgid "HR Contract: Department Records"
+msgstr "عقد الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_contract_rule_admin
+msgid "HR Contract: All Records"
+msgstr "عقد الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_leave_rule_employee
+msgid "HR Leave: Own Records Only"
+msgstr "إجازة الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_leave_rule_manager
+msgid "HR Leave: Department Records"
+msgstr "إجازة الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_leave_rule_admin
+msgid "HR Leave: All Records"
+msgstr "إجازة الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_attendance_rule_employee
+msgid "HR Attendance: Own Records Only"
+msgstr "حضور الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_attendance_rule_manager
+msgid "HR Attendance: Department Records"
+msgstr "حضور الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_attendance_rule_admin
+msgid "HR Attendance: All Records"
+msgstr "حضور الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_employee_loan_rule_employee
+msgid "HR Employee Loan: Own Records Only"
+msgstr "قرض موظف الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_employee_loan_rule_manager
+msgid "HR Employee Loan: Department Records"
+msgstr "قرض موظف الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_employee_loan_rule_admin
+msgid "HR Employee Loan: All Records"
+msgstr "قرض موظف الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_loan_installment_rule_employee
+msgid "HR Loan Installment: Own Records Only"
+msgstr "قسط قرض الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_loan_installment_rule_manager
+msgid "HR Loan Installment: Department Records"
+msgstr "قسط قرض الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_loan_installment_rule_admin
+msgid "HR Loan Installment: All Records"
+msgstr "قسط قرض الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_clearance_request_rule_employee
+msgid "HR Clearance Request: Own Records Only"
+msgstr "طلب تسوية الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_clearance_request_rule_manager
+msgid "HR Clearance Request: Department Records"
+msgstr "طلب تسوية الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_clearance_request_rule_admin
+msgid "HR Clearance Request: All Records"
+msgstr "طلب تسوية الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_clearance_line_rule_employee
+msgid "HR Clearance Line: Own Records Only"
+msgstr "سطر تسوية الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_clearance_line_rule_manager
+msgid "HR Clearance Line: Department Records"
+msgstr "سطر تسوية الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_clearance_line_rule_admin
+msgid "HR Clearance Line: All Records"
+msgstr "سطر تسوية الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.employee_transfer_rule_employee
+msgid "Employee Transfer: Own Records Only"
+msgstr "نقل الموظف: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.employee_transfer_rule_manager
+msgid "Employee Transfer: Department Records"
+msgstr "نقل الموظف: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.employee_transfer_rule_admin
+msgid "Employee Transfer: All Records"
+msgstr "نقل الموظف: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.nexa_hr_salary_modification_rule_employee
+msgid "HR Salary Modification: Own Records Only"
+msgstr "تعديل راتب الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.nexa_hr_salary_modification_rule_manager
+msgid "HR Salary Modification: Department Records"
+msgstr "تعديل راتب الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.nexa_hr_salary_modification_rule_admin
+msgid "HR Salary Modification: All Records"
+msgstr "تعديل راتب الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_payslip_rule_employee
+msgid "HR Payslip: Own Records Only"
+msgstr "كشف راتب الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_payslip_rule_manager
+msgid "HR Payslip: Department Records"
+msgstr "كشف راتب الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_payslip_rule_admin
+msgid "HR Payslip: All Records"
+msgstr "كشف راتب الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_payslip_run_rule_employee
+msgid "HR Payslip Run: Own Records Only"
+msgstr "تشغيل كشف راتب الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_payslip_run_rule_manager
+msgid "HR Payslip Run: Department Records"
+msgstr "تشغيل كشف راتب الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_payslip_run_rule_admin
+msgid "HR Payslip Run: All Records"
+msgstr "تشغيل كشف راتب الموارد البشرية: جميع السجلات"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_appraisal_rule_employee
+msgid "HR Appraisal: Own Records Only"
+msgstr "تقييم الموارد البشرية: السجلات الخاصة فقط"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_appraisal_rule_manager
+msgid "HR Appraisal: Department Records"
+msgstr "تقييم الموارد البشرية: سجلات القسم"
+
+#. module: nexa_hr_security
+#: model:ir.rule,name:nexa_hr_security.hr_appraisal_rule_admin
+msgid "HR Appraisal: All Records"
+msgstr "تقييم الموارد البشرية: جميع السجلات"

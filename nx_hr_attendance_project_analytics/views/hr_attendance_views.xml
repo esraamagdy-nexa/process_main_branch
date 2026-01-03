@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="hr_attendance_view_form_inherit" model="ir.ui.view">
+            <field name="name">hr.attendance.view.form.inherit</field>
+            <field name="model">hr.attendance</field>
+            <field name="inherit_id" ref="hr_attendance.hr_attendance_view_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//sheet/group/group/group[1]" position="after">
+                    <group>
+                        <field name="project_id"/>
+                        <field name="analytic_precision" invisible="1"/>
+                        <field name="analytic_distribution" widget="analytic_distribution"/>
+                    </group>
+                </xpath>
+                <xpath expr="//header" position="before">
+                    <header>
+                        <field name="state" widget="statusbar" statusbar_visible="to_approve,approved,refused"/>
+                    </header>
+                </xpath>
+                <xpath expr="//field[@name='worked_hours']" position="replace">
+                    <label for="worked_hours"/>
+                    <div class="o_row">
+                        <field name="worked_hours" string="Worked Time" widget="float_time" class="o_hr_narrow_field-4"
+                        />
+                        <button class="oe_stat_button" string="Approve"
+                                invisible="state == 'approved'"
+                                name="action_approve" icon="fa-check" type="object"/>
+                        <button class="oe_stat_button" string="Refuse"
+                                invisible="state == 'refused'"
+                                name="action_refuse" icon="fa-times" type="object"/>
+                    </div>
+                </xpath>
+
+                <!--                <xpath expr="//button[@name='action_approve_overtime']" position="replace">-->
+                <!--                    <button class="oe_stat_button" string="Approve"-->
+                <!--                            invisible="overtime_status not in ['to_approve', 'refused'] or no_validated_overtime_hours or state != 'approved'"-->
+                <!--                            name="action_approve_overtime" icon="fa-check" type="object"/>-->
+                <!--                </xpath>-->
+
+                <!--                <xpath expr="//button[@name='action_refuse_overtime']" position="replace">-->
+                <!--                    <button class="oe_stat_button" string="Refuse"-->
+                <!--                            invisible="overtime_status not in ['to_approve', 'approved'] or no_validated_overtime_hours or state != 'approved'"-->
+                <!--                            name="action_refuse_overtime" icon="fa-times" type="object"/>-->
+
+                <!--                </xpath>-->
+
+                <xpath expr="//form/header/field[@name='overtime_status'][1]"
+                       position="attributes">
+                    <attribute name="invisible">no_validated_overtime_hours or state != 'approved'</attribute>
+                </xpath>
+
+                <xpath expr="//form/header/field[@name='overtime_status'][2]"
+                       position="attributes">
+                    <attribute name="invisible">not no_validated_overtime_hours or state != 'approved'</attribute>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_attendance_tree_inherit" model="ir.ui.view">
+            <field name="name">view.attendance.tree.inherit</field>
+            <field name="model">hr.attendance</field>
+            <field name="inherit_id" ref="hr_attendance.view_attendance_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//list/header/button[@name='action_approve_overtime']" position="before">
+                    <button class="btn-primary" string="Approve Working Hours" name="action_approve" type="object"/>
+                    <button class="btn-primary" string="Refuse Working Hours" name="action_refuse" type="object"/>
+                </xpath>
+                <xpath expr="//field[@name='worked_hours']" position="after">
+                    <field name="state" optional="hidden" widget="badge"
+                           decoration-warning="state == 'to_approve'"
+                           decoration-success="state == 'approved'"
+                           decoration-danger="state == 'refused'"/>
+                    <button class="oe_stat_button" string="Approve"
+                            invisible="state == 'approved'"
+                            name="action_approve" icon="fa-check" type="object"/>
+                    <button class="oe_stat_button" string="Refuse"
+                            invisible="state == 'refused'"
+                            name="action_refuse" icon="fa-times" type="object"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="hr_attendance_view_filter_inherit" model="ir.ui.view">
+            <field name="name">hr.attendance.view.filter.inherit</field>
+            <field name="model">hr.attendance</field>
+            <field name="inherit_id" ref="hr_attendance.hr_attendance_view_filter"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='employee_id']" position="replace">
+                    <field name="employee_id"
+                           filter_domain="['|', '|', '|',('employee_id.work_email', 'ilike', self), ('employee_id.name', 'ilike', self), ('employee_id.barcode', 'ilike', self), ('employee_id.name_english', 'ilike', self)]"/>
+                </xpath>
+
+                <xpath expr="//filter[@name='myteam']" position="after">
+                    <separator/>
+                    <filter name="working_hours_to_approve" string="Working Hours To Approve"
+                            domain="[('state', '=', 'to_approve')]"/>
+                    <filter name="has_project" string="Has Project"
+                            domain="[('project_id', '!=', False)]"/>
+                </xpath>
+
+                <xpath expr="//group[@expand='0']" position="inside">
+                    <separator/>
+                    <filter name="group_by_state" string="Working Hours State"
+                            context="{'group_by': 'state'}"/>
+                    <filter name="group_by_project" string="Project"
+                            context="{'group_by': 'project_id'}"/>
+                </xpath>
+
+                <xpath expr="//field[@name='department_id']" position="after">
+                    <field name="project_id" string="Project"/>
+                </xpath>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

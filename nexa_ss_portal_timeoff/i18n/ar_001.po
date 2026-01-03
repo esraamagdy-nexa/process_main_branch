@@ -1,0 +1,376 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_ss_portal_timeoff
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-03 09:02+0000\n"
+"PO-Revision-Date: 2025-12-03 09:02+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid ""
+"<i class=\"fa fa-arrow-left\"/>\n"
+"                        Back to My Requests"
+msgstr ""
+"<i class=\"fa fa-arrow-left\"/>\n"
+"العودة إلى طلباتي"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid ""
+"<i class=\"fa fa-check\"/>\n"
+"                            Submit Request"
+msgstr ""
+"<i class=\"fa fa-check\"/>\n"
+"إرسال طلب"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid ""
+"<i class=\"fa fa-edit\"/>\n"
+"                            Edit"
+msgstr ""
+"<i class=\"fa fa-edit\"/>\n"
+"تعديل"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid ""
+"<i class=\"fa fa-exclamation-circle me-2\"/>\n"
+"                        <strong>Error:</strong>"
+msgstr ""
+"<i class=\"fa fa-exclamation-circle me-2\"/>\n"
+"<strong>خطأ:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid ""
+"<i class=\"fa fa-plus\"/>\n"
+"                            New Time Off Request"
+msgstr ""
+"<i class=\"fa fa-plus\"/>\n"
+"طلب إجازة جديد"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+msgid ""
+"<i class=\"fa fa-save\"/>\n"
+"                            Save Changes"
+msgstr ""
+"<i class=\"fa fa-save\"/>\n"
+"حفظ التغييرات"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid ""
+"<i class=\"fa fa-times\"/>\n"
+"                            Cancel"
+msgstr ""
+"<i class=\"fa fa-times\"/>\n"
+"إلغاء"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid ""
+"<option value=\"\" disabled=\"disabled\" selected=\"selected\">Select a type...\n"
+"                                            </option>"
+msgstr ""
+"<option value=\"\" disabled=\"disabled\" selected=\"selected\">اختر نوعاً...\n"
+"</option>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+msgid "<option value=\"\" disabled=\"disabled\">Select a type...</option>"
+msgstr "<option value=\"\" disabled=\"disabled\">اختر نوعًا...</option>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "<strong>Custom Hours</strong>"
+msgstr "<strong>ساعات مخصصة</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Date:</strong>"
+msgstr "<strong>التاريخ:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Description:</strong>"
+msgstr "<strong>الوصف:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Duration Type:</strong>"
+msgstr "<strong>نوع المدة:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Employee:</strong>"
+msgstr "<strong>الموظف:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>From:</strong>"
+msgstr "<strong>من:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Period:</strong>"
+msgstr "<strong>الفترة:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Time Off Type:</strong>"
+msgstr "<strong>نوع الإجازة:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>To:</strong>"
+msgstr "<strong>إلى:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "<strong>Total Duration:</strong>"
+msgstr "<strong>المدة الإجمالية:</strong>"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Afternoon"
+msgstr "بعد الظهر"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Close"
+msgstr "يغلق"
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Create/View Your Time Off Requests"
+msgstr "إنشاء/عرض طلبات إجازتك"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "Custom Hours"
+msgstr "ساعات مخصصة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Date:"
+msgstr "تاريخ:"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "Day"
+msgstr "يوم"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Days"
+msgstr "أيام"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Delete"
+msgstr "يمسح"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Description:"
+msgstr "وصف:"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Duration"
+msgstr "مدة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Duration Type:"
+msgstr "نوع المدة:"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+msgid "Edit Time Off Request"
+msgstr "تعديل طلب الإجازة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Error creating time off request: %s"
+msgstr "حدث خطأ أثناء إنشاء طلب إجازة: %s"
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Error updating time off request: %s"
+msgstr "حدث خطأ أثناء تحديث طلب الإجازة: %s"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "From:"
+msgstr "من:"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Full Day"
+msgstr "يوم كامل"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Half Day"
+msgstr "نصف يوم"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "Hour"
+msgstr "ساعة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "Hours"
+msgstr "ساعات"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Morning"
+msgstr "صباحا"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "My Time Off Requests"
+msgstr "طلبات إجازتي"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "New Time Off Request"
+msgstr "طلب إجازة جديد"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "No time off requests yet."
+msgstr "لا توجد طلبات إجازة حتى الآن."
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Optional reason for leave"
+msgstr "سبب اختياري للإجازة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Period:"
+msgstr "فترة:"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Status"
+msgstr "حالة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "Time Off Request Details"
+msgstr "تفاصيل طلب الإجازة"
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Time Off Requests"
+msgstr "طلبات الإجازة"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "Time Off Type:"
+msgstr "نوع الإجازة:"
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Time Off request deleted."
+msgstr "تم حذف طلب الإجازة."
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Time off request updated successfully."
+msgstr "تم تحديث طلب إيقاف التشغيل بنجاح."
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "To:"
+msgstr "ل:"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_list
+msgid "Type"
+msgstr "نوع"
+
+#. module: nexa_ss_portal_timeoff
+#. odoo-python
+#: code:addons/nexa_ss_portal_timeoff/controllers/portal_time_off.py:0
+msgid "Your time off request has been created successfully."
+msgstr "لقد تم إنشاء طلب إجازتك بنجاح."
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "days"
+msgstr "الايام"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "hours"
+msgstr "ساعات"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_edit
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_form
+msgid "remaining)"
+msgstr "متبقي)"
+
+#. module: nexa_ss_portal_timeoff
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_timeoff.portal_my_timeoff_detail
+msgid "to"
+msgstr "ل"

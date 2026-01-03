@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_move_form_inherit_rental" model="ir.ui.view">
+        <field name="name">view.move.form.inherit.rental</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='invoice_line_ids']//field[@name='quantity']" position="after">
+                <field name="rental_days" optional="show" readonly="1"
+                       column_invisible="parent.is_rental_bill == False"/>
+                <field name="rental_unit_price" optional="show" readonly="1"
+                       column_invisible="parent.is_rental_bill == False"/>
+            </xpath>
+
+            <xpath expr="//field[@name='ref']" position="before">
+                <field name="is_rental_bill" invisible="1"/>
+            </xpath>
+
+            <xpath expr="//field[@name='ref']" position="attributes">
+                <attribute name="readonly">is_rental_bill</attribute>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

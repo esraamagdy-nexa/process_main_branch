@@ -1,0 +1,167 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_employee_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-02 07:29+0000\n"
+"PO-Revision-Date: 2025-11-02 09:38+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_contract_form_inherit_nexa
+msgid "<span class=\"ms-3\">/ month</span>"
+msgstr "<span class=\"ms-3\">/ شهر</span>"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+msgid "ANALYTIC ACCOUNT"
+msgstr "الحساب التحليلي"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields.selection,name:nexa_employee_management.selection__hr_employee__employee_status__absent
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+msgid "Absent"
+msgstr "غائب"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Analytic Account"
+msgstr "الحساب التحليلي"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_employee__barcode_int
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Badge ID"
+msgstr "رقم بطاقة العمل"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Bank Account"
+msgstr "الحساب البنكي"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_employee__contract_type_id
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+msgid "Contract Type"
+msgstr "نوع العقد"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_employee__employee_status
+msgid ""
+"Current status: In Leave (from hr_holidays is_absent), In Service "
+"(default), Absent (from future custom module)"
+msgstr ""
+"الحالة الحالية: في إجازة (من hr_holidays is_abent)، في الخدمة (افتراضي)، "
+"غائب (من الوحدة المخصصة المستقبلية)"
+
+#. module: nexa_employee_management
+#: model:ir.model,name:nexa_employee_management.model_hr_employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_contract__employee_barcode_int
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_expense__employee_barcode_int
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_leave__employee_barcode_int
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_contract_filter_inherit_nexa
+msgid "Employee Badge ID"
+msgstr "رقم بطاقة عمل الموظف"
+
+#. module: nexa_employee_management
+#: model:ir.model,name:nexa_employee_management.model_hr_contract
+msgid "Employee Contract"
+msgstr "عقد الموظف"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_employee__employee_status
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+msgid "Employee Status"
+msgstr "حالة الموظف"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_contract__employee_barcode_int
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_expense__employee_barcode_int
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_leave__employee_barcode_int
+msgid "Employee badge ID as integer for sorting and display"
+msgstr "معرف شارة الموظف كعدد صحيح للفرز والعرض"
+
+#. module: nexa_employee_management
+#: model:ir.model,name:nexa_employee_management.model_hr_expense
+msgid "Expense"
+msgstr "النفقة "
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "ID Number"
+msgstr "رقم الهوية"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields.selection,name:nexa_employee_management.selection__hr_employee__employee_status__in_leave
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+msgid "In Leave"
+msgstr "في الإجازة"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields.selection,name:nexa_employee_management.selection__hr_employee__employee_status__in_service
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_filter_inherit_nexa
+msgid "In Service"
+msgstr "في الخدمة"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_employee__barcode_int
+msgid "Integer representation of employee badge ID for sorting and display"
+msgstr "تمثيل عدد صحيح لمعرف شارة الموظف للفرز والعرض"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Passport Expiration Date"
+msgstr "تاريخ انتهاء صلاحية جواز السفر"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Passport Number"
+msgstr "رقم جواز السفر"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Sponsor File"
+msgstr "ملف الراعي"
+
+#. module: nexa_employee_management
+#: model:ir.model,name:nexa_employee_management.model_hr_leave
+msgid "Time Off"
+msgstr "الإجازات "
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,field_description:nexa_employee_management.field_hr_contract__total_salary
+msgid "Total Salary"
+msgstr "إجمالي الراتب"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_contract__total_salary
+msgid "Total salary including wage and allowances"
+msgstr "إجمالي الراتب بما في ذلك الأجور والمخصصات"
+
+#. module: nexa_employee_management
+#: model:ir.model.fields,help:nexa_employee_management.field_hr_employee__contract_type_id
+msgid "Type of employment contract from current contract"
+msgstr "نوع عقد العمل من العقد الحالي"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Work Permit Expiration Date"
+msgstr "تاريخ انتهاء صلاحية تصريح العمل"
+
+#. module: nexa_employee_management
+#: model_terms:ir.ui.view,arch_db:nexa_employee_management.view_employee_tree_inherit_nexa
+msgid "Work Permit Job"
+msgstr "وظيفة تصريح العمل"

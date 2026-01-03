@@ -1,0 +1,1233 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_hr_employee_termination
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-04 14:04+0000\n"
+"PO-Revision-Date: 2025-12-04 16:57+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.8\n"
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.report,print_report_name:nx_hr_employee_termination.action_termination_request_en_report
+msgid "'Termination Report - %s' % object.name"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.report,print_report_name:nx_hr_employee_termination.action_termination_request_ar_report
+msgid "'تقرير إنهاء الخدمة - %s' % object.name"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "<span class=\"o_stat_text\">Clearance</span>"
+msgstr "<span class=\"o_stat_text\">التخليص</span>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Department:</strong>"
+msgstr "<strong>القسم:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Employee Signature</strong>"
+msgstr "<strong>توقيع الموظف</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Employee:</strong>"
+msgstr "<strong>الموظف:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>HR Manager</strong>"
+msgstr "<strong>مدير الموارد البشرية</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Last Working Date:</strong>"
+msgstr "<strong>تاريخ آخر عمل:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Monthly Wage:</strong>"
+msgstr "<strong>الأجر الشهري:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Notes:</strong>"
+msgstr "<strong>ملاحظات:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Reason:</strong>"
+msgstr "<strong>السبب:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>Service Period:</strong>"
+msgstr "<strong>فترة الخدمة:</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "<strong>TOTAL SETTLEMENT</strong>"
+msgstr "<strong>التسوية الإجمالية</strong>"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>آخر يوم عمل:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>إجمالي التسوية</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>الراتب الشهري:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>القسم:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>الموظف:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>توقيع الموظف</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>سبب الإنهاء:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>مدة الخدمة:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>مدير الموارد البشرية</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "<strong>ملاحظات:</strong>"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Accounting"
+msgstr "الحسابات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_needaction
+msgid "Action Needed"
+msgstr "الإجراء مطلوب"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__active
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__active
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__active
+msgid "Active"
+msgstr "نشيط"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_employee__active_termination_id
+msgid "Active Termination"
+msgstr "الإنهاء النشط"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_ids
+msgid "Activities"
+msgstr "أنشطة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "رمز نوع النشاط"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Add Configuration Name..."
+msgstr "إضافة اسم التكوين..."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_type_form
+msgid "Add description..."
+msgstr "إضافة وصف..."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Add termination notes and details..."
+msgstr "أضف ملاحظات الإنهاء والتفاصيل..."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Additional Amounts"
+msgstr "مبلغ إضافي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__compensatory_bonus
+msgid "Additional Bonus"
+msgstr "مكافأة إضافية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__name
+msgid "Allowance"
+msgstr "بدل"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__allowance_line_ids
+msgid "Allowance Breakdown"
+msgstr "تفصيل المخصصات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__name
+msgid "Allowance Name"
+msgstr "اسم البدل"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Allowances"
+msgstr "البدلات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__allowance_ids
+msgid "Allowances to Include"
+msgstr "البدلات المشمولة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Allowances to Include in Calculation"
+msgstr "المخصصات التي يجب تضمينها في الحساب"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__amount
+msgid "Amount"
+msgstr "كمية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__apply_compensatory_bonus
+msgid "Apply Additional Bonus"
+msgstr "تطبيق مكافأة إضافية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__apply_gender_filter
+msgid "Apply Gender Filter"
+msgstr "تطبيق مرشح الجنس"
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.server,name:nx_hr_employee_termination.ir_cron_archive_terminated_employees_ir_actions_server
+msgid "Archive Terminated Employees"
+msgstr "أرشفة الموظفين المفصولين"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Base & Total Monthly Wage"
+msgstr "الأجر الأساسي والإجمالي الشهري"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__eos_base_amount
+msgid "Base Amount"
+msgstr "المبلغ الأساسي"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Base Benefit Amount"
+msgstr "مبلغ الاستفادة الأساسي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__base_wage
+msgid "Base Wage"
+msgstr "الأجر الأساسي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__compensatory_bonus_rate
+msgid "Bonus Rate"
+msgstr "معدل المكافأة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__calculation_method
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Calculation Method"
+msgstr "طريقة الحساب"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_eos_tier
+msgid "Calculation Tier"
+msgstr "مستوى الحساب"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__tier_ids
+msgid "Calculation Tiers"
+msgstr "مستويات الحساب"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Cancel"
+msgstr "يلغي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_termination__state__cancel
+msgid "Cancelled"
+msgstr "تم الإلغاء"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Cannot cancel completed termination."
+msgstr "لا يمكن إلغاء الإنهاء المكتمل."
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Cannot create journal entry: No amounts to process."
+msgstr "لا يمكن إنشاء إدخالات دفتر اليومية: لا توجد مبالغ لمعالجتها."
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__clearance_request_id
+msgid "Clearance Request"
+msgstr "طلب تصفية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__code
+msgid "Code"
+msgstr "شفرة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__company_id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__company_id
+msgid "Company"
+msgstr "شركة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Complete"
+msgstr "مكتمل"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_termination__state__done
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Completed"
+msgstr "مكتمل"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__rule_set_id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__rule_set_id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__rule_set_id
+msgid "Configuration"
+msgstr "إعدادات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__name
+msgid "Configuration Name"
+msgstr "اسم التكوين"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Confirm"
+msgstr "يتأكد"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_termination__state__confirm
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__contract_id
+msgid "Contract"
+msgstr "عقد"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__contract_field_id
+msgid "Contract Field"
+msgstr "مجال العقد"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__contract_start_date
+msgid "Contract Start Date"
+msgstr "تاريخ بدء العقد"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Create Journal Entry"
+msgstr "إنشاء دفتر اليومية"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_employee_form_inherit_termination
+msgid "Create Termination"
+msgstr "إنشاء الإنهاء"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_employee.py:0
+msgid "Create Termination Request"
+msgstr "إنشاء طلب الإنهاء"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.actions.act_window,help:nx_hr_employee_termination.action_hr_termination
+msgid "Create a new termination"
+msgstr "إنشاء إنهاء جديد"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.actions.act_window,help:nx_hr_employee_termination.action_hr_eos_rule_set
+msgid "Create your first configuration"
+msgstr "قم بإنشاء التكوين الأول الخاص بك"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__create_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__create_uid
+msgid "Created by"
+msgstr "تم إنشاؤها بواسطة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__create_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__create_date
+msgid "Created on"
+msgstr "تم الإنشاء بتاريخ"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__currency_id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__currency_id
+msgid "Currency"
+msgstr "عملة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__leave_calculation_days
+msgid "Days per Month for Leave"
+msgstr "أيام الإجازة في الشهر"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__other_deductions
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "Deductions"
+msgstr "الخصومات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__is_default
+msgid "Default Configuration"
+msgstr "التكوين الافتراضي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__department_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Department"
+msgstr "قسم"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__termination_reason_id
+msgid "Departure Reason"
+msgstr "سبب المغادرة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__description
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__description
+msgid "Description"
+msgstr "وصف"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__display_name
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_termination__state__draft
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_eos_allowance
+msgid "EOS Allowance Configuration"
+msgstr "تكوين بدل نهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__eos_amount_account
+msgid "EOS Amount Account"
+msgstr "حساب مبلغ نهاية الخدمة "
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_employee
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__employee_id
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Employee %s does not have a running contract."
+msgstr "الموظف %s ليس لديه عقد تشغيل."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Employee Information"
+msgstr "معلومات الموظف"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__employee_payable_account
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__employee_payable_account
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Employee Payable Account"
+msgstr "حساب مستحقات الموظف"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_termination
+msgid "Employee Termination"
+msgstr "إنهاء خدمة الموظف"
+
+#. module: nx_hr_employee_termination
+#: model:ir.ui.menu,name:nx_hr_employee_termination.menu_hr_termination_root
+msgid "Employee Termination & EOS"
+msgstr "إنهاء خدمة الموظف ونهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "Employee Termination Report"
+msgstr "تقرير إنهاء خدمة الموظف"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_employee.py:0
+msgid "Employee already has an active termination request (%s)."
+msgstr "لدى الموظف بالفعل طلب إنهاء نشط (%s)."
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Employee clearance must be completed first."
+msgstr "يجب إكمال تصريح الموظف أولاً."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "End of Service"
+msgstr "نهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "End of Service (EOS)"
+msgstr "نهاية الخدمة (EOS)"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_eos_rule__gender__female
+msgid "Female"
+msgstr "أنثى"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__contract_field
+msgid "Field Name"
+msgstr "اسم الحقل"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__eos_amount
+msgid "Final Amount"
+msgstr "المبلغ النهائي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة الخط الرائعة مثل fa-tasks"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__gender
+msgid "Gender"
+msgstr "جنس"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Group By"
+msgstr "المجموعة حسب"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__id
+msgid "ID"
+msgstr "بطاقة تعريف"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_exception_icon
+msgid "Icon"
+msgstr "رمز"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثناء."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديد هذا المربع، فإن الرسائل الجديدة تتطلب اهتمامك."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__message_has_error
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديد هذا المربع، فقد يكون هناك خطأ في التسليم في بعض الرسائل."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__include_last_month_salary
+msgid "Include Last Month Salary"
+msgstr "تضمين راتب الشهر الماضي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__include_unused_leave_payment
+msgid "Include Unused Leave"
+msgstr "تضمين الإجازات غير المستخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_is_follower
+msgid "Is Follower"
+msgstr "هو تابع"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__job_id
+msgid "Job Position"
+msgstr "المنصب الوظيفي"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Journal Entries"
+msgstr "إدخالات دفتر اليومية"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Journal Entry"
+msgstr "إدخال دفتر اليومية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__journal_entry_count
+msgid "Journal Entry Count"
+msgstr "عدد إدخالات دفتر اليومية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__last_month_salary
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "Last Month Salary"
+msgstr "راتب الشهر الماضي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__last_month_salary_account
+msgid "Last Month Salary Account"
+msgstr "حساب راتب الشهر الماضي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__write_uid
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_allowance__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__write_date
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث بتاريخ"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__last_working_date
+msgid "Last Working Date"
+msgstr "تاريخ العمل الأخير"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Last Working Date cannot be before Request Date."
+msgstr "لا يمكن أن يكون تاريخ العمل الأخير قبل تاريخ الطلب."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_eos_rule__gender__male
+msgid "Male"
+msgstr "ذكر"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_ids
+msgid "Messages"
+msgstr "رسائل"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__monthly_simple_rate
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__monthly_rate
+msgid "Monthly Rate"
+msgstr "المعدل الشهري"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_eos_rule_set__monthly_simple_rate
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_eos_tier__monthly_rate
+msgid "Months per year"
+msgstr "أشهر في السنة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "No active clearance plan found."
+msgstr "لم يتم العثور على خطة تطهير نشطة."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__notes
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Notes"
+msgstr "ملحوظات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_eos_rule_set__leave_calculation_days
+msgid "Number of days to use when calculating unused leave value"
+msgstr "عدد الأيام المستخدمة عند حساب قيمة الإجازة غير المستخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب اتخاذ إجراء"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Only cancelled terminations can be reset to draft."
+msgstr "يمكن فقط إعادة تعيين الإنهاءات الملغاة إلى المسودة."
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_eos_rule_set.py:0
+msgid "Only one default configuration is allowed per company."
+msgstr "يُسمح بتكوين افتراضي واحد فقط لكل شركة."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__other_allowances
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "Other Allowances"
+msgstr "البدلات الأخرى"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__other_allowances_account
+msgid "Other Allowances Account"
+msgstr "حساب المخصصات الأخرى"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__other_deductions_account
+msgid "Other Deductions Account"
+msgstr "حساب الخصومات الأخرى"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__eos_percentage
+msgid "Percentage %"
+msgstr "نسبة مئوية ٪"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__eos_percentage
+msgid "Percentage (%)"
+msgstr "نسبة مئوية (٪)"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_eos_rule
+msgid "Percentage Rule"
+msgstr "قاعدة النسبة المئوية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__rule_ids
+msgid "Percentage Rules"
+msgstr "قواعد النسبة المئوية"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_eos_rule_set.py:0
+msgid "Percentage must be between 0 and 100."
+msgstr "يجب أن تكون النسبة المئوية بين 0 و 100."
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Please configure termination rule set first."
+msgstr "يرجى تكوين مجموعة قواعد الإنهاء أولاً."
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_termination.py:0
+msgid "Please configure the following accounts: %s"
+msgstr "يرجى تكوين الحسابات التالية: %s"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Reason"
+msgstr "سبب"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__name
+msgid "Reference"
+msgstr "مرجع"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__request_date
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Request Date"
+msgstr "تاريخ الطلب"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Reset to Draft"
+msgstr "إعادة التعيين إلى المسودة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__name
+msgid "Rule Description"
+msgstr "وصف القاعدة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__rule_set_id
+msgid "Rules Configuration"
+msgstr "تكوين القواعد"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Salary Allowances"
+msgstr "بدلات الرواتب"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Salary Breakdown"
+msgstr "توزيع الراتب"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Search Termination & EOS Request"
+msgstr " إنهاء البحث وطلب نهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid "Service Details"
+msgstr "تفاصيل الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__service_years_display
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Service Period"
+msgstr "فترة الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__service_years
+msgid "Service Years"
+msgstr "سنوات الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__service_year_from
+msgid "Service Years From"
+msgstr "سنوات الخدمة من"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__service_year_to
+msgid "Service Years To"
+msgstr "سنوات الخدمة إلى"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_eos_rule_set.py:0
+msgid "Service Years To must be greater than Service Years From."
+msgstr "يجب أن تكون سنوات الخدمة حتى أكبر من سنوات الخدمة منذ."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Settlement Allowances"
+msgstr "بدلات التسوية"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Settlement Calculation"
+msgstr "حساب التسوية"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_eos_rule_set__calculation_method__simple
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Simple Calculation"
+msgstr "عملية حسابية بسيطة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__state
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Status"
+msgstr "حالة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد انقضى\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"المخطط له: أنشطة مستقبلية."
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_allowance_line__termination_id
+msgid "Termination"
+msgstr "الإنهاء"
+
+#. module: nx_hr_employee_termination
+#: model:ir.ui.menu,name:nx_hr_employee_termination.menu_hr_eos_rule_set
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Termination & EOS Configuration"
+msgstr "الإنهاء وتكوين نهاية الخدمة "
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.act_window,name:nx_hr_employee_termination.action_hr_eos_rule_set
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_tree
+msgid "Termination & EOS Configurations"
+msgstr "الإنهاء وتكوينات نهايات الخدمات "
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.act_window,name:nx_hr_employee_termination.action_hr_termination
+#: model:ir.ui.menu,name:nx_hr_employee_termination.menu_hr_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_tree
+msgid "Termination & EOS Request"
+msgstr "طلب إنهاء الخدمة ونهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Termination & EOS Rules"
+msgstr "قواعد الإنهاء و نهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_type_form
+msgid "Termination & EOS Type"
+msgstr "الإنهاء ونوع انهاء الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.act_window,name:nx_hr_employee_termination.action_hr_termination_type
+#: model:ir.ui.menu,name:nx_hr_employee_termination.menu_hr_termination_type
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_type_tree
+msgid "Termination & EOS Types"
+msgstr "أنواع الإنهاء ونهاية الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_termination_allowance_line
+msgid "Termination Allowance Line"
+msgstr "خط بدل الإنهاء"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_eos_rule_set
+msgid "Termination Benefit Configuration"
+msgstr "تكوين استحقاقات إنهاء الخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_employee__termination_count
+msgid "Termination Count"
+msgstr "عدد الإنهاء"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Termination Details"
+msgstr "تفاصيل الإنهاء"
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.report,name:nx_hr_employee_termination.action_termination_request_ar_report
+msgid "Termination Report (AR)"
+msgstr "تقرير الإنهاء (AR)"
+
+#. module: nx_hr_employee_termination
+#: model:ir.actions.report,name:nx_hr_employee_termination.action_termination_request_en_report
+msgid "Termination Report (EN)"
+msgstr "تقرير الإنهاء (EN)"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model,name:nx_hr_employee_termination.model_hr_termination_type
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule__termination_type_id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__termination_type_id
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination_type__name
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_search
+msgid "Termination Type"
+msgstr "نوع الإنهاء"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_employee__termination_ids
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_employee_form_inherit_termination
+msgid "Terminations"
+msgstr "الإنهاءات"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_employee.py:0
+msgid "Terminations for %s"
+msgstr "الإنهاءات لـ %s"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields.selection,name:nx_hr_employee_termination.selection__hr_eos_rule_set__calculation_method__tier
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_eos_rule_set_form
+msgid "Tier Calculation"
+msgstr "حساب الدرجة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__basic_salary
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Total Monthly Wage"
+msgstr "إجمالي الأجر الشهري"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__total_settlement
+msgid "Total Payment"
+msgstr "إجمالي الدفع"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي المسجل."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+msgid ""
+"Unused Leave\n"
+"                                    ("
+msgstr "إجازة غير مستخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_rule_set__unused_leave_amount_account
+msgid "Unused Leave Account"
+msgstr "حساب الإجازة غير المستخدم"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__unused_leave_days
+msgid "Unused Leave Days"
+msgstr "أيام الإجازة غير المستخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__unused_leave_amount
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "Unused Leave Payment"
+msgstr "دفع الإجازة غير المستخدمة"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_termination__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,help:nx_hr_employee_termination.field_hr_termination__website_message_ids
+msgid "Website communication history"
+msgstr "تاريخ اتصالات الموقع"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__year_from
+msgid "Years From"
+msgstr "سنوات من"
+
+#. module: nx_hr_employee_termination
+#: model:ir.model.fields,field_description:nx_hr_employee_termination.field_hr_eos_tier__year_to
+msgid "Years To"
+msgstr "سنوات ل"
+
+#. module: nx_hr_employee_termination
+#. odoo-python
+#: code:addons/nx_hr_employee_termination/models/hr_eos_rule_set.py:0
+msgid "Years To must be greater than Years From."
+msgstr "يجب أن تكون \"سنوات حتى\" أكبر من \"سنوات من\"."
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_en_template
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.view_hr_termination_form
+msgid "days)"
+msgstr "أيام)"
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "الخصومات"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "المكافأة التعويضية"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "بدلات أخرى"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "تفاصيل الخدمة"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "تقرير إنهاء خدمات الموظف"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "حساب التسوية"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "راتب الشهر الأخير"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid ""
+"رصيد الإجازات\n"
+"                                    ("
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "مكافأة نهاية الخدمة"
+msgstr ""
+
+#. module: nx_hr_employee_termination
+#: model_terms:ir.ui.view,arch_db:nx_hr_employee_termination.termination_request_ar_template
+msgid "يوم)"
+msgstr ""

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Payment Report Template -->
+        <template id="report_payment_receipt_project_integration" inherit_id="account.report_payment_receipt_document">
+            <!-- Add project to information section (after date row) -->
+            <xpath expr="//div[@name='date']" position="after">
+                <div class="row" t-if="o.project_id">
+                    <div class="col-6">
+                        <strong>Project:</strong>
+                        <span t-out="o.project_id.sudo().name if o.project_id else ''"/>
+                    </div>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

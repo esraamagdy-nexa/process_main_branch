@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Add a new menu item directly under Payroll Reporting that's always visible -->
+    <menuitem
+        id="menu_hr_payroll_master_report_extend"
+        name="Master Report"
+        action="l10n_sa_hr_payroll.hr_payroll_report_action_master_report"
+        parent="hr_payroll.menu_hr_payroll_report"
+        sequence="35"
+        groups="hr_payroll.group_hr_payroll_manager"/>
+</odoo>
+

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="resignation_acceptance_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h3 style="display: inline-block; border-bottom: 1px solid #000; padding-bottom: 5px;">قبول الاستقالة</h3>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 30px;">
+                            <div class="col-6" style="text-align: left;">
+                                <span>Date : </span>
+                                <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <span>التاريخ : </span>
+                                <t t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"/>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 30px;">
+                            <div class="col-6" style="text-align: left;">
+                                <p>\</p>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <p>
+                                    <span>/ </span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 40px;">
+                            <div class="col-6" style="text-align: left;">
+                                <p>This is to advise you of the Management's decision to accept your resignation effective</p>
+                                <span>.</span>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <p>يرجى العلم و الإحاطة بقرار الإدارة بقبول استقالتك من الشركة إعتباراً من نهاية دوام يوم</p>
+                                <p>
+                                    <span>الموافق </span>
+                                    <span style="border-bottom: 1px solid #000; padding: 0 50px;"></span>
+                                    <span> .</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 80px;">
+                            <div class="col-6" style="text-align: left;">
+                                <p>Wishing you best of luck.</p>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <p>مع تمنياتنا بالتوفيق .</p>
+                            </div>
+                        </div>
+
+                        <div class="row" style="margin-bottom: 40px;">
+                            <div class="col-6" style="text-align: left;">
+                                <div style="border-bottom: 1px solid #000; width: 200px; margin-bottom: 10px;"></div>
+                                <p>H.R. Department Manager</p>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <div style="border-bottom: 1px solid #000; width: 200px; margin-bottom: 10px; margin-right: 0; margin-left: auto;"></div>
+                                <p style="text-align: right;">مدير إدارة المـــوارد البشريـــة</p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6" style="text-align: left;">
+                                <p><strong>C.C.</strong></p>
+                                <p>Accounts Department :</p>
+                                <p>Employee : <t t-esc="o.employee_id.name"/></p>
+                                <p>File :</p>
+                            </div>
+                            <div class="col-6" style="text-align: right; direction: rtl;">
+                                <p><strong>نسخة إلى</strong></p>
+                                <p>المحاسبة :</p>
+                                <p>صاحب العلاقة : <t t-esc="o.employee_id.name"/></p>
+                                <p>الملف :</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>
+

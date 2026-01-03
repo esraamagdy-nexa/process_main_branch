@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Estimation Line List View -->
+    <record id="view_estimation_line_list" model="ir.ui.view">
+        <field name="name">estimation.line.list</field>
+        <field name="model">estimation.line</field>
+        <field name="arch" type="xml">
+            <list string="Estimation Lines" default_group_by="division_name">
+                <field name="division_name"/>
+                <field name="division_line_code"/>
+                <field name="division_line_item_name"/>
+                <field name="analytical_account"/>
+                <field name="quantity" sum="Total"/>
+                <field name="price" sum="Total"/>
+                <field name="total" sum="Total"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Estimation Line Pivot View -->
+    <record id="view_estimation_line_pivot" model="ir.ui.view">
+        <field name="name">estimation.line.pivot</field>
+        <field name="model">estimation.line</field>
+        <field name="arch" type="xml">
+            <pivot string="Estimation Lines Analysis">
+                <field name="division_name" type="row"/>
+                <field name="analytical_account" type="row"/>
+                <field name="quantity" type="measure"/>
+                <field name="price" type="measure"/>
+                <field name="total" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Estimation Line Form View -->
+    <record id="view_estimation_line_form" model="ir.ui.view">
+        <field name="name">estimation.line.form</field>
+        <field name="model">estimation.line</field>
+        <field name="arch" type="xml">
+            <form string="Estimation Line">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="division_line_id"/>
+                            <field name="division_name" readonly="1"/>
+                            <field name="division_line_code" readonly="1"/>
+                            <field name="division_line_item_name" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="analytical_account" domain="[('id', 'in', available_analytical_account_ids)]"/>
+                            <field name="quantity"/>
+                            <field name="price"/>
+                            <field name="total" readonly="1"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Estimation Line Action -->
+    <record id="action_estimation_line" model="ir.actions.act_window">
+        <field name="name">Estimation Lines</field>
+        <field name="res_model">estimation.line</field>
+        <field name="view_mode">list,pivot,form</field>
+        <field name="view_id" ref="view_estimation_line_list"/>
+    </record>
+</odoo>
+

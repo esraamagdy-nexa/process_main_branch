@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_employee_document_manager,access.employee.document.manager,model_employee_document,hr.group_hr_manager,1,1,1,1
+access_employee_document_user,access.employee.document.user,model_employee_document,hr.group_hr_user,1,0,0,0
+
+access_employee_document_reminder_line_manager,employee.document.reminder.line.manager,model_employee_document_reminder_line,hr.group_hr_manager,1,1,1,1
+access_employee_document_reminder_line_user,employee.document.reminder.line.user,model_employee_document_reminder_line,hr.group_hr_user,1,0,0,0
+
+access_employee_document_line_manager,access.employee.document.line.manager,model_employee_document_line,hr.group_hr_manager,1,1,1,1
+access_employee_document_line_user,access.employee.document.line.user,model_employee_document_line,hr.group_hr_user,1,1,1,0
+access_employee_document_line_employee,access.employee.document.line.employee,model_employee_document_line,base.group_user,1,1,1,0
+
+access_employee_document_upload_wizard,access.employee.document.upload.wizard,model_employee_document_upload_wizard,,1,1,1,1

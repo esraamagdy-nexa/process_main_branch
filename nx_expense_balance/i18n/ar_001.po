@@ -1,0 +1,41 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_expense_balance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-17 07:56+0000\n"
+"PO-Revision-Date: 2025-11-17 07:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nx_expense_balance
+#: model:ir.model.fields,help:nx_expense_balance.field_hr_expense_sheet__account_balance
+msgid "Account balance from the Payment Method's Outstanding Payments Account"
+msgstr "رصيد الحساب من حساب المدفوعات المستحقة لطريقة الدفع"
+
+#. module: nx_expense_balance
+#: model:ir.model.fields,field_description:nx_expense_balance.field_hr_expense_sheet__account_balance
+msgid "Balance"
+msgstr "الرصيد"
+
+#. module: nx_expense_balance
+#: model:ir.model.fields,field_description:nx_expense_balance.field_hr_expense_sheet__remaining_balance
+msgid "Remaining"
+msgstr "المتبقي"
+
+#. module: nx_expense_balance
+#: model:ir.model.fields,help:nx_expense_balance.field_hr_expense_sheet__remaining_balance
+msgid "Remaining balance after deducting total expense amount (Balance - Total)"
+msgstr "الرصيد المتبقي بعد خصم إجمالي مبلغ النفقات (الرصيد - الإجمالي)"
+
+#. module: nx_expense_balance
+#: model:ir.model,name:nx_expense_balance.model_hr_expense_sheet
+msgid "Expense Report"
+msgstr "تقرير النفقات"

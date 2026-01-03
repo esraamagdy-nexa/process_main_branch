@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Delivery Slip Report Template -->
+        <template id="report_delivery_document_project_integration" inherit_id="stock.report_delivery_document">
+            <!-- Add project to information section -->
+            <xpath expr="//div[@id='informations']" position="inside">
+                <div t-if="o.project_id" class="col col-3 mw-100 mb-2" name="div_project">
+                    <strong>Project</strong>
+                    <div t-out="o.project_id.sudo().name if o.project_id else ''" class="m-0"/>
+                </div>
+            </xpath>
+
+            <!-- Extra info for internal transfers to keep width in bounds -->
+            <xpath expr="//div[@id='informations']" position="after">
+                <div t-if="o.picking_type_id.code == 'internal' or o.picking_type_id.code == 'incoming'" class="row mb-3">
+                    <div t-if="o.user_id" class="col col-3 mw-100 mb-2">
+                        <strong>Responsible</strong>
+                        <div t-out="o.user_id.sudo().name if o.user_id else ''" class="m-0"/>
+                    </div>
+                    <div t-if="o.origin" class="col col-3 mw-100 mb-2">
+                        <strong>Source Document</strong>
+                        <div t-out="o.origin if o.origin else ''" class="m-0"/>
+                    </div>
+                    <div class="col col-3 mw-100 mb-2">
+                        <strong>Destination Location</strong>
+                        <div t-out="o.location_dest_id.sudo().name if o.location_dest_id else ''" class="m-0"/>
+                    </div>
+                    <div class="col col-3 mw-100 mb-2">
+                        <strong>Receive From</strong>
+                        <div t-out="o.location_id.sudo().name if o.location_id else ''" class="m-0"/>
+                    </div>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

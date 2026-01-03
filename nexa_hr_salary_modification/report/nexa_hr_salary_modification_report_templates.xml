@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_nexa_hr_salary_modification">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <!-- Header -->
+                        <div class="row">
+                            <div class="col-12 text-center">
+                                <h2 class="text-primary">Employee Salary Modification Report</h2>
+                                <h4 class="text-muted">Reference: <span t-field="o.name"/></h4>
+                            </div>
+                        </div>
+                        
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <hr class="border-primary"/>
+                            </div>
+                        </div>
+                        
+                        <!-- Employee Information -->
+                        <div class="row mt-4">
+                            <div class="col-6">
+                                <h5 class="text-primary">Employee Information</h5>
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td><strong>Employee Name:</strong></td>
+                                        <td><span t-field="o.employee_id.name"/></td>
+                                    </tr>
+                                    <tr t-if="o.employee_id.barcode">
+                                        <td><strong>Employee Badge:</strong></td>
+                                        <td><span t-field="o.employee_id.barcode"/></td>
+                                    </tr>
+                                    <tr t-if="o.employee_id.work_email">
+                                        <td><strong>Work Email:</strong></td>
+                                        <td><span t-field="o.employee_id.work_email"/></td>
+                                    </tr>
+                                    <tr t-if="o.employee_id.work_phone">
+                                        <td><strong>Work Phone:</strong></td>
+                                        <td><span t-field="o.employee_id.work_phone"/></td>
+                                    </tr>
+                                    <tr t-if="o.employee_id.job_id">
+                                        <td><strong>Job Position:</strong></td>
+                                        <td><span t-field="o.employee_id.job_id.name"/></td>
+                                    </tr>
+                                    <tr t-if="o.employee_id.name_english">
+                                        <td><strong>Name (English):</strong></td>
+                                        <td><span t-field="o.employee_id.name_english"/></td>
+                                    </tr>
+                                    <tr t-if="o.department_id">
+                                        <td><strong>Department:</strong></td>
+                                        <td><span t-field="o.department_id.name"/></td>
+                                    </tr>
+                                    <tr t-if="o.manager_id">
+                                        <td><strong>Direct Manager:</strong></td>
+                                        <td><span t-field="o.manager_id.name"/></td>
+                                    </tr>
+                                    <tr t-if="o.contract_id">
+                                        <td><strong>Contract:</strong></td>
+                                        <td><span t-field="o.contract_id.name"/></td>
+                                    </tr>
+                                </table>
+                            </div>
+                            
+                            <div class="col-6">
+                                <h5 class="text-primary">Modification Details</h5>
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td><strong>Reference:</strong></td>
+                                        <td><span t-field="o.name"/></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Status:</strong></td>
+                                        <td>
+                                            <span t-if="o.state == 'draft'" class="text-info"><strong>Draft</strong></span>
+                                            <span t-if="o.state == 'manager_approval'" class="text-warning"><strong>Manager Approval</strong></span>
+                                            <span t-if="o.state == 'hr_approval'" class="text-primary"><strong>HR Approval</strong></span>
+                                            <span t-if="o.state == 'ceo_approval'" class="text-primary"><strong>CEO Approval</strong></span>
+                                            <span t-if="o.state == 'approved'" class="text-success"><strong>Approved</strong></span>
+                                            <span t-if="o.state == 'rejected'" class="text-danger"><strong>Rejected</strong></span>
+                                            <span t-if="o.state == 'cancelled'" class="text-muted"><strong>Cancelled</strong></span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Execution Date:</strong></td>
+                                        <td><span t-field="o.execution_date"/></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Created Date:</strong></td>
+                                        <td><span t-field="o.create_date" t-options="{'widget': 'date'}"/></td>
+                                    </tr>
+                                    <tr t-if="o.company_id">
+                                        <td><strong>Company:</strong></td>
+                                        <td><span t-field="o.company_id.name"/></td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <!-- Salary Comparison -->
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <h5 class="text-primary">Salary Comparison</h5>
+                                <table class="table table-bordered">
+                                    <thead class="table-primary">
+                                        <tr>
+                                            <th>Description</th>
+                                            <th class="text-center">Current</th>
+                                            <th class="text-center">New</th>
+                                            <th class="text-center">Change</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Basic Salary</strong></td>
+                                            <td class="text-end"><span t-field="o.current_salary" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_salary" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.salary_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.salary_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Total Allowances</strong></td>
+                                            <td class="text-end"><span t-field="o.current_allowances" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_allowances" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.allowance_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.allowance_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                        <tr class="table-info">
+                                            <td><strong>Total Compensation</strong></td>
+                                            <td class="text-end"><strong><span t-field="o.current_total_compensation" t-options="{'widget': 'monetary'}"/></strong></td>
+                                            <td class="text-end"><strong><span t-field="o.new_total_compensation" t-options="{'widget': 'monetary'}"/></strong></td>
+                                            <td class="text-end">
+                                                <strong><span t-field="o.total_change" t-options="{'widget': 'monetary'}" 
+                                                             t-attf-class="#{o.total_change >= 0 and 'text-success' or 'text-danger'}"/></strong>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <!-- Individual Allowances Breakdown -->
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <h5 class="text-primary">Individual Allowances Breakdown</h5>
+                                <table class="table table-bordered table-sm">
+                                    <thead class="table-secondary">
+                                        <tr>
+                                            <th>Allowance Type</th>
+                                            <th class="text-center">Current</th>
+                                            <th class="text-center">New</th>
+                                            <th class="text-center">Change</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Housing Allowance</strong></td>
+                                            <td class="text-end"><span t-field="o.current_housing_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_housing_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.housing_allowance_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.housing_allowance_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Transportation Allowance</strong></td>
+                                            <td class="text-end"><span t-field="o.current_transportation_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_transportation_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.transportation_allowance_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.transportation_allowance_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Meal Allowance</strong></td>
+                                            <td class="text-end"><span t-field="o.current_meal_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_meal_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.meal_allowance_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.meal_allowance_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Mobile/Internet Allowance</strong></td>
+                                            <td class="text-end"><span t-field="o.current_mobile_internet_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_mobile_internet_allowance" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.mobile_internet_allowance_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.mobile_internet_allowance_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Other Allowances</strong></td>
+                                            <td class="text-end"><span t-field="o.current_other_allowances" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end"><span t-field="o.new_other_allowances" t-options="{'widget': 'monetary'}"/></td>
+                                            <td class="text-end">
+                                                <span t-field="o.other_allowances_change" t-options="{'widget': 'monetary'}" 
+                                                      t-attf-class="#{o.other_allowances_change >= 0 and 'text-success' or 'text-danger'}"/>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <!-- Reason -->
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <h5 class="text-primary">Reason for Modification</h5>
+                                <div class="border p-3 bg-light">
+                                    <p t-field="o.reason"/>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Approval History -->
+                        <div class="row mt-4" t-if="o.state != 'draft'">
+                            <div class="col-12">
+                                <h5 class="text-primary">Approval History</h5>
+                                <table class="table table-sm table-bordered">
+                                    <thead class="table-secondary">
+                                        <tr>
+                                            <th>Approval Level</th>
+                                            <th>Approved By</th>
+                                            <th>Approval Date</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- Manager Approval Row -->
+                                        <tr t-if="o.manager_approval_user_id or o.manager_id">
+                                            <td>Direct Manager</td>
+                                            <td>
+                                                <span t-if="o.manager_approval_user_id" t-field="o.manager_approval_user_id.name"/>
+                                                <span t-if="not o.manager_approval_user_id and o.manager_id" t-field="o.manager_id.name"/>
+                                                <span t-if="not o.manager_approval_user_id and not o.manager_id">Not Assigned</span>
+                                            </td>
+                                            <td>
+                                                <span t-if="o.manager_approval_date" t-field="o.manager_approval_date" t-options="{'widget': 'datetime'}"/>
+                                                <span t-if="not o.manager_approval_date">Pending</span>
+                                            </td>
+                                            <td>
+                                                <span t-if="o.manager_approval_status == 'approved'">Approved</span>
+                                                <span t-if="o.manager_approval_status == 'rejected'">Rejected</span>
+                                                <span t-if="not o.manager_approval_status and o.state == 'manager_approval'">Pending</span>
+                                            </td>
+                                        </tr>
+                                        
+                                        <!-- HR Approval Row -->
+                                        <tr t-if="o.hr_approval_user_id">
+                                            <td>HR Manager</td>
+                                            <td>
+                                                <span t-field="o.hr_approval_user_id.name"/>
+                                                <span t-if="not o.hr_approval_user_id">Not Assigned</span>
+                                            </td>
+                                            <td>
+                                                <span t-if="o.hr_approval_date" t-field="o.hr_approval_date" t-options="{'widget': 'datetime'}"/>
+                                                <span t-if="not o.hr_approval_date">Pending</span>
+                                            </td>
+                                            <td>
+                                                <span t-if="o.hr_approval_status == 'approved'">Approved</span>
+                                                <span t-if="o.hr_approval_status == 'rejected'">Rejected</span>
+                                                <span t-if="not o.hr_approval_status and o.state == 'hr_approval'">Pending</span>
+                                            </td>
+                                        </tr>
+                                        
+                                        <!-- CEO Approval Row -->
+                                        <tr t-if="o.ceo_approval_user_id or o.ceo_id">
+                                            <td>CEO</td>
+                                            <td>
+                                                <span t-if="o.ceo_approval_user_id" t-field="o.ceo_approval_user_id.name"/>
+                                                <span t-if="not o.ceo_approval_user_id and o.ceo_id" t-field="o.ceo_id.name"/>
+                                                <span t-if="not o.ceo_approval_user_id and not o.ceo_id">Not Assigned</span>
+                                            </td>
+                                            <td>
+                                                <span t-if="o.ceo_approval_date" t-field="o.ceo_approval_date" t-options="{'widget': 'datetime'}"/>
+                                                <span t-if="not o.ceo_approval_date">Pending</span>
+                                            </td>
+                                            <td>
+                                                <span t-if="o.ceo_approval_status == 'approved'">Approved</span>
+                                                <span t-if="o.ceo_approval_status == 'rejected'">Rejected</span>
+                                                <span t-if="not o.ceo_approval_status and o.state == 'ceo_approval'">Pending</span>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <!-- Summary -->
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <div class="alert alert-info">
+                                    <h6 class="alert-heading">Summary</h6>
+                                    <p class="mb-0">
+                                        This salary modification <strong t-if="o.state == 'approved'">has been approved</strong>
+                                        <strong t-if="o.state == 'rejected'">has been rejected</strong>
+                                        <strong t-if="o.state in ('draft', 'manager_approval', 'hr_approval')">is pending approval</strong>
+                                        <t t-if="o.state != 'rejected'">and will be effective from <strong><span t-field="o.execution_date"/></strong>.</t>
+                                        <span t-if="o.state == 'approved'">The changes have been applied to the employee's contract.</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Footer -->
+                        <div class="row mt-5">
+                            <div class="col-12 text-center">
+                                <hr class="border-primary"/>
+                                <p class="text-muted">
+                                    <small>
+                                        For any questions, please contact the HR department.
+                                    </small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

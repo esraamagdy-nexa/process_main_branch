@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================= -->
+    <!-- UNIFIED PREDEFINED MODELS MANAGEMENT VIEWS -->
+    <!-- ============================================= -->
+    
+    <!-- Enhanced Kanban View for Predefined Models -->
+    <record id="view_predefined_models_kanban_unified" model="ir.ui.view">
+        <field name="name">predefined.models.kanban.unified</field>
+        <field name="model">division.model.mapping</field>
+        <field name="arch" type="xml">
+            <kanban string="Predefined Models" quick_create="false" class="o_kanban_small_column" sample="1">
+                <field name="master_division_id"/>
+                <field name="model_name"/>
+                <field name="is_active"/>
+                <field name="create_date"/>
+                <field name="write_date"/>
+                <progressbar field="is_active" colors='{"true": "success", "false": "secondary"}'/>
+                <templates>
+                    <t t-name="card">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <div class="oe_kanban_content">
+                                <div class="o_kanban_record_top">
+                                    <div class="o_kanban_record_headings">
+                                        <strong class="o_kanban_record_title">
+                                            <field name="master_division_id"/>
+                                        </strong>
+                                        <div class="o_kanban_record_subtitle">
+                                            <field name="model_name"/>
+                                        </div>
+                                    </div>
+                                    <div class="o_kanban_record_top_right">
+                                        <span t-if="record.is_active.raw_value" class="badge badge-success">Active</span>
+                                        <span t-else="" class="badge badge-secondary">Inactive</span>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_body">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <i class="fa fa-cube" title="Model"/> Model: <field name="model_name"/>
+                                        </div>
+                                        <div class="col-6">
+                                            <i class="fa fa-calendar" title="Created Date"/> Created: <field name="create_date" widget="date"/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Removed action buttons - use form view Actions page instead -->
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <!-- Enhanced List View for Predefined Models -->
+    <record id="view_predefined_models_list_unified" model="ir.ui.view">
+        <field name="name">predefined.models.list.unified</field>
+        <field name="model">division.model.mapping</field>
+        <field name="arch" type="xml">
+            <list string="Predefined Models" multi_edit="1" sample="1" default_order="master_division_id">
+                <field name="master_division_id" string="Division"/>
+                <field name="model_name" string="Model Name"/>
+                <field name="is_active" string="Active" widget="boolean_toggle"/>
+                <field name="create_date" string="Created" widget="date"/>
+                <field name="write_date" string="Modified" widget="date"/>
+                <button name="toggle_active" string="Toggle Active" type="object" class="btn btn-sm btn-outline-primary" invisible="is_active"/>
+                <button name="button_validate_this_model_access_rights" string="Validate This Model" type="object" class="btn btn-sm btn-outline-secondary"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Enhanced Form View for Predefined Models -->
+    <record id="view_predefined_models_form_unified" model="ir.ui.view">
+        <field name="name">predefined.models.form.unified</field>
+        <field name="model">division.model.mapping</field>
+        <field name="arch" type="xml">
+            <form string="Predefined Model Management" class="o_predefined_model_form">
+                <!-- Removed header buttons - use Actions page instead for better business logic -->
+                <sheet>
+                    <!-- Smart buttons -->
+                    <div name="button_box" class="oe_button_box">
+                        <button name="action_view_access_rights" type="object" class="oe_stat_button" icon="fa-shield">
+                            <div class="o_field_widget o_stat_info">
+                                <span class="o_stat_text">Access Rights</span>
+                            </div>
+                        </button>
+                        <button name="action_view_model_details" type="object" class="oe_stat_button" icon="fa-info-circle">
+                            <div class="o_field_widget o_stat_info">
+                                <span class="o_stat_text">Model Details</span>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <!-- Status indicator widget -->
+                    <widget name="web_ribbon" title="Active" bg_color="bg-success" invisible="not is_active"/>
+                    <widget name="web_ribbon" title="Inactive" bg_color="bg-secondary" invisible="is_active"/>
+                    
+                    <!-- Title and basic info -->
+                    <div class="row justify-content-between position-relative w-100 m-0 mb-2">
+                        <div class="oe_title mw-75 ps-0 pe-2">
+                            <h1 class="d-flex flex-row align-items-center">
+                                <field name="master_division_id" readonly="1" style="font-size: min(4vw, 2.6rem);"/>
+                            </h1>
+                            <h2>
+                                <field name="model_name" placeholder="Model Name" readonly="1"/>
+                            </h2>
+                        </div>
+                    </div>
+                    
+                    <!-- Main information groups -->
+                    <group>
+                        <group string="Basic Information">
+                            <field name="master_division_id" readonly="1" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="model_name" readonly="1"/>
+                            <field name="is_active" readonly="1"/>
+                        </group>
+                        <group string="Timeline">
+                            <field name="create_date" widget="datetime" readonly="1"/>
+                            <field name="write_date" widget="datetime" readonly="1"/>
+                        </group>
+                    </group>
+                    
+                    <!-- Notebook for additional information -->
+                    <notebook>
+                        <page string="Access Rights" name="access_rights">
+                            <div class="alert alert-info" role="alert">
+                                <i class="fa fa-info-circle" title="Information"/> This section shows the access rights associated with this predefined model.
+                                Use the Actions page to manage permissions for this model.
+                            </div>
+                            <field name="access_rights_info" readonly="1" nolabel="1"/>
+                        </page>
+                        <page string="Model Details" name="model_details">
+                            <div class="alert alert-info" role="alert">
+                                <i class="fa fa-info-circle" title="Information"/> This section provides detailed information about the model structure and configuration.
+                            </div>
+                            <field name="model_details_info" readonly="1" nolabel="1"/>
+                        </page>
+                        <page string="Actions" name="actions">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h5 class="card-title mb-0">Model Actions</h5>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="d-grid gap-2">
+                                                <button name="toggle_active" string="Toggle Active Status" type="object" class="btn btn-primary"/>
+                                                <button name="button_validate_this_model_access_rights" string="Validate This Model's Rights" type="object" class="btn btn-secondary"/>
+                                                <button name="button_create_this_model_access_rights" string="Create This Model's Rights" type="object" class="btn btn-info"/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h5 class="card-title mb-0">System Management</h5>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="d-grid gap-2">
+                                                <button name="action_open_system_management_dashboard" string="Open System Management" type="object" class="btn btn-outline-primary"/>
+                                                <small class="text-muted">For system-wide operations like cleanup and bulk actions</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </page>
+                    </notebook>
+                </sheet>
+                <!-- Chatter for tracking changes -->
+                <chatter>>
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </chatter>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View for Predefined Models -->
+    <record id="view_predefined_models_search_unified" model="ir.ui.view">
+        <field name="name">predefined.models.search.unified</field>
+        <field name="model">division.model.mapping</field>
+        <field name="arch" type="xml">
+            <search string="Search Predefined Models">
+                <field name="master_division_id" string="Division" filter_domain="[('master_division_id', 'ilike', self)]"/>
+                <field name="model_name" filter_domain="[('model_name', 'ilike', self)]"/>
+                <separator/>
+                <filter string="Active" name="active" domain="[('is_active', '=', True)]"/>
+                <filter string="Inactive" name="inactive" domain="[('is_active', '=', False)]"/>
+                <separator/>
+                <filter string="Created This Month" name="this_month" domain="[('create_date', '&gt;=', (context_today() - relativedelta(months=1)).strftime('%Y-%m-01')), ('create_date', '&lt;', (context_today() + relativedelta(months=1)).strftime('%Y-%m-01'))]"/>
+                <filter string="Created This Quarter" name="this_quarter" domain="[('create_date', '&gt;=', (context_today() - relativedelta(months=3)).strftime('%Y-%m-01')), ('create_date', '&lt;', (context_today() + relativedelta(months=1)).strftime('%Y-%m-01'))]"/>
+                <filter string="Created This Year" name="this_year" domain="[('create_date', '&gt;=', context_today().strftime('%Y-01-01')), ('create_date', '&lt;', (context_today() + relativedelta(years=1)).strftime('%Y-01-01'))]"/>
+                <separator/>
+                <filter string="Recently Modified" name="recently_modified" domain="[('write_date', '&gt;', (context_today() - relativedelta(days=7)).strftime('%Y-%m-%d'))]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Division" name="master_division_id" context="{'group_by': 'master_division_id'}"/>
+                    <filter string="Active Status" name="is_active" context="{'group_by': 'is_active'}"/>
+                    <filter string="Create Date" name="create_date" context="{'group_by': 'create_date'}"/>
+                    <filter string="Model Name" name="model_name" context="{'group_by': 'model_name'}"/>
+                </group>
+                <searchpanel>
+                    <field name="master_division_id" icon="fa-tags" enable_counters="1"/>
+                </searchpanel>
+            </search>
+        </field>
+    </record>
+
+    <!-- ============================================= -->
+    <!-- UNIFIED ACCESS RIGHTS MANAGEMENT VIEWS -->
+    <!-- ============================================= -->
+
+    <!-- Enhanced Kanban View for Access Rights -->
+    <record id="view_access_rights_kanban_unified" model="ir.ui.view">
+        <field name="name">access.rights.kanban.unified</field>
+        <field name="model">ir.model.access</field>
+        <field name="arch" type="xml">
+            <kanban string="Access Rights" quick_create="false" class="o_kanban_small_column" sample="1">
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="group_id"/>
+                <field name="perm_read"/>
+                <field name="perm_write"/>
+                <field name="perm_create"/>
+                <field name="perm_unlink"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <div class="oe_kanban_content">
+                                <div class="o_kanban_record_top">
+                                    <div class="o_kanban_record_headings">
+                                        <strong class="o_kanban_record_title">
+                                            <field name="name"/>
+                                        </strong>
+                                        <div class="o_kanban_record_subtitle">
+                                            <field name="model_id"/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_body">
+                                    <div class="row">
+                                        <div class="col-3">
+                                            <small class="text-muted">Read</small><br/>
+                                            <span t-if="record.perm_read.raw_value" class="badge badge-success">✓</span>
+                                            <span t-else="" class="badge badge-danger">✗</span>
+                                        </div>
+                                        <div class="col-3">
+                                            <small class="text-muted">Write</small><br/>
+                                            <span t-if="record.perm_write.raw_value" class="badge badge-success">✓</span>
+                                            <span t-else="" class="badge badge-danger">✗</span>
+                                        </div>
+                                        <div class="col-3">
+                                            <small class="text-muted">Create</small><br/>
+                                            <span t-if="record.perm_create.raw_value" class="badge badge-success">✓</span>
+                                            <span t-else="" class="badge badge-danger">✗</span>
+                                        </div>
+                                        <div class="col-3">
+                                            <small class="text-muted">Delete</small><br/>
+                                            <span t-if="record.perm_unlink.raw_value" class="badge badge-success">✓</span>
+                                            <span t-else="" class="badge badge-danger">✗</span>
+                                        </div>
+                                    </div>
+                                    <div class="text-muted mt-2">
+                                        <i class="fa fa-users" title="User Group"/> <field name="group_id"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <!-- Enhanced List View for Access Rights -->
+    <record id="view_access_rights_list_unified" model="ir.ui.view">
+        <field name="name">access.rights.list.unified</field>
+        <field name="model">ir.model.access</field>
+        <field name="arch" type="xml">
+            <list string="Access Rights" multi_edit="1" sample="1" default_order="model_id">
+                <field name="name" string="Name"/>
+                <field name="model_id" string="Model"/>
+                <field name="group_id" string="Group"/>
+                <field name="perm_read" string="Read" widget="boolean_toggle"/>
+                <field name="perm_write" string="Write" widget="boolean_toggle"/>
+                <field name="perm_create" string="Create" widget="boolean_toggle"/>
+                <field name="perm_unlink" string="Delete" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Enhanced Form View for Access Rights -->
+    <record id="view_access_rights_form_unified" model="ir.ui.view">
+        <field name="name">access.rights.form.unified</field>
+        <field name="model">ir.model.access</field>
+        <field name="arch" type="xml">
+            <form string="Access Rights Management" class="o_access_rights_form">
+                <header>
+                    <button name="action_validate_access_rights" string="Validate" type="object" class="btn-secondary" data-hotkey="v"/>
+                    <button name="action_cleanup_access_rights" string="Cleanup" type="object" class="btn-warning" data-hotkey="c"/>
+                </header>
+                <sheet>
+                    <!-- Title and basic info -->
+                    <div class="row justify-content-between position-relative w-100 m-0 mb-2">
+                        <div class="oe_title mw-75 ps-0 pe-2">
+                            <h1>
+                                <field name="name" readonly="1" style="font-size: min(4vw, 2.6rem);"/>
+                            </h1>
+                            <h2>
+                                <field name="model_id" readonly="1"/>
+                            </h2>
+                        </div>
+                        <div class="d-flex justify-content-end mw-25 m-0">
+                            <div class="text-end">
+                                <div class="text-muted small">Group</div>
+                                <div class="h4 mb-0">
+                                    <field name="group_id" readonly="1"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Main information groups -->
+                    <group>
+                        <group string="Basic Information">
+                            <field name="name"/>
+                            <field name="model_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="group_id" options="{'no_create': True, 'no_open': True}"/>
+                        </group>
+                        <group string="Permissions">
+                            <field name="perm_read" widget="boolean_toggle"/>
+                            <field name="perm_write" widget="boolean_toggle"/>
+                            <field name="perm_create" widget="boolean_toggle"/>
+                            <field name="perm_unlink" widget="boolean_toggle"/>
+                        </group>
+                    </group>
+                    
+                    <!-- Permission summary -->
+                    <div class="alert alert-info" role="alert">
+                        <h5 class="alert-heading">Permission Summary</h5>
+                        <p class="mb-0">
+                            This access right defines the permissions for the <strong><field name="group_id" readonly="1"/></strong> group 
+                            on the <strong><field name="model_id" readonly="1"/></strong> model.
+                        </p>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View for Access Rights -->
+    <record id="view_access_rights_search_unified" model="ir.ui.view">
+        <field name="name">access.rights.search.unified</field>
+        <field name="model">ir.model.access</field>
+        <field name="arch" type="xml">
+            <search string="Search Access Rights">
+                <field name="name" string="Name" filter_domain="[('name', 'ilike', self)]"/>
+                <field name="model_id" string="Model" filter_domain="[('model_id', 'ilike', self)]"/>
+                <field name="group_id" string="Group" filter_domain="[('group_id', 'ilike', self)]"/>
+                <separator/>
+                <filter string="Read Permission" name="read" domain="[('perm_read', '=', True)]"/>
+                <filter string="Write Permission" name="write" domain="[('perm_write', '=', True)]"/>
+                <filter string="Create Permission" name="create" domain="[('perm_create', '=', True)]"/>
+                <filter string="Delete Permission" name="delete" domain="[('perm_unlink', '=', True)]"/>
+                <separator/>
+                <filter string="Division Models" name="division_models" domain="[('name', 'like', 'access_div%')]"/>
+                <filter string="All Permissions" name="all_permissions" domain="[('perm_read', '=', True), ('perm_write', '=', True), ('perm_create', '=', True), ('perm_unlink', '=', True)]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Model" name="model_id" context="{'group_by': 'model_id'}"/>
+                    <filter string="Group" name="group_id" context="{'group_by': 'group_id'}"/>
+                    <filter string="Read Permission" name="perm_read" context="{'group_by': 'perm_read'}"/>
+                </group>
+                <searchpanel>
+                    <field name="model_id" icon="fa-cube" enable_counters="1"/>
+                    <field name="group_id" icon="fa-users" enable_counters="1"/>
+                </searchpanel>
+            </search>
+        </field>
+    </record>
+
+    <!-- ============================================= -->
+    <!-- UNIFIED ACTIONS -->
+    <!-- ============================================= -->
+
+    <!-- Unified Predefined Models Action -->
+    <record id="action_predefined_models_unified" model="ir.actions.act_window">
+        <field name="name">Predefined Models Management</field>
+        <field name="res_model">division.model.mapping</field>
+        <field name="view_mode">kanban,list,form,graph,pivot</field>
+        <field name="view_id" ref="view_predefined_models_kanban_unified"/>
+        <field name="context">{'search_default_active': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Welcome to Predefined Models Management!
+            </p>
+            <p>
+                This unified view provides comprehensive management of predefined division models:
+            </p>
+            <ul>
+                <li><strong>Kanban:</strong> Visual overview of model status and management</li>
+                <li><strong>List:</strong> Detailed table view with bulk operations</li>
+                <li><strong>Form:</strong> Individual model configuration and management</li>
+                <li><strong>Graph:</strong> Analytics and trends of model usage</li>
+                <li><strong>Pivot:</strong> Advanced analysis of model data</li>
+            </ul>
+        </field>
+    </record>
+    
+    <!-- System Management Dashboard Form View -->
+    <record id="view_system_management_dashboard_form" model="ir.ui.view">
+        <field name="name">system.management.dashboard.form</field>
+        <field name="model">system.management.wizard</field>
+        <field name="arch" type="xml">
+            <form string="System Management Dashboard" class="o_system_management_form">
+                <header>
+                    <button string="Close" class="btn-secondary" special="cancel" data-hotkey="q"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <i class="fa fa-cogs" title="System Settings"/> System Management Dashboard
+                        </h1>
+                        <p class="text-muted">Perform system-wide operations on all predefined models</p>
+                    </div>
+                    
+                    <group>
+                        <group string="System-Wide Operations">
+                            <div class="alert alert-info" role="alert">
+                                <h5>Global Access Rights Management</h5>
+                                <p>These operations affect ALL active predefined models in the system:</p>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button name="create_access_rights_for_predefined_models" string="Create Access Rights for All Models" type="object" class="btn btn-primary"/>
+                                <button name="validate_model_access_rights" string="Validate All Access Rights" type="object" class="btn btn-secondary"/>
+                            </div>
+                        </group>
+                        <group string="System Maintenance">
+                            <div class="alert alert-warning" role="alert">
+                                <h5>Maintenance Operations</h5>
+                                <p>Use these operations to clean up and maintain the system:</p>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button name="cleanup_orphaned_access_rights" string="Cleanup Orphaned Access Rights" type="object" class="btn btn-warning"/>
+                                <button name="get_all_predefined_models" string="List All Predefined Models" type="object" class="btn btn-info"/>
+                            </div>
+                        </group>
+                    </group>
+                </sheet>
+                <footer>
+                    <button string="Close" class="btn-primary" special="cancel" data-hotkey="q"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- System Management Action with Global Operations -->
+    <record id="action_system_management_dashboard" model="ir.actions.act_window">
+        <field name="name">System Management Dashboard</field>
+        <field name="res_model">system.management.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_system_management_dashboard_form"/>
+        <field name="target">new</field>
+        <field name="context">{}</field>
+    </record>
+
+    <!-- Unified Access Rights Action -->
+    <record id="action_access_rights_unified" model="ir.actions.act_window">
+        <field name="name">Access Rights Management</field>
+        <field name="res_model">ir.model.access</field>
+        <field name="view_mode">kanban,list,form,graph,pivot</field>
+        <field name="view_id" ref="view_access_rights_kanban_unified"/>
+        <field name="domain">[('name', 'like', 'access_div%')]</field>
+        <field name="context">{'search_default_group_user': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Welcome to Access Rights Management!
+            </p>
+            <p>
+                This unified view provides comprehensive management of division access rights:
+            </p>
+            <ul>
+                <li><strong>Kanban:</strong> Visual overview of permission status</li>
+                <li><strong>List:</strong> Detailed table view with bulk permission management</li>
+                <li><strong>Form:</strong> Complete access right configuration</li>
+                <li><strong>Graph:</strong> Analytics of permission distribution</li>
+                <li><strong>Pivot:</strong> Advanced analysis of access patterns</li>
+            </ul>
+        </field>
+    </record>
+
+    <!-- Combined Management Dashboard Action -->
+    <record id="action_management_dashboard" model="ir.actions.act_window">
+        <field name="name">Management Dashboard</field>
+        <field name="res_model">division.model.mapping</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="view_id" ref="view_predefined_models_kanban_unified"/>
+        <field name="context">{'search_default_active': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Welcome to the Management Dashboard!
+            </p>
+            <p>
+                This dashboard provides a comprehensive overview of all predefined models and access rights.
+                Use the different views to manage your division models and permissions efficiently.
+            </p>
+        </field>
+    </record>
+
+</odoo>

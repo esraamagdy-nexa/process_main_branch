@@ -1,0 +1,246 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_stock_report_quantity_by_location
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-03 18:26+0000\n"
+"PO-Revision-Date: 2025-11-03 18:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__availability
+msgid "Availability"
+msgstr "التوفر"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__barcode
+msgid "Barcode"
+msgstr "الباركود"
+
+#. module: nx_stock_report_quantity_by_location
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_prepare_form_view
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__cost
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__create_uid
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__create_date
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__display_name
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,help:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__location_type
+msgid "Filter locations by type"
+msgstr "فلترة المواقع حسب النوع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_search_view
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: nx_stock_report_quantity_by_location
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_search_view
+msgid "Group by Location"
+msgstr "تجميع حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__id
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,help:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__aggregate_by_location_type
+msgid ""
+"If a location type is selected, sum quantities for all locations of that "
+"type"
+msgstr "في حالة تحديد نوع موقع، سيتم جمع الكميات لجميع المواقع من هذا النوع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.actions.act_window,name:nx_stock_report_quantity_by_location.action_stock_report_quantity_by_location_prepare
+msgid "Inventory By Location"
+msgstr "المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.ui.menu,name:nx_stock_report_quantity_by_location.menu_quantity_by_location
+msgid "Inventory by Location"
+msgstr "المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__write_uid
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__write_date
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__location_id
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_search_view
+msgid "Location"
+msgstr "الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__location_type
+msgid "Location Type"
+msgstr "نوع الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__location_ids
+msgid "Locations"
+msgstr "المواقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__min_quantity
+msgid "Min Quantity"
+msgstr "الحد الأدنى للكمية"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields.selection,name:nx_stock_report_quantity_by_location.selection__stock_report_quantity_by_location_prepare__availability__on_hand
+msgid "On Hand"
+msgstr "الكمية المتاحة"
+
+#. module: nx_stock_report_quantity_by_location
+#. odoo-python
+#: code:addons/nx_stock_report_quantity_by_location/wizards/stock_report_quantity_by_location_prepare.py:0
+#, python-format
+msgid "Please select at least one location or enable 'Sum by Location Type'."
+msgstr "يرجى تحديد موقع واحد على الأقل أو تفعيل 'الجمع حسب نوع الموقع'."
+
+#. module: nx_stock_report_quantity_by_location
+#. odoo-python
+#: code:addons/nx_stock_report_quantity_by_location/wizards/stock_report_quantity_by_location_prepare.py:0
+#, python-format
+msgid "Please select a location type when using 'Sum by Location Type'."
+msgstr "يرجى تحديد نوع الموقع عند استخدام 'الجمع حسب نوع الموقع'."
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__product_category_id
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__default_code
+msgid "Product Code"
+msgstr "كود المنتج"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__product_name
+msgid "Product Name"
+msgstr "اسم المنتج"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__uom_id
+msgid "Product UoM"
+msgstr "وحدة قياس المنتج"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__quantity_unreserved
+msgid "Qty Free"
+msgstr "الكمية المتاحة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__quantity_on_hand
+msgid "Qty On Hand"
+msgstr "الكمية الموجودة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__quantity_reserved
+msgid "Qty Reserved"
+msgstr "الكمية المحجوزة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_prepare_form_view
+msgid "Retrieve the Inventory Quantities"
+msgstr "استرجاع كميات المخزون"
+
+#. module: nx_stock_report_quantity_by_location
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_search_view
+msgid "Search Stock Report Quantity by Location"
+msgstr "البحث في تقرير المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,help:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__min_quantity
+msgid "Show only products with quantity greater than this threshold"
+msgstr "عرض المنتجات التي كميتها أكبر من هذا الحد فقط"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model,name:nx_stock_report_quantity_by_location.model_stock_report_quantity_by_location
+msgid "Stock Report By Location"
+msgstr "تقرير المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model,name:nx_stock_report_quantity_by_location.model_stock_report_quantity_by_location_prepare
+msgid "Stock Report Quantity By Location Prepare"
+msgstr "إعداد تقرير كميات المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#. odoo-python
+#: code:addons/nx_stock_report_quantity_by_location/wizards/stock_report_quantity_by_location_prepare.py:0
+#, python-format
+msgid "Stock Report by Location"
+msgstr "تقرير المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model_terms:ir.ui.view,arch_db:nx_stock_report_quantity_by_location.stock_report_quantity_by_location_pivot_view
+msgid "Stock by Location"
+msgstr "المخزون حسب الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__aggregate_by_location_type
+msgid "Sum by Location Type"
+msgstr "الجمع حسب نوع الموقع"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields.selection,name:nx_stock_report_quantity_by_location.selection__stock_report_quantity_by_location_prepare__availability__unreserved
+msgid "Unreserved"
+msgstr "غير محجوز"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,help:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location_prepare__availability
+msgid "Unreserved is the Stock On Hand minus the reservations"
+msgstr "الكمية غير المحجوزة هي الكمية الموجودة ناقص الحجوزات"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__value
+msgid "Value"
+msgstr "القيمة"
+
+#. module: nx_stock_report_quantity_by_location
+#: model:ir.model.fields,field_description:nx_stock_report_quantity_by_location.field_stock_report_quantity_by_location__wiz_id
+msgid "Wiz"
+msgstr "المعالج"

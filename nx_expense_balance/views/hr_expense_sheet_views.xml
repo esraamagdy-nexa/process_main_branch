@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_expense_sheet_form_inherit_balance" model="ir.ui.view">
+        <field name="name">hr.expense.sheet.form.inherit.balance</field>
+        <field name="model">hr.expense.sheet</field>
+        <field name="inherit_id" ref="hr_expense.view_hr_expense_sheet_form"/>
+        <field name="arch" type="xml">
+            <!-- Add Balance and Remaining fields after payment_method_line_id field -->
+            <xpath expr="//field[@name='payment_method_line_id']" position="after">
+                <field name="account_balance" optional="hide" readonly="1" widget="monetary"
+                       invisible="payment_mode != 'company_account'"/>
+            </xpath>
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="remaining_balance" optional="hide" readonly="1" widget="monetary"
+                       invisible="payment_mode != 'company_account'"/>
+            </xpath>
+        </field>
+    </record>
+    
+    <!-- Add Balance and Remaining fields to tree view -->
+    <record id="view_expense_sheet_tree_inherit_balance" model="ir.ui.view">
+        <field name="name">hr.expense.sheet.tree.inherit.balance</field>
+        <field name="model">hr.expense.sheet</field>
+        <field name="inherit_id" ref="hr_expense.view_hr_expense_sheet_tree"/>
+        <field name="arch" type="xml">
+            <!-- Add Balance and Remaining fields after total_amount field -->
+            <xpath expr="//field[@name='total_amount']" position="after">
+                <field name="account_balance" optional="show" readonly="1" widget="monetary"
+                       invisible="payment_mode != 'company_account'"/>
+                <field name="remaining_balance" optional="show" readonly="1" widget="monetary"
+                       invisible="payment_mode != 'company_account'"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
+

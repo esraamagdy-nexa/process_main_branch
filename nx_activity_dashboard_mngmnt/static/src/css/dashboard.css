@@ -1,0 +1,37 @@
+/* NX Activity Dashboard Management Styles */
+
+/* Dashboard Cards */
+.nx-activity-dashboard-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.nx-activity-dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Responsive Layout */
+.activity_dash_card .col-sm-6.col-md-4 {
+    transition: all 0.3s ease;
+}
+
+/* Single button - center it */
+.activity_dash_card .col-sm-6.col-md-4:only-child {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+    margin: 0 auto;
+}
+
+/* Two buttons - distribute evenly */
+.activity_dash_card .col-sm-6.col-md-4:nth-last-child(2):first-child,
+.activity_dash_card .col-sm-6.col-md-4:nth-last-child(2):first-child + .col-sm-6.col-md-4 {
+    flex: 0 0 50%;
+    max-width: 50%;
+}

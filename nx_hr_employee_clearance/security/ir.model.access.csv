@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_clearance_plan_hr,clearance.plan.hr,model_hr_clearance_plan,hr.group_hr_user,1,1,1,0
+access_clearance_plan_manager,clearance.plan.manager,model_hr_clearance_plan,hr.group_hr_manager,1,1,1,1
+access_clearance_item_hr,clearance.item.hr,model_hr_clearance_item,hr.group_hr_user,1,1,1,0
+access_clearance_item_manager,clearance.item.manager,model_hr_clearance_item,hr.group_hr_manager,1,1,1,1
+access_clearance_request_hr,clearance.request.hr,model_hr_clearance_request,hr.group_hr_user,1,1,1,0
+access_clearance_request_manager,clearance.request.manager,model_hr_clearance_request,hr.group_hr_manager,1,1,1,1
+access_clearance_line_hr,clearance.line.hr,model_hr_clearance_line,hr.group_hr_user,1,1,1,0
+access_clearance_line_manager,clearance.line.manager,model_hr_clearance_line,hr.group_hr_manager,1,1,1,1

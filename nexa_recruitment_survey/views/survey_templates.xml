@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Survey Header Template - Add Interview Info after title -->
+        <template id="survey_fill_header_inherit_recruitment" name="Survey Header with Recruitment Info" inherit_id="survey.survey_fill_header">
+            <xpath expr="//h1[@class='o_survey_main_title pt-4']" position="after">
+                <!-- Application Information for Recruitment Surveys -->
+                <div t-if="survey.survey_type == 'recruitment' and applicant_context" class="mb-4 pt-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Interview Information</h3>
+                        </div>
+                        <div class="card-body">
+                            <h4>Candidate Information</h4>
+                            <div class="border rounded p-3">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p t-if="applicant_context.get('name')">
+                                            <strong>Name:</strong> <span t-esc="applicant_context.get('name')"/>
+                                        </p>
+                                        <p t-if="applicant_context.get('email')">
+                                            <strong>Email:</strong> <span t-esc="applicant_context.get('email')"/>
+                                        </p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p t-if="applicant_context.get('phone')">
+                                            <strong>Phone:</strong> <span t-esc="applicant_context.get('phone')"/>
+                                        </p>
+                                        <p t-if="applicant_context.get('job_position')">
+                                            <strong>Applied Position:</strong> <span t-esc="applicant_context.get('job_position')"/>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="row mt-3">
+                                    <div class="col-md-6">
+                                        <p t-if="applicant_context.get('stage')">
+                                            <strong>Current Stage:</strong> <span t-esc="applicant_context.get('stage')"/>
+                                        </p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p t-if="applicant_context.get('company')">
+                                            <strong>Company:</strong> <span t-esc="applicant_context.get('company')"/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </template>
+
+    </data>
+</odoo>

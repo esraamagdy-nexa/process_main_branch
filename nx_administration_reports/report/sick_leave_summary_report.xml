@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="sick_leave_summary_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial;">
+
+                        <div style="text-align: center; margin-bottom: 30px;">
+                            <h3 style="display: inline-block; border-bottom: 1px solid #000; padding-bottom: 5px; font-weight: bold;">" ملخص الإجازات المرضية "</h3>
+                        </div>
+
+                        <div style="border: 1px solid #000; padding: 15px; margin-bottom: 20px; text-align: right;">
+                            <div class="row" style="margin-bottom: 10px;">
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span style="font-weight: bold;">رقم العامل : </span>
+                                    <t t-esc="o.barcode"/>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span style="font-weight: bold;">الاســـــم : </span>
+                                    <t t-esc="o.employee_id.name"/>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span style="font-weight: bold; text-align: right;">القســـم : </span>
+                                    <t t-esc="o.department_id.name"/>
+                                </div>
+                                <div class="col-6" style="text-align: right; direction: rtl;">
+                                    <span style="font-weight: bold;">الوظيفـــــة : </span>
+                                    <t t-esc="o.job_id.name"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center; margin-bottom: 20px;">
+                            <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                            <span>ابتداء من تاريخ </span>
+                            <span style="border-bottom: 1px solid #000; padding: 0 30px;"></span>
+                            <span> ولغاية تاريخ </span>
+                        </div>
+
+                        <!-- First Section (No Title) -->
+                        <div style="margin-bottom: 20px;">
+                            <div class="row">
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .4</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .5</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .6</p>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .1</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .2</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .3</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3/4 Pay Section -->
+                        <div style="margin-bottom: 20px; border-top: 1px solid #ccc; padding-top: 15px;">
+                            <p style="text-align: center; font-weight: bold; text-decoration: underline;">" ستة ايام ثلاثة ارباع الاجر "</p>
+                            <div class="row">
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .4</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .5</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .6</p>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .1</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .2</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .3</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Half Pay Section -->
+                        <div style="margin-bottom: 20px; border-top: 1px solid #ccc; padding-top: 15px;">
+                            <p style="text-align: center; font-weight: bold; text-decoration: underline;">" ستة ايام نصف الاجر "</p>
+                            <div class="row">
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .4</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .5</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .6</p>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .1</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .2</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .3</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quarter Pay Section -->
+                        <div style="margin-bottom: 20px; border-top: 1px solid #ccc; padding-top: 15px;">
+                            <p style="text-align: center; font-weight: bold; text-decoration: underline;">" ستة أيام ربع الأجر "</p>
+                            <div class="row">
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .4</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .5</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .6</p>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .1</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .2</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .3</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Another Quarter Pay Section -->
+                        <div style="margin-bottom: 20px; border-top: 1px solid #ccc; padding-top: 15px; page-break-inside: avoid; break-inside: avoid;">
+                            <p style="text-align: center; font-weight: bold; text-decoration: underline;">" ستة أيام ربع الأجر "</p>
+                            <div class="row">
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .4</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .5</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .6</p>
+                                </div>
+                                <div class="col-6" style="text-align: right;">
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .1</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .2</p>
+                                    <p><span style="border-bottom: 1px solid #000; display: inline-block; width: 150px;"></span> .3</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>
+

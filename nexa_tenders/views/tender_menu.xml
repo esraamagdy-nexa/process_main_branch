@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Actions for existing models -->
+    <record id="action_master_division" model="ir.actions.act_window">
+        <field name="name">Master Divisions</field>
+        <field name="res_model">master.division</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_sub_division" model="ir.actions.act_window">
+        <field name="name">Sub Divisions</field>
+        <field name="res_model">sub.division</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_division_item" model="ir.actions.act_window">
+        <field name="name">Division Items</field>
+        <field name="res_model">division.item</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Root Menu -->
+    <menuitem id="menu_tenders_root" name="Tenders" sequence="10" web_icon="nexa_tenders,static/description/icon.png"/>
+    
+    <!-- Tenders Menu -->
+    <menuitem id="menu_all_tenders" name="Tenders" parent="menu_tenders_root" action="action_all_tenders" sequence="5"/>
+    
+    <!-- Configuration Menu -->
+    <menuitem id="menu_tenders_configuration" name="Configuration" parent="menu_tenders_root" sequence="30"/>
+    
+    <!-- Management Dashboard - Debugging menu, action commented -->
+    <!-- <menuitem id="menu_management_dashboard" name="Management Dashboard" parent="menu_tenders_configuration" action="action_management_dashboard" sequence="5"/> -->
+    
+    <!-- Predefined Models Management - Debugging menu, action commented -->
+    <!-- <menuitem id="menu_predefined_models_unified" name="Predefined Models" parent="menu_tenders_configuration" action="action_predefined_models_unified" sequence="10"/> -->
+    
+    <!-- Access Rights Management - Debugging menu, action commented -->
+    <!-- <menuitem id="menu_access_rights_unified" name="Access Rights" parent="menu_tenders_configuration" action="action_access_rights_unified" sequence="15"/> -->
+    
+    <!-- Tender Data Menu -->
+    <menuitem id="menu_tenders_tender_data" name="Tender Data" parent="menu_tenders_configuration" sequence="20"/>
+
+    <menuitem id="menu_master_division" name="Master Division"
+              parent="menu_tenders_tender_data"
+              action="action_master_division"
+              sequence="10"/>
+    <menuitem id="menu_sub_division" name="Sub Division"
+              parent="menu_tenders_tender_data"
+              action="action_sub_division"
+              sequence="20"/>
+    <menuitem id="menu_division_item" name="Item"
+              parent="menu_tenders_tender_data"
+              action="action_division_item"
+              sequence="30"/>
+</odoo>

@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="comprehensive_penalties_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page" style="font-family: Arial; font-size: 8px; direction: rtl;">
+
+                        <table style="width: 100%; border-collapse: collapse; border: 1px solid #000;">
+                            <thead>
+                                <tr>
+                                    <th rowspan="2"
+                                        style="border: 1px solid #000; padding: 6px; text-align: center; width: 2%; vertical-align: middle;">
+                                        <strong>م</strong>
+                                    </th>
+                                    <th rowspan="2"
+                                        style="border: 1px solid #000; padding: 6px; text-align: center; width: 28%; vertical-align: middle;">
+                                        <strong>أنواع المخالفات</strong>
+                                    </th>
+                                    <th colspan="5"
+                                        style="border: 1px solid #000; padding: 6px; text-align: center; vertical-align: middle;">
+                                        <strong>الجزاءات</strong>
+                                    </th>
+                                    <th rowspan="2"
+                                        style="border: 1px solid #000; padding: 6px; text-align: center; width: 24%; vertical-align: middle;">
+                                        <strong>ملاحظات</strong>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th style="border: 1px solid #000; padding: 5px; text-align: center; width: 9%;">
+                                        <strong>أول مرة</strong>
+                                    </th>
+                                    <th style="border: 1px solid #000; padding: 5px; text-align: center; width: 9%;">
+                                        <strong>ثاني مرة</strong>
+                                    </th>
+                                    <th style="border: 1px solid #000; padding: 5px; text-align: center; width: 9%;">
+                                        <strong>ثالث مرة</strong>
+                                    </th>
+                                    <th style="border: 1px solid #000; padding: 5px; text-align: center; width: 9%;">
+                                        <strong>رابع مرة</strong>
+                                    </th>
+                                    <th style="border: 1px solid #000; padding: 5px; text-align: center; width: 9%;">
+                                        <strong>خامس مرة</strong>
+                                    </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>أولاً</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        <strong>مخالفات الدوام</strong>
+                                    </td>
+                                    <td colspan="5"
+                                        style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                    </td>
+                                    <td rowspan="28"
+                                        style="border: 1px solid #000; padding: 5px; text-align: right; vertical-align: top; line-height: 1.3; font-size: 11px;">
+                                        1- تخضع هذه اللائحة في تنفيذها لأحكام القانون
+                                        <br/>
+                                        رقم 16 لسنة 2010 .
+                                        <br/>
+                                        2- يجوز استبدال أي عقوبة وصلت حدها
+                                        <br/>
+                                        الأقصى الى إيقاف العامل من العمل بدون
+                                        <br/>
+                                        راتب على الا يتجاوز ذلك الإيقاف عشرةً
+                                        <br/>
+                                        أيام خلال الشهر الواحد .
+                                        <br/>
+                                        3- إذا تكررت نفس المخالفة لاكثر من خسة
+                                        <br/>
+                                        مرات خلال ثلاث شهور جاز فصل العامل
+                                        <br/>
+                                        مع صرف مكافأة ماعدا في الحالات
+                                        <br/>
+                                        (1.2,3,4,5,6,7,8,9) ليكتفى بمضاعفة
+                                        <br/>
+                                        العقوبة او إيقافه لمده أقصاها عشرة أيام .
+                                        <br/>
+                                        4. يخطر العامل بكل جزاء يوقع عليه كما يدون
+                                        <br/>
+                                        الجزاء في ملفه .
+                                        <br/>
+                                        5- لا يوقع جزاء على عامل لامر ارتكب خارج
+                                        <br/>
+                                        مكان العمل الا اذا كان له علاقة بالعمل .
+                                        <br/>
+                                        6- لا توقع اكثر من عقوبة واحدة للمخالفة
+                                        <br/>
+                                        الواحدة .
+                                        <br/>
+                                        7- إذا وقعت مخالفة بعد مضي ثلاثة اشهر من
+                                        <br/>
+                                        مخالفة من نفس النوع اعتبرت الأولى من
+                                        <br/>
+                                        نوعها .
+                                        <br/>
+                                        8- لا يعاقب العامل على مخالفة ارتكيها ومضى
+                                        <br/>
+                                        على تاريخ ثبوتها 15 يوم أو موعد دفع
+                                        <br/>
+                                        الأجور عاده .
+                                        <br/>
+                                        9- لا يجوز أن يزيد الخصم عن أجر خمسة أيام
+                                        <br/>
+                                        في الشهر الواحد ولا يجوز الإيقاف عن
+                                        <br/>
+                                        العمل لأكثر من عشرة أيام
+                                        <br/>
+                                        10- هذه الجزاءات في الحد الأقصى ويجوز
+                                        <br/>
+                                        توقيع عقوبات أخف منها .
+                                        <br/>
+                                        11- تودع حصيلة الغرمات في صندوق
+                                        <br/>
+                                        الجزاءات للصرف منه على النواحى
+                                        <br/>
+                                        الاجتماعية الخاصة بالعاملين وذلك تحت
+                                        <br/>
+                                        إشراف وزارة الشئون الاجتماعية والعمل .
+                                        <br/>
+                                        12- العمل بهذه اللائحة اعتبار من تاريخ
+                                        <br/>
+                                        2010/03/10
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>1</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        عدم اثيات ميعاد الدوئم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        لفت نظر
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 10% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>2</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التأخير عن مواعرد العمل من 10:1 دقيقة
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار كتايي
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 10% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>3</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التاخير عن مواعيد العمل من 30:11 دقيقة
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 10% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 75% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>4</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التأخير عن مواعيد العمل من 60:31 دقيقة
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 15% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 75% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومان
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>5</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التأخير عن العمل أكثر من 60 دقيقة
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 75% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومان
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>6</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        غياب بدون إذن أو عذر مقبول
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة ايام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>7</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        ترك العمل أو الانصراف قبل الميعاد يدون إذن
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 10% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم نصف يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومان
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>ثانيا</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        <strong>مخالفات نظام العمل</strong>
+                                    </td>
+                                    <td colspan="5"
+                                        style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>8</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        الأكل والنوم اثناء العمل وقراءة مالا علاقة له بالعمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة ايام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>9</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        استقبال الزائرين بمكان العمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 25% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة ايام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>10</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        ادخال منشورات وتوزيعها أو لصقها على الجدران بدون إذن
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة ايام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>11</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        المراهنة او المقامرة وجمع المال بدون إذن
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم 50% من<br/>مرتب يوم
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة ايام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>12</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        رفض تتفيذ تعليمات العمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة ايام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>13</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        رفض العمل بدون مبرر
+                                    </td>
+                                    <td colspan="4"
+                                        style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        يثبت في محضر ويعتبر العلمل مستقيلا
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>14</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        استعمال ممتلكات المؤسسة استعمالا شخصيا
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>15</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        إهمال ينتج عنه ضرر بليغ للاموال والأرواح فى الشركة
+                                    </td>
+                                    <td colspan="4"
+                                        style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        الفصل بدرن مكافأة أو اعلان مع حفظ كافة حقوق الشركة القانونية والمدنية وفتا
+                                        للقانون
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>16</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        تعمد تخفيض الإنتاج
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>17</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        سوء التصرف مع الزملاء
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>18</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        تقديم بيانات غير صعيحة أو دقيقة ولا تضر بالعيل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        لفت نظر
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار خصم يوم عمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>ثالثا</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        <strong>مخالفات السلوك</strong>
+                                    </td>
+                                    <td colspan="5"
+                                        style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>19</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        استغلال اسم الشركة لمنفعة خاصة
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>20</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        عدم الظهور بمظهر لائق بالعمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        لفت نظر
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        إنذار
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>21</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التمارض أثناء العمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>22</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        مخالفة التعليمات الصحيحة في مكان العمل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>23</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        رفض التقتيش عند مغادرة اماكن العمل عند الاقتضاء
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>24</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التأخير بدون مبرر في توريد الأمرال المحصلة لحساب الشركة
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        <strong>25</strong>
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: right; vertical-align: middle;">
+                                        التعدى بالقول أو الضرب على أحد الزملاء
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يوم كامل
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم يومين
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم ثلاثة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم أربعة أيام
+                                    </td>
+                                    <td style="border: 1px solid #000; padding: 4px; text-align: center; vertical-align: middle;">
+                                        خصم خمسة أيام
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div style="text-align: right; font-size: 8px;">
+                            <strong style="padding-right: 10px;">رابعا: لصاحب العمل فصل العامل فى إحدى الحالات التالية
+                                :
+                            </strong>
+                            <div style="padding-right: 25px;">1- إذا حكم عليه نهائيا بجريمة ماسة بالشرف أو الأمانة أو
+                                الاخلاق .
+                            </div>
+                            <div style="padding-right: 25px;">2- إذا ارتكب عملا مخلا بالأداب العامة في مكان العمل .
+                            </div>
+                            <div style="padding-right: 25px;">3- إذا وقع منه اعتداء على أحد زملانه أو علي صاحب العمل أو
+                                من ينوب عنه أثناء العمل أو سبه .
+                            </div>
+                            <div style="padding-right: 25px;">4- إذا أخل أو قصر في أي من الالتزامات المفروضة عليه بنصوص
+                                العقد وأحكام هذا القانون .
+                            </div>
+                            <div style="padding-right: 10px;">وفي هذا الحالات لا يترتب على قرار الفصل حرمان العامل من
+                                مكافأة نهاية الخدمة (مادة41/فقره ب)
+                            </div>
+                        </div>
+
+                        <div style="text-align: right; font-size: 8px;">
+                            <strong style="padding-right: 10px;">خامسا : لصاحب العمل أن يفصل العامل دون اخطار أو تعويض
+                                أو مكافأة إذا ارتكب العامل أحد الأفعال الأتبة
+                            </strong>
+                            <div style="padding-right: 25px;">1- إذا ارتكب العمال خطأ نتجت عنه خسارة جسمية لصاحب العمل
+                                .
+                            </div>
+                            <div style="padding-right: 25px;">2- إذا ثبت أن العامل قد حصل على العمل نتيجة غش أو تدليس
+                                .
+                            </div>
+                            <div style="padding-right: 25px;">3- إذا افشى العامل الأسرار الخاصة بالمنشأة مما تسبب أو كان
+                                من شأنه يتسبب في خسارة محققة لها (المادة 41/ فقرة أ)
+                            </div>
+                        </div>
+
+                        <div style="text-align: right; font-size: 8px;">
+                            <strong style="padding-right: 10px;">سادساً:</strong>
+                            <span>إذا انقطع العامل عن العمل دون عذر مقبول سبعة أيام متصلة أو عشرون يوما متفرقة خلال سنة
+                                جاز لصاحب العمل اعتباره، مستقيلا حكما وفي هذه الحالة تسرى احكام المادة (53)
+                            </span>
+                            <div style="padding-right: 10px;">من هذا القانون في شأن استحقاق العامل لمكافأة نهاية الخدمة
+                                (42) .
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-4" style="text-align: center;">
+                                <strong>مدير الشركة</strong>
+                            </div>
+                            <div class="col-4" style="text-align: center;">
+                                <strong>باحث قانوني بإدارة علاقات العمل<br/>الهيئة العامة للقوى العاملة
+                                </strong>
+                            </div>
+                            <div class="col-4" style="text-align: center;">
+                                <strong>مدير إدارة علاقات العمل<br/>الهيئة العامة للقوى العاملة
+                                </strong>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

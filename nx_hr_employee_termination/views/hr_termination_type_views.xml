@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Termination Type Form View -->
+    <record id="view_hr_termination_type_form" model="ir.ui.view">
+        <field name="name">hr.termination.type.form</field>
+        <field name="model">hr.termination.type</field>
+        <field name="arch" type="xml">
+            <form string="Termination &amp; EOS Type">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="code"/>
+                        </group>
+                        <group>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <field name="description" placeholder="Add description..."/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Termination Type List View -->
+    <record id="view_hr_termination_type_tree" model="ir.ui.view">
+        <field name="name">hr.termination.type.tree</field>
+        <field name="model">hr.termination.type</field>
+        <field name="arch" type="xml">
+            <list string="Termination &amp; EOS Types" editable="bottom">
+                <field name="name"/>
+                <field name="code"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Termination Type Action -->
+    <record id="action_hr_termination_type" model="ir.actions.act_window">
+        <field name="name">Termination &amp; EOS Types</field>
+        <field name="res_model">hr.termination.type</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Menu -->
+    <menuitem id="menu_hr_termination_type" name="Termination &amp; EOS Types" parent="menu_hr_termination_root"
+              action="action_hr_termination_type" sequence="1"/>
+
+</odoo>

@@ -1,0 +1,249 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nexa_ss_portal_attendance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-09 11:13+0000\n"
+"PO-Revision-Date: 2025-12-09 11:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "<i class=\"fa fa-arrow-left me-2\"/>Back to Attendance"
+msgstr "<i class=\"fa fa-arrow-left me-2\"/>العودة إلى الحضور"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "<i class=\"fa fa-clock-o me-2\"/>Still checked in"
+msgstr "<i class=\"fa fa-clock-o me-2\"/>لا يزال حاضرا"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "<i class=\"fa fa-clock-o me-2\"/>Total Worked Hours"
+msgstr "<i class=\"fa fa-clock-o me-2\"/>إجمالي ساعات العمل"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "<i class=\"fa fa-history me-2\"/>Attendance History"
+msgstr "<i class=\"fa fa-history me-2\"/>سجل الحضور"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"<i class=\"fa fa-inbox fa-3x mb-3 d-block\"/>\n"
+"                                            No attendance records found."
+msgstr ""
+"<i class=\"fa fa-inbox fa-3x mb-3 d-block\"/>\n"
+"لم يتم العثور على سجلات حضور."
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "<i class=\"fa fa-sign-in me-2\"/>Check In"
+msgstr "<i class=\"fa fa-sign-in me-2\"/>تسجيل الوصول"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "<i class=\"fa fa-sign-out me-2\"/>Check Out"
+msgstr "<i class=\"fa fa-sign-out me-2\"/>الخروج"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "<option value=\"\">-- Choose Project --</option>"
+msgstr "<option value=\"\">-- اختار المشروع --</option>"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "<small>Welcome</small>"
+msgstr "<small>مرحبا</small>"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"<span class=\"badge bg-warning\">\n"
+"                                                    <i class=\"fa fa-clock-o\"/>Active\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"badge bg-warning\">\n"
+"<i class=\"fa fa-clock-o\"/>نشط\n"
+"</span>"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"<strong>Checked in at</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>تم تسجيل الدخول</strong>\n"
+"<br/>"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"<strong>Current Project:</strong>\n"
+"                                            <br/>"
+msgstr "<strong>المشروع الحالي:</strong>\n"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"<strong>Last Check out</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>آخر موعد للخروج</strong>\n"
+"<br/>"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"<strong>Working Hours:</strong>\n"
+"                                            <br/>\n"
+"                                            <span style=\"font-size: 1.5em; font-weight: bold;\" id=\"hours_counter\">\n"
+"                                                00:00:00\n"
+"                                            </span>"
+msgstr ""
+"ساعات العمل:\n"
+"\n"
+"<span style=\"font-size: 1.5em; font-weight: bold;\" id=\"hours_counter\">\n"
+"00:00:00\n"
+"                                        </span>"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "Attendance Details"
+msgstr "تفاصيل الحضور"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "Check In"
+msgstr "سجل دخول"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Check In/Out & View Attendance History"
+msgstr "تسجيل الدخول/الخروج وعرض سجل الحضور"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "Check Out"
+msgstr "سجل خروج"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "Close"
+msgstr "يغلق"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "Date"
+msgstr "تاريخ"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "Date:"
+msgstr "تاريخ:"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Error during check-in: %s"
+msgstr "خطأ أثناء تسجيل الوصول: %s"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Error during check-out: %s"
+msgstr "خطأ أثناء الخروج: %s"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Invalid project."
+msgstr "مشروع غير صالح."
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "My Attendance"
+msgstr "حضوري"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "My Attendances"
+msgstr "حضوري"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "No active check-in found. Please check in first."
+msgstr "لم يتم العثور على تسجيل وصول نشط. يُرجى تسجيل الوصول أولاً."
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "No employee linked to your account."
+msgstr "لا يوجد موظف مرتبط بحسابك."
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "No previous check-out"
+msgstr "لا يوجد تسجيل مغادرة مسبق"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "Ongoing"
+msgstr "مستمر"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Please select a project."
+msgstr "الرجاء اختيار المشروع."
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "Project"
+msgstr "المشروع"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid ""
+"Select Project\n"
+"                                                <span class=\"text-danger\">*</span>"
+msgstr "اختار المشروع\n"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Successfully checked in at %s for project: %s"
+msgstr "تم تسجيل الدخول بنجاح إلى %s للمشروع: %s"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "Successfully checked out. Worked hours: %.2f"
+msgstr "تم الدفع بنجاح. ساعات العمل: %.2f"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance_detail
+msgid "Time:"
+msgstr "وقت:"
+
+#. module: nexa_ss_portal_attendance
+#: model_terms:ir.ui.view,arch_db:nexa_ss_portal_attendance.portal_my_attendance
+msgid "Worked Hours"
+msgstr "ساعات العمل"
+
+#. module: nexa_ss_portal_attendance
+#. odoo-python
+#: code:addons/nexa_ss_portal_attendance/controllers/portal_attendance.py:0
+msgid "You are already checked in. Please check out first."
+msgstr "لقد قمت بتسجيل الدخول بالفعل. يرجى تسجيل الخروج أولاً."

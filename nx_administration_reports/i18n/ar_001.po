@@ -1,0 +1,2273 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_administration_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-18 15:10+0000\n"
+"PO-Revision-Date: 2025-12-21 12:47+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && "
+"n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.8\n"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_acknowledgment_report
+msgid "'Acknowledgment - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_appointment_letter_report
+msgid "'Appointment Letter - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_business_trip_application_report
+msgid "'Business Trip Application - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_business_trip_form_report
+msgid "'Business Trip Form - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_experience_certificate_report
+msgid "'Experience Certificate - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_final_warning_termination_report
+msgid "'Final Warning Termination - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_penalty_notice_report
+msgid "'Penalty Notice - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_salary_continuity_certificate_report
+msgid "'Salary Continuity Certificate - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_to_whom_it_may_concern_report
+msgid "'To Whom It May Concern - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_vacation_request_report
+msgid "'Vacation Request - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_warning_letter_report
+msgid "'Warning Letter - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_warning_letter_deduction_report
+msgid "'Warning Letter Deduction - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_commencement_advice_report
+msgid "'Work Commencement - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "( طلب إجازة )"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+":\n"
+"                                    التاريخ"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+":\n"
+"                                    رقم الطلب"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ": الإدارة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ": الإسم"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ": الوظيفة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ": رقم الموظف"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid ":نظرا لثبوت ارتكابك الأعمال التالية"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "<span style=\"font-weight: bold;\">...تحية طيبة وبعد</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "<span style=\"font-weight: bold;\">Date :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "<span style=\"font-weight: bold;\">GREETINGS ...</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "<span style=\"font-weight: bold;\">Mr./</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "<span style=\"font-weight: bold;\">التاريخ :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "<span style=\"font-weight: bold;\">السيد /</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span style=\"padding-right: 50px;\">المحترم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span style=\"padding-right: 70px;\">المحترم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "<span style=\"padding: 0 10px;\">-</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<span style=\"padding: 0 10px;\">/</span>\n"
+"                                    <span style=\"padding: 0 10px;\">/</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"<span style=\"width: 30%;\">إسم المدير :</span>\n"
+"                                <span style=\"padding: 0 10px;\">\n"
+"                                </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid "<span style=\"width: 30%;\">الإدارة :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"<span style=\"width: 30%;\">التاريخ :</span>\n"
+"                                <span style=\"padding: 0 10px;\">\n"
+"                                </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"<span style=\"width: 30%;\">التوقيع :</span>\n"
+"                                <span style=\"padding: 0 10px;\">\n"
+"                                </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid "<span style=\"width: 30%;\">الوظيفة :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid "<span style=\"width: 30%;\">رقم الموظف :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid "<span style=\"width: 30%;\">على الموظف (الإسم) :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"<span style=\"width: 30%;\">وذلك بسبب :</span>\n"
+"                                <span style=\"padding: 0 10px;\">\n"
+"                                </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span> إلى</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span> من</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>(</span>\n"
+"                                <span style=\"padding: 0 20px;\"/>\n"
+"                                <span>)</span>\n"
+"                                <span>يوم إجازتي السنوية المستحقة اعتباراً من</span>\n"
+"                                <span style=\"padding: 0 50px;\"/>\n"
+"                                <span>حتى</span>\n"
+"                                <span style=\"padding: 0 50px;\"/>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>(</span>\n"
+"                                <span style=\"padding: 0 20px;\"/>\n"
+"                                <span>)</span>\n"
+"                                <span>يوم بدون راتب اعتبارا من</span>\n"
+"                                <span style=\"padding: 0 50px;\"/>\n"
+"                                <span>حتى</span>\n"
+"                                <span style=\"padding: 0 50px;\"/>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>(And received all his claims and dues for the same period).</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>(علما بأنه قد تم صرف كافة مستحقاته عن تلك الفترة )</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>)</span>\n"
+"                                    <span>د.ك</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid ""
+"<span>)</span>\n"
+"                                <span>يعمل بوظيفة</span>\n"
+"                                ("
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "<span>* Employee resumes duty on</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "<span>* التحق الموظف بعمله بتاريخ</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>- New appointment with effect from:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>- Will be included in the salaries of the month:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span>... تحية طيبة وبعد</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: أيام المهمة</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: اعتماد الصرف</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: المدير العام</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: المستحقات</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: بتاريخ</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: بدل السفر اليومي</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: بموجب سند الصرف رقم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: رئيس القسم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: رئيس المحاسبة</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: في مهمة رسمية إلى</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: مدير شئون الموظفين</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: ملاحظات</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>: من إدارة / قسم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>:تعيين جديد إعتبارا من -</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>:سيتم إدراجة ضمن رواتب شهر -</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>:ملاحظات</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid ""
+"<span>A sum of:</span>\n"
+"                                        <span style=\"padding: 50px;\">Only Zero K.D and Zero Fils K.D</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>Civil ID :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid ""
+"<span>DEPT SIGNATURE</span>\n"
+"                                <span>توقيع المدير المختص</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Daily allowance :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>Date :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>Date of Hire</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Dated :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Days of mission:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid ""
+"<span>EMPLOYEE SIGNATURE</span>\n"
+"                                <span>توقيع الموظف</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Entitlement :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>FOR HR DEPT. USE ONLY</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid ""
+"<span>For the period</span>\n"
+"                                    <span>from :</span>\n"
+"                                    <span style=\"padding: 0 70px;\">Till :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>From Dept./ Dev.:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>General Manager :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<span>HR Mannger</span>\n"
+"                                        مدير الموارد البشرية"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Head of Accounts Dept. :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Head of Department :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>It is decided to grant Mr.:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>Job Title :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid ""
+"<span>K.D</span>\n"
+"                                    <span>Only Zero K.D and Zero Fils</span>\n"
+"                                    )"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>Kuwait in :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>Mr ( s ) :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>Nationality :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>Notes:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Payment Approval :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Personnel Manager :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Remarks :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>Remarks:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>To : Personnel Manager</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>To :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>To </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<span>To be arranged by the Company</span>\n"
+"                                    <span>تم ترتيبها بمعرفة الشركة ☐</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<span>To be arranged by the Employee</span>\n"
+"                                    <span>تم ترتيبها بمعرفة الموظف ☐</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>We hereby certify that</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>as a </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>certifies that :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>during the following period From</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>holding</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>nationality was working in our company</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>on a business trip to :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>paid by payment voucher No :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>with monthly salary amounted</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>أرجو التفضل بالموافقة على منحى إجازة مدتها (</span>\n"
+"                                <span style=\"padding: 0 20px;\"/>\n"
+"                                <span>) يوم وحسب الآتى :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid ""
+"<span>إجمالي الخصم :</span>\n"
+"                                <span style=\"margin-right: 90px;\">دينار كويتي</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>إلى السيد / مدير قسم شئون الموظفين</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>اسم الموظف :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "<span>اعتباراً من تاريخ</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>اعتباراً من يوم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span>التاريخ :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>الجنسية :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid ""
+"<span>الجنسية</span>\n"
+"                                <span style=\"padding: 0 10px;\">-</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid ""
+"<span>الجنسية، قد عمل</span>\n"
+"                                    <span>لدينا في الفترات التالية:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>الحصول على تاشيرة لدخول البلد •</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>الراتب الشهرى : (</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>الرقم المدنى :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>السادة :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>السيد ( ة ) :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>السيد / مدير عام الشركة</span>\n"
+"                            <span style=\"padding-right: 50px;\">المحترم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"<span>السيد /</span>\n"
+"                            <span style=\"padding: 0 10px;\">مدير إدارة الموارد البشرية</span>\n"
+"                            <span style=\"padding: 0 30px;\">المحترم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>العنوان ورقم الهاتف أثناء الإجازة :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>القسم :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>القسم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>الكويت في :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>الكويت في:</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span>المدير العام</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>المدير</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>المذكور مقدمين للشركة مبلغ وقدرة (</span>\n"
+"                                    <span style=\"padding: 0 30px;\"/>\n"
+"                                    <span>) د.ك</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>الموافق</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>الوظيفة :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "<span>بأن السيد /</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>بدل كامل ○ نصف بدل ○</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid ""
+"<span>براتب شهري وقدره</span>\n"
+"                                <span>(</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>بناء على طلب العمل المقدم من طرفكم بتاريخ</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>بوظيفة </span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>تاريخ آخر إجازة :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>تاريخ التعيين :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>تشهد إدارة هذه الشركة بأن</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "<span>تشهد شركة</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>تقرر إيفاد السيد /</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid ""
+"<span>تم صرف مبلغ:</span>\n"
+"                                        <span style=\"padding: 50px;\"/>\n"
+"                                        <span>فقط د.ك</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid "<span>توقيع العامل</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid "<span>توقيع المسئول</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span>توقيع الموظف</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>حجز تذكرة سفر درجة أولى / رجال / اعمال سياحية •</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid ""
+"<span>د.ك فقط لا غير</span>\n"
+"                                    )"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid ""
+"<span>د.ك</span>\n"
+"                                <span>)</span>\n"
+"                                 <span>لا غير</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid ""
+"<span>علما بان تعينكم لدينا يخضع لقانون العمل الكويتي رقم 38 لسنه 64 وتعديلاتة والانظمة واللوائح المعمول بها "
+"بالشركة .</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>فقط لا غير</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid ""
+"<span>في الفترة</span>\n"
+"                                    <span>من</span>\n"
+"                                    <span style=\"padding: 0 70px;\">إلى</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "<span>لإستخدام إدارة الموارد البشرية</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>لدى مشروع</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span>مدير الشئون الإدارية</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<span>مدير الفرع</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>مدير المحاسبة</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>مسئول القسم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>مطابقة الإجازة مع جدول الإجازات :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<span>نشهد بأن :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "<span>و كان آخر راتب شهرياً مبلغ وقدره</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "<span>و ما زال يعمل لدينا حتى تاريخه .</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>وذلك براتب إجمالي شهري / يومي وقدره</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid ""
+"<span>وعليه يرجى مراجعة السيد /</span>\n"
+"                                <span style=\"padding-right: 200px;\">لاستلام مهام عملكم .</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid ""
+"<span>يحمل جواز سفر رقم</span>\n"
+"                                <span>(</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<span>يرجى دفع مبلغ وقدرة</span>\n"
+"                                    <span style=\"padding: 0 50px;\"/>\n"
+"                                    <span>د.ك كعلاوة سفر للموظف اعلاه لعدد</span>\n"
+"                                    <span style=\"padding: 0 50px;\"/>\n"
+"                                    <span>ليلة / يوم</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<span>يسرنا إعلامكم بموافقة إدارة الشركة على تعيينكم بوظيفة</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>• Acquire the entry visa to the country</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>• Book round trip frist / business / economy class ticket</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"<span>• أوافق على منح الموظف إجازة مدة السنوية المستحقة ، بالاضافة الى (</span>\n"
+"                                <span style=\"padding: 0 20px;\"/>\n"
+"                                <span>) إجازة بدون مرتب .</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "<span>• لا أوافق على منح الموظف الإجازة المطلوبة بالوقت الحاضر وذلك بسبب :</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<span>○ Full Allowance ○ Half Allowance</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>Allowances</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>Basic Salary</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<strong>For the use of Accounts Dept.</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<strong>For the use of Personnel Dept</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>K.D</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<strong>Kindly take the following procedures</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>Note :</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "<strong>Remarks</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>Signature</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<strong>To be Completed Upon Employee Return</strong>\n"
+"                                <strong>تستكمل بعد عودة الموظف</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<strong>To be Completed by HRG</strong>\n"
+"                                <strong>تملأ من قبل إدارة الموارد البشرية</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>Total :</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>الإجمالى :</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<strong>التاريخ:</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>التوقيع</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "<strong>السيد/</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<strong>العضو المنتدب / المدير التنفيذى / العام<br/>Head of the Dept.\n"
+"                                    </strong>\n"
+"                                    <br/>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>بدلات</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>بملاحظة :</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<strong>توقيع الموظف<br/>Emp. Sign\n"
+"                                    </strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>د.ك</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "<strong>راتب أساسى</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "<strong>رقم الموظف:</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<strong>لإستعمال شئون الموظفين</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<strong>لإستعمال قسم المحاسبة</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"<strong>مدير الدائرة / القسم<br/>Head of the Dept.\n"
+"                                    </strong>\n"
+"                                    <br/>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "<strong>ملاحظات</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "<strong>يرجى اتخاذ الإجراءات التالية</strong>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_acknowledgment_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__acknowledgment
+msgid "Acknowledgment"
+msgstr "الإقرار"
+
+#. module: nx_administration_reports
+#: model:ir.actions.act_window,name:nx_administration_reports.action_administration_reports_wizard
+#: model:ir.ui.menu,name:nx_administration_reports.menu_administration_reports
+msgid "Administration Reports"
+msgstr "تقارير الإدارة"
+
+#. module: nx_administration_reports
+#: model:ir.model,name:nx_administration_reports.model_administration_reports_wizard
+msgid "Administration Reports Wizard"
+msgstr "معالج التقارير الإدارية"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_appointment_letter_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__appointment
+msgid "Appointment Letter"
+msgstr "كتاب تعيين"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__barcode
+msgid "Barcode"
+msgstr "الباركود"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Basic Salary:"
+msgstr "الراتب الأساسي:"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_business_trip_application_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__business_trip
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Business Trip Application"
+msgstr "نموذج رحله عمل"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_business_trip_form_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__business_trip_form
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "Business Trip Form"
+msgstr "نموذج مهمه رسميه خارج البلاد"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.view_administration_reports_wizard_form
+msgid "Cancel"
+msgstr "يلغي"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Car Allowance:"
+msgstr "بدل السيارة:"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__create_uid
+msgid "Created by"
+msgstr "تم إنشاؤها بواسطة"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__create_date
+msgid "Created on"
+msgstr "تم الإنشاء بتاريخ"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Date"
+msgstr "تاريخ"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"Date\n"
+"                                    :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "Date :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Date التاريخ"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__department_id
+msgid "Department"
+msgstr "قسم"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Department \\ sec:"
+msgstr "القسم \\ القسم:"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Dept. :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "Director Operation"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid ""
+"Due to your doing the following acts\n"
+"                                    :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Emp. No :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__employee_id
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "Employee"
+msgstr "موظف"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Employee Name:"
+msgstr "اسم الموظف:"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_experience_certificate_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__experience_certificate
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "Experience Certificate"
+msgstr "شهادة خبرة"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_final_warning_termination_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__final_warning
+msgid "Final Warning with Termination"
+msgstr "انذار نهائي بالفصل مع الخصم"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "H.R Manager"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "House Allowance:"
+msgstr "بدل المنزل:"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__id
+msgid "ID"
+msgstr "بطاقة تعريف"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,help:nx_administration_reports.field_administration_reports_wizard__barcode
+msgid "ID used for employee identification."
+msgstr "معرف يستخدم لتحديد هوية الموظف."
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "Is still working for us, and his monthly salary is"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__job_id
+msgid "Job"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "KINDLY BE ADVISED THAT I COMMENCE MY WORK OFFICIALLY :"
+msgstr "يرجى العلم بأنني أبدأ عملي رسميًا:"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث بتاريخ"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Mobile Allowance:"
+msgstr "بدل المحمول:"
+
+#. module: nx_administration_reports
+#: model:ir.model.fields,field_description:nx_administration_reports.field_administration_reports_wizard__model_type
+msgid "Model Type"
+msgstr "نوع النموذج"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Name :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Order No :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_penalty_notice_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__penalty
+msgid "Penalty Notice"
+msgstr "نموذج توقيع جزاء"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.view_administration_reports_wizard_form
+msgid "Print"
+msgstr "مطبعة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"Purpose\n"
+"                                    of the trip سبب الرحلة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Remarks"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_salary_continuity_certificate_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__salary_continuity
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "Salary Continuity Certificate"
+msgstr "شهادة استمرارية تحويل راتب"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid ""
+"The administration decided follows\n"
+"                                    :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "The company transfer his salary to account no."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "This Certificate is Valid for<span style=\"padding: 0 50px;\"/>only."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid ""
+"This Certification is given to him upon his request without least\n"
+"                                        responsibility upon the company towards Third Parties ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"This to inform you that we decided to choose the mentioned employee to\n"
+"                                travel in business trip"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Time"
+msgstr "وقت"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Time الساعة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "Title :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "To : Finance Manger"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_to_whom_it_may_concern_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__to_whom_concern
+msgid "To Whom It May Concern"
+msgstr "الي من يهمه الامر"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "Today"
+msgstr "اليوم"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_vacation_request_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__vacation_request
+msgid "Vacation Request"
+msgstr "طلب اجازة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "WORK COMMENCEMENT ADVICE"
+msgstr "إشعار إلتحاق موظف جديد بالعمل"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_warning_letter_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__warning
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "Warning Letter"
+msgstr "كتاب انذار"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_warning_letter_deduction_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__warning_deduction
+msgid "Warning Letter with Deduction"
+msgstr "كتاب انذار مع الخصم"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_commencement_advice_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__commencement
+msgid "Work Commencement Advice"
+msgstr "إشعار إلتحاق موظف جديد بالعمل"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "as follows :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid ""
+"as long as the said employee continues to undertakes his job duties, and the\n"
+"                                        company shall assume no responsibility accordingly."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "at the \"<span style=\"padding: 0 70px;\"/>\""
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "job Title:"
+msgstr "مسمى وظيفي:"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"please arrange to pay above- named employee a per Diem allowance of\n"
+"                                    <span style=\"padding: 0 50px;\"/>\n"
+"                                    KD for\n"
+"                                    <span style=\"padding: 0 50px;\"/>\n"
+"                                    night / day."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "،،، تحية طيبة وبعد"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "،،، راجيين لكم التوفيق"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"آخر يوم في رحلة\n"
+"                                    العمل<br/>Last day of duty"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid "آملين عدم تكرار ذلك"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "آملين عدم تكرار ذلك ،،،"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid ""
+"أقر وأعترف بأن الشركة قبلت بمنحي الإقامة دون أي مقابل مالي أو\n"
+"                                وعد بذلك ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "أنا الموقع أدناه"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"أول يوم في رحلة\n"
+"                                    العمل<br/>First day of duty"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "إدارة شئون الموظفين"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "إسم الموظف :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "إشعار إلتحاق موظف جديد بالعمل"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "إقرار"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "إلى من يهمه الأمر"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid "إنذار نهائي بالفصل مع الخصم"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "الإدارة / القسم :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "البصمة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "التأشيرة<br/>Visa"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "التاريخ :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "الجزاء"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "الجنسية"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "الراتب الأساسي :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"السكن /\n"
+"                                    الإقامة<br/>Accommodation"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "السيد / المدير المالى"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "المهنة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "الموافقة النهائية"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "الوظيفة :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "الوقت :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "اليوم :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "بدل تليفون :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "بدل سكن :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "بدل سيارة :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"بلد\n"
+"                                    السفر<br/>Country of Travel"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "تحية طيبة وبعد"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "تفاصيل رحلة السفر"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "توقيع المقر بما فيه"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "توقيع الموظف"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"رحلة الذهاب\n"
+"                                    <br/>Travel Details"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"رحلة العودة\n"
+"                                    <br/>\n"
+"                                    Return Details"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid "رقم الجواز"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "شركة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "شهادة استمرارية تحويل راتب"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.experience_certificate_report
+msgid "شهادة خبرة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"عدد\n"
+"                                    أيام / ليلى السفر<br/>No. of Days / nights"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "عدد المرات"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"على موظف مخالف للقوانين ولوائح\n"
+"                                وقرارات المجموعة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "كتاب إنذار"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid ""
+"كتاب إنذار مع\n"
+"                                الخصم"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.appointment_letter_report
+msgid "كتاب تعيين"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid ""
+"لدى \"<span style=\"padding: 0 80px;\"/>\" طالما استمر المذكور على رأس عمله ،\n"
+"                                        ودون تحمل الشركة أى مسئولية بموجب ذلك."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid "لمدة:"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "ما زال مستمراً بعمله لديها ، وبتفاصيل راتبه الشهرى على النحو التالى :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"مدير الدائرة المباشرة\n"
+"                                        <span>Head of the Department</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "مدير الشئون الإدارية"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "مدير العمليات"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "مدير شئون الموظفين"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"مسئول شؤون الموظفين\n"
+"                                        <span>Personnal Office</span>"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "ملاحظات"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "ملاحظات قسم الحسابية :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "ملاحظات قسم شئون الموظفين :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "ملاحظات مسئول القسم :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid "موقف من الإجازة السنويه :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"نحيطكم علماً بأنة قد تقرر\n"
+"                                تكليف الموظف المذكور بالقيام برحلة عمل"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid ""
+"نسخة إلى :\n"
+"                            <br/>\n"
+"                            ملف العامل بالشئون الإدارية\n"
+"                            <br/>\n"
+"                            الشئون المالية\n"
+"                            <br/>\n"
+"                            الملف"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid ""
+"نسخة إلى :\n"
+"                            <br/>\n"
+"                            ملف العامل بالشئون الإدارية\n"
+"                            <br/>\n"
+"                            مدير المشروع"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "نظراً لثبوت ارتكابك الأعمال التالية :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid "نموذج توقيع جزاء"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid "نموذج رحلة عمل"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_form_report
+msgid "نموذج مهمة رسمية خارج البلاد"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "هذه الشهادة صحيحة لمدة  <span style=\"padding: 0 50px;\"/>فقط من تاريخه ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.vacation_request_report
+msgid ""
+"وأتعهد بالتزامي التام بمدة الإجازة التى توافق على منحها لى إدارة الشركة وعدم التأخير ،\n"
+"                                وإدارة الشركة كل\n"
+"                                الحق بتطبيق الإجراءات التى تراها مناسبة طبقاً لقانون العمل الكويتى فى عدم "
+"التزامى بموعد\n"
+"                                الإجازة المصرح لى ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid ""
+"وأتعهد بعدم العمل لدى الغير لأي سبب كان بدون موافقة الشركة\n"
+"                                ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid ""
+"وأعترف أنه ليس لي أي شكوى ضد الشركة أو من يمثلها في أي من\n"
+"                                إدارات العمل بوزارة الشئون أو أي وزارة أخرى ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.final_warning_termination_report
+msgid "وبما أننا لفتنا نظرك إلى ذلك من قبل، فقد تقرر مجازاتك بعقوبة إنذار نهائي بالفصل مع الخصم."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_with_deduction_report
+msgid "وبما أننا لفتنا نظرك إلى ذلك من قبل، فقد تقرر مجازاتك بعقوبة الإنذار مع الخصم ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.to_whom_it_may_concern_report
+msgid "وزود بهذه الشهادة بناء على طلبه دون أدنى مسئولية قانونية على الشركة ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid ""
+"وفي حالة مخالفتي لهذا التعهد يحق للشركة إلغاء إقامتي فوراً\n"
+"                                وترحيلي على نفقتي الخاصة دون أي إنذار أو اللجوء للقضاء ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.warning_letter_report
+msgid "وقد قررت الإدارة :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid ""
+"وقد منحت هذه الشهادة له بناء على طلبه دون إلتزامى مسئولية تتحملها الشركة تجاة\n"
+"                                        الغير ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.acknowledgment_report
+msgid ""
+"ومستعد للعمل بنفس الشركة لحين إنتهاء مدة الإقامة الممنوحة\n"
+"                                لي\n"
+"                                وبنفس شروط عقد العمل ."
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.salary_continuity_certificate_report
+msgid "ويحول راتبه إلى حساب رقم :"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.work_commencement_advice_report
+msgid "يرجى التفضل بالإحاطة علما بأنني قد إلتحقت بالعمل رسميا:"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.penalty_notice_report
+msgid ""
+"يرجى تنفيذ العقوبة التالية حسب اللوائح المعتمدة واللوائح\n"
+"                                المعمول بها في المجموعة"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.business_trip_application_report
+msgid ""
+"☐ No objectectio\n"
+"                                        <br/>\n"
+"                                        ☐ Rejection"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Clearance Form"
+msgstr "نموذج براءة ذمة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Emp.Name"
+msgstr "الاسم"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Emp.Number"
+msgstr "الرقم الوظيفي"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Job Title"
+msgstr "الوظيفة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Department/Section"
+msgstr "الإدارة / القسم"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Last Working Day"
+msgstr "آخر يوم عمل"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Signature"
+msgstr "التوقيع"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Returned"
+msgstr "أعيدت"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Not Returned"
+msgstr "لم تعد"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Books and Manuals"
+msgstr "كتالوجات وكتب وخلافه"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Tools and Equipment"
+msgstr "أدوات وأجهزة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Computer diskettes, Co. documentation"
+msgstr "أقراص كمبيوتر ووثائق خاصة بالشركة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Keys for Offices, doors, cabinets,.....etc."
+msgstr "مفاتيح مكاتب وأبواب وخزائن"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Uniforms"
+msgstr "ملابس"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Others"
+msgstr "أخرى"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "To be Completed by Finance Dept."
+msgstr "يملأ بمعرفة الإدارة المالية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Loans, Petty cash, Advance payments"
+msgstr "قروض أوسلف وعهد مالية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Unsettled Installments"
+msgstr "أقساط غير مسددة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Bill and telephone Calls"
+msgstr "فواتير ومكالمات هاتفية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Any type of Guarantee"
+msgstr "كفالات بنكية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "To be Completed by Admin. Dept."
+msgstr "يملأ بمعرفة إدارة الشؤون الإدارية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Company vehicle"
+msgstr "سيارات الشركة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Furniture & Office Equipment"
+msgstr "أثاث وأجهزة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "To be Completed by HRD"
+msgstr "يملأ بمعرفة إدارة الموارد البشرية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Residence"
+msgstr "الإقامة"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Final Approval"
+msgstr "الاعتماد والموافقة النهائية"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "Signature and Date"
+msgstr "التوقيع والتاريخ"
+
+#. module: nx_administration_reports
+#: model_terms:ir.ui.view,arch_db:nx_administration_reports.clearance_form_report
+msgid "To be Completed by the Department the Employee Works For"
+msgstr "يملأ بمعرفة الإدارة التي يعمل بها الموظف"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_clearance_form_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__clearance_form
+msgid "Clearance Form"
+msgstr "نموذج براءة ذمة"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_clearance_form_report
+msgid "'Clearance Form - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_return_vacation_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__return_vacation
+msgid "Return from Vacation Declaration"
+msgstr "إقرار العودة من الإجازة"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_return_vacation_report
+msgid "'Return from Vacation - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_annual_leave_summary_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__annual_leave_summary
+msgid "Annual Leave Summary"
+msgstr "ملخص الإجازة السنوية"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_annual_leave_summary_report
+msgid "'Annual Leave Summary - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_sick_leave_summary_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__sick_leave_summary
+msgid "Sick Leave Summary"
+msgstr "ملخص إجازة المرض"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_sick_leave_summary_report
+msgid "'Sick Leave Summary - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_loan_application_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__loan_application
+msgid "Loan Application"
+msgstr "طلب قرض"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_loan_application_report
+msgid "'Loan Application - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_asset_receipt_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__asset_receipt
+msgid "Asset Receipt Form"
+msgstr "نموذج استلام أصل"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_asset_receipt_report
+msgid "'Asset Receipt - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_vehicle_receipt_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__vehicle_receipt
+msgid "Vehicle Receipt Declaration"
+msgstr "إقرار استلام مركبة"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_vehicle_receipt_report
+msgid "'Vehicle Receipt - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_resignation_acceptance_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__resignation_acceptance
+msgid "Resignation Acceptance"
+msgstr "قبول الاستقالة"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_resignation_acceptance_report
+msgid "'Resignation Acceptance - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_end_of_service_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__end_of_service
+msgid "End of Service"
+msgstr "نهاية الخدمة"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_end_of_service_report
+msgid "'End of Service - %s' % (object.employee_id.name)"
+msgstr ""
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,name:nx_administration_reports.action_notice_period_exemption_report
+#: model:ir.model.fields.selection,name:nx_administration_reports.selection__administration_reports_wizard__model_type__notice_period_exemption
+msgid "Notice Period Exemption"
+msgstr "إعفاء من فترة الإشعار"
+
+#. module: nx_administration_reports
+#: model:ir.actions.report,print_report_name:nx_administration_reports.action_notice_period_exemption_report
+msgid "'Notice Period Exemption - %s' % (object.employee_id.name)"
+msgstr ""

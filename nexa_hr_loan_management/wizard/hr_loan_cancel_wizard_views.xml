@@ -1,0 +1,20 @@
+<odoo>
+    <record id="view_hr_loan_cancel_wizard_form" model="ir.ui.view">
+        <field name="name">hr.loan.cancel.wizard.form</field>
+        <field name="model">hr.loan.cancel.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="loan_id" invisible="1"/>
+                    <field name="cancel_reason" placeholder="Enter the reason for cancellation..."
+                           required="1"/>
+                </group>
+                <footer>
+                    <button string="Cancel Loan" type="object" name="action_confirm_cancel"
+                            class="btn-primary"/>
+                    <button string="Discard" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

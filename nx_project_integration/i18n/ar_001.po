@@ -1,0 +1,51 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* nx_project_integration
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-14 10:00:00\n"
+"PO-Revision-Date: 2025-12-14 10:00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar_001\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#. module: nx_project_integration
+#: model:ir.model.fields,field_description:nx_project_integration.field_account_move__project_id
+#: model:ir.model.fields,field_description:nx_project_integration.field_account_payment__project_id
+#: model:ir.model.fields,field_description:nx_project_integration.field_purchase_requisition__project_id
+#: model:ir.model.fields,field_description:nx_project_integration.field_stock_picking__project_id
+msgid "Project"
+msgstr "المشروع"
+
+#. module: nx_project_integration
+#: model:ir.model.fields,field_description:nx_project_integration.field_stock_picking__project_id
+msgid "Project Delivery"
+msgstr "تسليم المشروع"
+
+#. module: nx_project_integration
+#: model:ir.model.fields,help:nx_project_integration.field_account_move__project_id
+msgid "Project associated with this invoice"
+msgstr "المشروع المرتبط بهذه الفاتورة"
+
+#. module: nx_project_integration
+#: model:ir.model.fields,help:nx_project_integration.field_account_payment__project_id
+msgid "Project associated with this payment (Vendor Bill)"
+msgstr "المشروع المرتبط بهذا الدفع (فاتورة المورد)"
+
+#. module: nx_project_integration
+#: model:ir.model.fields,help:nx_project_integration.field_purchase_requisition__project_id
+msgid "Project associated with this purchase agreement"
+msgstr "المشروع المرتبط بهذا اتفاق الشراء"
+
+#. module: nx_project_integration
+#: model:ir.model.fields,help:nx_project_integration.field_stock_picking__project_id
+msgid "Project associated with this delivery"
+msgstr "المشروع المرتبط بهذا التسليم"
+

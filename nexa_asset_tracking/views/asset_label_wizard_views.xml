@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <!-- Asset Label Wizard Action -->
+        <record id="action_asset_label_wizard" model="ir.actions.act_window">
+            <field name="name">Print Asset Labels</field>
+            <field name="res_model">nexa.asset.label.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+            <field name="context">{}</field>
+        </record>
+        
+        <!-- Asset Label Wizard Form View -->
+        <record id="view_asset_label_wizard_form" model="ir.ui.view">
+            <field name="name">nexa.asset.label.wizard.form</field>
+            <field name="model">nexa.asset.label.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Choose Labels Layout">
+                    <sheet>
+                        <group>
+                            <field name="quantity" string="Quantity"/>
+                        </group>
+                        <group>
+                            <group string="Format">
+                                <field name="format" widget="radio" options="{'horizontal': true}"/>
+                            </group>
+                            <group string="Extra Content">
+                                <field name="extra_content" placeholder="Comments under the barcode"/>
+                            </group>
+                        </group>
+                        <group>
+                            <field name="asset_ids" invisible="1"/>
+                        </group>
+                    </sheet>
+                    <footer>
+                        <button name="action_print_labels" string="Confirm" type="object" class="btn-primary"/>
+                        <button string="Discard" class="btn-secondary" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+    </data>
+</odoo> 

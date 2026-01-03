@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- HR Clearance Request Action Report (EN) -->
+    <record id="action_clearance_request_en_report" model="ir.actions.report">
+        <field name="name">Clearance Request Report (EN)</field>
+        <field name="model">hr.clearance.request</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_hr_employee_clearance.clearance_request_en_template</field>
+        <field name="report_file">nx_hr_employee_clearance.clearance_request_en_template</field>
+        <field name="print_report_name">'Clearance Request - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_hr_clearance_request"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <!-- HR Clearance Request Action Report (AR) -->
+    <record id="action_clearance_request_ar_report" model="ir.actions.report">
+        <field name="name">Clearance Request Report (AR)</field>
+        <field name="model">hr.clearance.request</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">nx_hr_employee_clearance.clearance_request_ar_template</field>
+        <field name="report_file">nx_hr_employee_clearance.clearance_request_ar_template</field>
+        <field name="print_report_name">'طلب تصفية الموظف - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_hr_clearance_request"/>
+        <field name="binding_type">report</field>
+    </record>
+
+</odoo>

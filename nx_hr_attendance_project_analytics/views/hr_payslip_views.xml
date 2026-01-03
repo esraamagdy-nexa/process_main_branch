@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_hr_payslip_form_inherit" model="ir.ui.view">
+            <field name="name">view.hr.payslip.form.inherit</field>
+            <field name="model">hr.payslip</field>
+            <field name="inherit_id" ref="hr_payroll.view_hr_payslip_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//list/field[@name='name']" position="after">
+                    <field name="project_id"/>
+                    <field name="analytic_distribution" widget="analytic_distribution"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_hr_payslip_filter_inherit" model="ir.ui.view">
+            <field name="name">view.hr.payslip.filter.inherit</field>
+            <field name="model">hr.payslip</field>
+            <field name="inherit_id" ref="hr_payroll.view_hr_payslip_filter"/>
+            <field name="arch" type="xml">
+                <filter name="done" position="after">
+                    <filter string="Paid" name="paid" domain="[('state', '=', 'paid')]"/>
+                </filter>
+                <filter name="group_by_company_id" position="after">
+                    <filter string="Project" name="group_by_project"
+                            context="{'group_by': 'project_ids'}"/>
+                </filter>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- List View -->
+    <record id="view_tender_list" model="ir.ui.view">
+        <field name="name">tender.list</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <list string="Tenders" multi_edit="1" sample="1">
+                <field name="estimate_name" string="Name"/>
+                <field name="project"/>
+                <field name="client" widget="many2one_avatar_user"/>
+                <field name="project_location"/>
+                <field name="issue_number"/>
+                <field name="issue_date" widget="date"/>
+                <field name="validity_date" widget="date"/>
+                <field name="state" decoration-info="state == 'draft'" decoration-warning="state == 'estimation'" decoration-success="state == 'confirmed'"/>
+                <field name="total_amount" sum="Total" widget="monetary"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Kanban View -->
+    <record id="view_tender_kanban" model="ir.ui.view">
+        <field name="name">tender.kanban</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <kanban string="Tenders" quick_create="false" class="o_kanban_small_column" sample="1">
+                <field name="state"/>
+                <field name="client"/>
+                <field name="total_amount"/>
+                <progressbar field="state" colors='{"draft": "secondary", "estimation": "warning", "review": "info", "confirmed": "success"}'/>
+                <templates>
+                    <t t-name="card">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <div class="oe_kanban_content">
+                                <div class="o_kanban_record_top">
+                                    <div class="o_kanban_record_headings">
+                                        <strong class="o_kanban_record_title">
+                                            <field name="estimate_name"/>
+                                        </strong>
+                                        <div class="o_kanban_record_subtitle">
+                                            <field name="project"/>
+                                        </div>
+                                    </div>
+                                    <div class="o_kanban_record_top_right">
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_body">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <i class="fa fa-building" title="Client"/> <field name="client"/>
+                                        </div>
+                                        <div class="col-6">
+                                            <i class="fa fa-map-marker" title="Location"/> <field name="project_location"/>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-2">
+                                        <div class="col-6">
+                                            <i class="fa fa-calendar" title="Issue Date"/> <field name="issue_date" widget="date"/>
+                                        </div>
+                                        <div class="col-6">
+                                            <i class="fa fa-money" title="Total Amount"/> <field name="total_amount" widget="monetary"/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_bottom">
+                                    <div class="oe_kanban_bottom_left">
+                                        <field name="state"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <!-- Calendar View -->
+    <record id="view_tender_calendar" model="ir.ui.view">
+        <field name="name">tender.calendar</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <calendar string="Tenders" date_start="issue_date" date_stop="validity_date" mode="month" color="state" quick_create="0">
+                <field name="estimate_name"/>
+                <field name="project"/>
+                <field name="client"/>
+                <field name="state"/>
+            </calendar>
+        </field>
+    </record>
+
+    <!-- Graph View -->
+    <record id="view_tender_graph" model="ir.ui.view">
+        <field name="name">tender.graph</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <graph string="Tender Analysis" type="bar" stacked="0" sample="1">
+                <field name="state" type="row"/>
+                <field name="total_amount" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- Pivot View -->
+    <record id="view_tender_pivot" model="ir.ui.view">
+        <field name="name">tender.pivot</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <pivot string="Tender Analysis" sample="1">
+                <field name="state" type="row"/>
+                <field name="client" type="row"/>
+                <field name="total_amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Own Tenders Action -->
+    <record id="action_own_tenders" model="ir.actions.act_window">
+        <field name="name">Own Tenders</field>
+        <field name="res_model">tender</field>
+        <field name="view_mode">kanban,list,calendar,graph,pivot,form</field>
+        <field name="view_id" ref="view_tender_kanban"/>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first own tender!
+            </p>
+            <p>
+                Own tenders are projects that your company is directly bidding on.
+                Track the entire tender lifecycle from draft to confirmation.
+            </p>
+        </field>
+    </record>
+
+    <!-- All Tenders Action -->
+    <record id="action_all_tenders" model="ir.actions.act_window">
+        <field name="name">All Tenders</field>
+        <field name="res_model">tender</field>
+        <field name="view_mode">kanban,list,calendar,graph,pivot,form</field>
+        <field name="view_id" ref="view_tender_kanban"/>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No tenders found!
+            </p>
+            <p>
+                This view shows all your tenders across different types and statuses.
+                Use the different views to analyze and manage your tender portfolio.
+            </p>
+        </field>
+    </record>
+
+    <!-- Unified Tender Form View -->
+    <record id="view_tender_form" model="ir.ui.view">
+        <field name="name">tender.form</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <form string="Tender" class="o_tender_form">
+                <header>
+                    <button name="action_estimation" string="Send to Estimation" type="object" class="btn-primary" invisible="state != 'draft'" data-hotkey="s"/>
+                    <button name="action_review" string="Send to Review" type="object" class="btn-info" invisible="state != 'estimation'" data-hotkey="r"/>
+                    <button name="action_confirm" string="Send to Confirmed" type="object" class="btn-success" invisible="state != 'review'" data-hotkey="c"/>
+                    <button name="action_set_to_draft_wizard" string="Set to Draft" type="object" invisible="state not in ('estimation', 'review', 'confirmed')" data-hotkey="d"/>
+                    <button name="action_create_project_quotation" string="Create Project &amp; Quotation" type="object" class="btn-primary" invisible="state != 'confirmed' or project_id or sale_order_id"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,estimation,review,confirmed"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_all_division_lines" type="object" class="oe_stat_button" icon="fa-list-alt" context="{'default_tender_id': id}" invisible="division_lines_count == 0">
+                            <field name="division_lines_count" widget="statinfo" string="Division Lines"/>
+                        </button>
+                        <button name="action_open_estimation_lines_wizard" type="object" class="oe_stat_button" icon="fa-list" context="{'default_tender_id': id}" invisible="estimation_lines_count == 0">
+                            <field name="estimation_lines_count" widget="statinfo" string="Estimation Lines"/>
+                        </button>
+                        <button name="action_view_project" type="object" class="oe_stat_button" icon="fa-tasks" invisible="not project_id">
+                            <field name="project_id" widget="statinfo" string="Project"/>
+                        </button>
+                        <button name="action_view_quotation" type="object" class="oe_stat_button" icon="fa-file-text-o" invisible="not sale_order_id">
+                            <field name="sale_order_id" widget="statinfo" string="Quotation"/>
+                        </button>
+                    </div>
+                    
+                    <!-- Title and basic info -->
+                    <div class="row position-relative w-100 m-0 mb-2">
+                        <div class="oe_title mw-75 ps-0 pe-2">
+                            <h1 class="d-flex flex-row align-items-center gap-2" style="margin: 0;">
+                                <field name="sequence_number" readonly="1" style="font-size: min(4vw, 2.6rem); flex-shrink: 0;"/>
+                            </h1>
+                            <h2 class="mt-2 d-flex flex-row align-items-center gap-2">
+                                <span class="text-muted me-2">Tender Name:</span>
+                                <field name="estimate_name" placeholder="Tender Name" required="1" class="fw-bold" readonly="state == 'confirmed'"/>
+                                <span class="text-muted me-2">Project:</span>
+                                <field name="project" placeholder="Project Name" class="fw-bold" readonly="state == 'confirmed'"/>
+                            </h2>
+                        </div>
+                        <div class="d-flex justify-content-end mw-25 m-0">
+                            <div class="text-end">
+                                <div class="text-muted small">Total Amount</div>
+                                <div class="h4 mb-0">
+                                    <field name="total_amount" widget="monetary" readonly="1"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Main information groups -->
+                    <group>
+                        <group string="Basic Information">
+                            <field name="client" widget="many2one_avatar_user" readonly="state == 'confirmed'"/>
+                            <field name="validity_date" widget="date" readonly="state == 'confirmed'"/>
+                        </group>
+                        <group string="Issue Information">
+                            <field name="issue_number" readonly="state == 'confirmed'"/>
+                            <field name="issue_date" widget="date" readonly="state == 'confirmed'"/>
+                            <field name="project_location" readonly="state == 'confirmed'"/>
+                        </group>
+                    </group>
+                    
+                    <!-- Description and financial info -->
+                    <group>
+                        <group string="Description">
+                            <field name="description" nolabel="1" placeholder="Enter tender description..." readonly="state == 'confirmed'"/>
+                        </group>
+                        <group string="Financial Information">
+                            <field name="currency_id" options="{'no_create': True, 'no_open': True}" readonly="state == 'confirmed'"/>
+                        </group>
+                    </group>
+                    
+                    <!-- Related Project and Quotation (selectable during review, read-only after confirmation) -->
+                    <group invisible="state in ('draft', 'estimation')">
+                        <group string="Related Project" col="6">
+                            <field name="project_id" readonly= "state == 'confirmed'" options="{'no_open': True}"/>
+                        </group>
+                        <group string="Related Quotation" col="6">
+                            <field name="sale_order_id" readonly="state == 'confirmed'" options="{'no_open': True}"/>
+                        </group>
+                    </group>
+                    
+                    <!-- Notebook for additional information -->
+                    <notebook>
+                        <page string="Divisions" name="divisions">
+                            <div class="alert alert-info" role="alert">
+                                <i class="fa fa-info-circle" title="Information"/> Select the divisions that apply to this tender. 
+                                This will help organize and categorize your tender components.
+                            </div>
+                            <group>
+                                <field name="select_all_divisions" string="Select All Divisions" widget="checkbox" readonly="state == 'confirmed'"/>
+                            </group>
+                            <group>
+                                <!-- Dynamic division checkboxes will be added here -->
+                            </group>
+                        </page>
+                        <!-- Dynamic division pages will be added here by the publish functionality -->
+                    </notebook>
+                </sheet>
+                <chatter>
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </chatter>
+            </form>
+        </field>
+    </record>
+
+    <!-- Root Menu -->
+    <menuitem id="menu_tenders_root" name="Tenders" sequence="10" web_icon="nexa_tenders,static/description/icon.png"/>
+
+    <!-- Search View -->
+    <record id="view_tender_search" model="ir.ui.view">
+        <field name="name">tender.search</field>
+        <field name="model">tender</field>
+        <field name="arch" type="xml">
+            <search string="Search Tenders">
+                <field name="estimate_name" string="Name" filter_domain="[('estimate_name', 'ilike', self)]"/>
+                <field name="project" filter_domain="[('project', 'ilike', self)]"/>
+                <field name="client" filter_domain="[('client', 'ilike', self)]"/>
+                <field name="project_location" filter_domain="[('project_location', 'ilike', self)]"/>
+                <field name="issue_number" filter_domain="[('issue_number', 'ilike', self)]"/>
+                <separator/>
+                <filter string="Draft" name="draft" domain="[('state', '=', 'draft')]"/>
+                <filter string="Estimation" name="estimation" domain="[('state', '=', 'estimation')]"/>
+                <filter string="Under Review" name="review" domain="[('state', '=', 'review')]"/>
+                <filter string="Confirmed" name="confirmed" domain="[('state', '=', 'confirmed')]"/>
+                <separator/>
+                <filter string="This Month" name="this_month" domain="[('issue_date', '&gt;=', (context_today() - relativedelta(months=1)).strftime('%Y-%m-01')), ('issue_date', '&lt;', (context_today() + relativedelta(months=1)).strftime('%Y-%m-01'))]"/>
+                <filter string="This Quarter" name="this_quarter" domain="[('issue_date', '&gt;=', (context_today() - relativedelta(months=3)).strftime('%Y-%m-01')), ('issue_date', '&lt;', (context_today() + relativedelta(months=1)).strftime('%Y-%m-01'))]"/>
+                <filter string="This Year" name="this_year" domain="[('issue_date', '&gt;=', context_today().strftime('%Y-01-01')), ('issue_date', '&lt;', (context_today() + relativedelta(years=1)).strftime('%Y-01-01'))]"/>
+                <separator/>
+                <filter string="High Value" name="high_value" domain="[('total_amount', '&gt;', 100000)]"/>
+                <separator/>
+                <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Status" name="state" context="{'group_by': 'state'}"/>
+                    <filter string="Client" name="client" context="{'group_by': 'client'}"/>
+                    <filter string="Project Location" name="project_location" context="{'group_by': 'project_location'}"/>
+                    <filter string="Issue Date" name="issue_date" context="{'group_by': 'issue_date'}"/>
+                    <filter string="Validity Date" name="validity_date" context="{'group_by': 'validity_date'}"/>
+                </group>
+                <searchpanel>
+                    <field name="state" icon="fa-circle" enable_counters="1"/>
+                    <field name="client" icon="fa-building" enable_counters="1"/>
+                </searchpanel>
+            </search>
+        </field>
+    </record>
+</odoo> 

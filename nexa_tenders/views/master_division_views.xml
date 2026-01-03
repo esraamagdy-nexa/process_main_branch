@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_master_division_list" model="ir.ui.view">
+        <field name="name">master.division.list</field>
+        <field name="model">master.division</field>
+        <field name="arch" type="xml">
+            <list create="false">
+                <field name="display_code"/>
+                <field name="name_ar"/>
+                <field name="name_en"/>
+                <field name="is_published"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_master_division_form" model="ir.ui.view">
+        <field name="name">master.division.form</field>
+        <field name="model">master.division</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_publish" string="Publish" type="object" class="btn-primary" invisible="is_published"/>
+                    <button name="action_unpublish" string="Unpublish" type="object" class="btn-warning" invisible="not is_published"/>
+                    <field name="is_published" widget="boolean_toggle"/>
+                </header>
+                <sheet>
+                    <group col="2">
+                        <group>
+                            <field name="display_code"/>
+                            <!-- <field name="code" readonly="1"/> -->
+                            <field name="name_ar"/>
+                            <field name="name_en"/>
+                        </group>
+                        <group>
+                            <field name="description_ar"/>
+                            <field name="description_en"/>
+                        </group>
+                    </group>
+                    <!-- <group>
+                        <group string="Dynamic Publishing">
+                            <field name="dynamic_field_name" readonly="1"/>
+                            <field name="dynamic_model_name" readonly="1"/>
+                            <field name="is_published" readonly="1"/>
+                        </group>
+                        <group string="Dynamic Views" invisible="not is_published">
+                            <field name="dynamic_views_summary" readonly="1"/>
+                            <field name="dynamic_view_ids" readonly="1">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="model"/>
+                                    <field name="priority"/>
+                                    <field name="master_division_id"/>
+                                </list>
+                            </field>
+                        </group>
+                    </group> -->
+                    <notebook>
+                        <page string="Subdivisions">
+                            <field name="subdivision_ids">
+                                <list>
+                                    <field name="code"/>
+                                    <field name="name_ar"/>
+                                    <field name="name_en"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter>
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </chatter>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- HR Clearance Request Tree View -->
+    <record id="view_hr_clearance_request_tree" model="ir.ui.view">
+        <field name="name">hr.clearance.request.tree</field>
+        <field name="model">hr.clearance.request</field>
+        <field name="arch" type="xml">
+            <list string="Clearance Requests">
+                <field name="name"/>
+                <field name="employee_id"/>
+                <field name="department_id"/>
+                <field name="request_date"/>
+                <field name="last_working_date"/>
+                <field name="clearance_reason_id"/>
+                <field name="progress" widget="progressbar"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"
+                       decoration-info="state in ('draft', 'in_progress')"
+                       decoration-warning="state == 'pending'"
+                       decoration-muted="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- HR Clearance Request Form View -->
+    <record id="view_hr_clearance_request_form" model="ir.ui.view">
+        <field name="name">hr.clearance.request.form</field>
+        <field name="model">hr.clearance.request</field>
+        <field name="arch" type="xml">
+            <form string="Clearance Request">
+                <header>
+                    <button name="action_start_clearance" type="object"
+                            class="btn-primary" string="Start Clearance"
+                            invisible="state != 'draft'"/>
+                    <button name="action_complete_clearance" type="object"
+                            class="btn-primary" string="Complete Clearance"
+                            invisible="state != 'in_progress'"/>
+                    <button name="action_cancel_clearance" type="object" class="btn-secondary"
+                            string="Cancel" invisible="state in ('done', 'cancelled')"/>
+                    <button name="action_rest_to_draft_clearance" type="object" class="btn-secondary"
+                            string="Rest To Draft" invisible="state in ('done', 'draft')"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,in_progress,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1"/>
+                        </h1>
+                    </div>
+
+                    <group>
+                        <group>
+                            <field name="employee_id" readonly="state == 'done'"/>
+                            <field name="department_id" readonly="1"/>
+                            <field name="job_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="plan_id" readonly="state == 'done'"/>
+                            <field name="request_date" readonly="state == 'done'"/>
+                            <field name="confirmed_date" invisible="state != 'done'"/>
+                        </group>
+                        <group>
+                            <field name="last_working_date" readonly="state == 'done'"/>
+                            <field name="clearance_reason_id" readonly="state == 'done'"/>
+                            <field name="clearance_reason" readonly="state == 'done'"/>
+                        </group>
+                    </group>
+
+                    <group>
+                        <group>
+                            <field name="requested_by" readonly="1"/>
+                            <field name="company_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="total_items" readonly="1"/>
+                            <field name="completed_items" readonly="1"/>
+                            <field name="progress" widget="progressbar" readonly="1"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Clearance Items" name="items">
+                            <field name="line_ids" readonly="state == 'done'">
+                                <list editable="bottom">
+                                    <!--                                    <field name="request_state" invisible="1"/>-->
+                                    <field name="name" readonly="request_state == 'in_progress'"/>
+                                    <field name="item_type" readonly="request_state == 'in_progress'"/>
+                                    <field name="department_id" readonly="request_state == 'in_progress'"/>
+                                    <field name="user_ids" widget="many2many_tags" readonly="request_state == 'in_progress'"/>
+                                    <field name="state" widget="badge" decoration-success="state == 'approved'"
+                                           decoration-info="state == 'in_review'"
+                                           decoration-warning="state == 'pending'"
+                                           decoration-danger="state == 'rejected'" readonly="1"/>
+                                    <button name="action_approve" type="object"
+                                            string="Approve" class="btn-success"
+                                            confirm="Are you sure you want to approve this clearance item?"
+                                            invisible="state == 'approved' or request_state == 'done'"/>
+                                            icon="fa-check"/>
+                                    <button name="action_reject" type="object"
+                                            string="Reject" class="btn-danger"
+                                            confirm="Are you sure you want to reject this clearance item?"
+                                            invisible="state != 'pending' or request_state == 'done'"
+                                            icon="fa-times"/>
+                                    <field name="rejection_reason" required="state == 'rejected'"/>
+                                    <field name="notes" optional="show"/>
+                                    <field name="approved_by" optional="hide"/>
+                                    <field name="approved_date" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Attachments" name="attachments">
+                            <group string="Clearance Attachments">
+                                <field name="attachment_ids" widget="many2many_binary"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- HR Clearance Request Search View -->
+    <record id="view_hr_clearance_request_search" model="ir.ui.view">
+        <field name="name">hr.clearance.request.search</field>
+        <field name="model">hr.clearance.request</field>
+        <field name="arch" type="xml">
+            <search string="Clearance Requests">
+                <field name="name"/>
+                <field name="employee_id" filter_domain="['|', '|', '|',('employee_id.work_email', 'ilike', self), ('employee_id.name', 'ilike', self), ('employee_id.barcode', 'ilike', self), ('employee_id.name_english', 'ilike', self)]"/>
+                <field name="department_id"/>
+                <field name="plan_id"/>
+                <filter string="Draft" name="draft" domain="[('state', '=', 'draft')]"/>
+                <filter string="In Progress" name="in_progress" domain="[('state', '=', 'in_progress')]"/>
+                <filter string="Pending" name="pending" domain="[('state', '=', 'pending')]"/>
+                <filter string="Completed" name="done" domain="[('state', '=', 'done')]"/>
+                <separator/>
+                <group expand="0" string="Group By">
+                    <filter string="Status" name="group_state" context="{'group_by': 'state'}"/>
+                    <filter string="Department" name="group_department" context="{'group_by': 'department_id'}"/>
+                    <filter string="Plan" name="group_plan" context="{'group_by': 'plan_id'}"/>
+                    <filter string="Request Date" name="group_request_date" context="{'group_by': 'request_date'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- HR Clearance Request Action -->
+    <record id="action_clearance_request" model="ir.actions.act_window">
+        <field name="name">Clearance Requests</field>
+        <field name="res_model">hr.clearance.request</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a clearance requests!
+            </p>
+        </field>
+    </record>
+
+    <!-- HR Clearance Request Menu -->
+    <menuitem id="menu_clearance_requests" name="Clearance Requests" parent="menu_hr_clearance"
+              action="action_clearance_request" sequence="10"/>
+
+</odoo>

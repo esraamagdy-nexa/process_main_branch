@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="clearance_request_ar_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="doc">
+                    <t t-set="has_approved_by" t-value="any(line.approved_by for line in doc.line_ids)"/>
+                    <t t-set="has_rejection_reason" t-value="any(line.rejection_reason for line in doc.line_ids)"/>
+                    <t t-set="has_notes" t-value="any(line.notes for line in doc.line_ids)"/>
+
+                    <div class="page" dir="rtl">
+                        <div class="row">
+                            <div class="col-12">
+                                <h2 class="text-center">طلب تصفية موظف</h2>
+                                <h4 class="text-center text-muted" t-esc="doc.name"/>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6">
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td>
+                                            <strong>مقدم الطلب:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.requested_by.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>اسم الموظف:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.employee_id.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>القسم:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.department_id.name"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>المسمى الوظيفي:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.job_id.name"/>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="col-6">
+                                <table class="table table-sm table-borderless">
+                                    <tr>
+                                        <td>
+                                            <strong>تاريخ الطلب:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.request_date"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>آخر يوم عمل:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.last_working_date"/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>الحالة:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-if="doc.state == 'draft'">مسودة</span>
+                                            <span t-elif="doc.state == 'in_progress'">قيد التنفيذ</span>
+                                            <span t-elif="doc.state == 'done'">مكتمل</span>
+                                            <span t-else="">ملغي</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>تم الإكمال في:</strong>
+                                        </td>
+                                        <td>
+                                            <span t-esc="doc.confirmed_date"/>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        <br/>
+                        <div t-if="doc.clearance_reason_id or doc.clearance_reason">
+                            <h5>سبب التصفية</h5>
+                            <div class="row">
+                                <div class="col-4" t-if="doc.clearance_reason_id">
+                                    <strong>السبب:</strong>
+                                    <span t-esc="doc.clearance_reason_id.name"/>
+                                </div>
+                                <div class="col-4" t-if="doc.clearance_reason">
+                                    <strong>وصف السبب:</strong>
+                                    <span t-esc="doc.clearance_reason"/>
+                                </div>
+                            </div>
+                        </div>
+                        <br/>
+                        <div class="row">
+                            <div class="col-12">
+                                <h5>عناصر التصفية</h5>
+                                <table class="table table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th class="text-center">العنصر</th>
+                                            <th class="text-center">النوع</th>
+                                            <th class="text-center">القسم</th>
+                                            <th class="text-center">المستخدم المسؤول</th>
+                                            <th class="text-center">الحالة</th>
+                                            <th t-if="has_approved_by" class="text-center">تم الموافقة بواسطة</th>
+                                            <th t-if="has_rejection_reason" class="text-center">سبب الرفض</th>
+                                            <th t-if="has_notes" class="text-center">الملاحظات</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-center">
+                                        <tr t-foreach="doc.line_ids" t-as="line">
+                                            <td>
+                                                <span t-esc="line.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-if="line.item_type == 'asset_return'">إرجاع الأصول</span>
+                                                <span t-elif="line.item_type == 'document'">المستندات</span>
+                                                <span t-else="">موافقة</span>
+                                            </td>
+                                            <td>
+                                                <span t-esc="line.department_id.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-esc="line.user_id.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-if="line.state == 'approved'">موافق عليه</span>
+                                                <span t-elif="line.state == 'rejected'">مرفوض</span>
+                                                <span t-else="">معلق</span>
+                                            </td>
+                                            <td t-if="has_approved_by">
+                                                <span t-esc="line.approved_by.name"/>
+                                            </td>
+                                            <td t-if="has_rejection_reason">
+                                                <span t-esc="line.rejection_reason"/>
+                                            </td>
+                                            <td t-if="has_notes">
+                                                <span t-esc="line.notes"/>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

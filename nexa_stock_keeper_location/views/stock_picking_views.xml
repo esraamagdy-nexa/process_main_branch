@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_picking_form_inherit_stock_keeper" model="ir.ui.view">
+        <field name="name">stock.picking.form.inherit.stock.keeper</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="dest_stock_keeper_ids" 
+                       widget="many2many_tags" readonly="1"
+                       string="Destination Stock Keepers"
+                       invisible="picking_type_code not in ('internal', 'incoming')"/>
+                <field name="source_stock_keeper_ids" 
+                       widget="many2many_tags" readonly="1"
+                       string="Source Stock Keepers"
+                       invisible="picking_type_code != 'outgoing'"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo> 

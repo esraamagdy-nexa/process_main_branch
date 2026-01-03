@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Confirmation Wizard Form View -->
+        <record id="view_nexa_confirmation_wizard_form" model="ir.ui.view">
+            <field name="name">nexa.confirmation.wizard.form</field>
+            <field name="model">nexa.confirmation.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Confirmation Required">
+                    <group>
+                        <field name="message" widget="text" readonly="1" nolabel="1"/>
+                    </group>
+                    <footer>
+                        <button name="action_ok" string="OK" type="object" class="btn-primary"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <!-- Confirmation Wizard Action -->
+        <record id="action_nexa_confirmation_wizard" model="ir.actions.act_window">
+            <field name="name">Confirmation Required</field>
+            <field name="res_model">nexa.confirmation.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+            <field name="view_id" ref="view_nexa_confirmation_wizard_form"/>
+        </record>
+    </data>
+</odoo>

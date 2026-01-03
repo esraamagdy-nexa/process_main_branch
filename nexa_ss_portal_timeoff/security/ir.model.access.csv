@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_leave_portal,access_hr_leave_portal,hr_holidays.model_hr_leave,base.group_portal,1,1,1,1
+access_leave_type_portal,access_hr_leave_type_portal,hr_holidays.model_hr_leave_type,base.group_portal,1,0,0,0
+access_employee_portal,access_hr_employee_portal,hr.model_hr_employee,base.group_portal,1,0,0,0

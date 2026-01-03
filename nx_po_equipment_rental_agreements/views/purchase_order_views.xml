@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="purchase_order_form_inherit_rental" model="ir.ui.view">
+        <field name="name">purchase.order.form.inherit.rental</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//field[@name='order_type']" position="after">
+                <field name="is_lease_agreement" widget="boolean_toggle" invisible="1"/>
+            </xpath>
+
+            <xpath expr="//sheet//group[1]" position="after">
+                <group string="Lease Agreement Configuration" invisible="is_lease_agreement == False">
+                    <group>
+                        <field name="billing_frequency" required="is_lease_agreement == True"/>
+                        <field name="billing_start_date" required="is_lease_agreement == True"/>
+                        <field name="rental_end_date" required="is_lease_agreement == True"/>
+                    </group>
+                    <group>
+                        <field name="next_bill_date" readonly="1"/>
+                        <field name="actual_billing_start_date" readonly="1"
+                               invisible="actual_billing_start_date == False or bills_created > 0"/>
+                        <field name="last_bill_date" readonly="1"/>
+                        <field name="rental_bill_status" readonly="1"/>
+                        <field name="bills_created" readonly="1"/>
+                    </group>
+                </group>
+            </xpath>
+
+            <xpath expr="//field[@name='order_line']//field[@name='product_qty']" position="after">
+                <field name="rental_days" column_invisible="parent.is_lease_agreement == False"
+                       string="Days" optional="show"/>
+                <field name="returned_qty" column_invisible="parent.is_lease_agreement == False" readonly="1"
+                       optional="hide"/>
+            </xpath>
+
+            <xpath expr="//header" position="inside">
+                <button name="action_create_next_rental_bill" string="Create Next Rental Bill" type="object"
+                        class="btn-primary"
+                        invisible="is_lease_agreement == False or rental_bill_status != 'pending' or state not in ['purchase', 'done']"/>
+            </xpath>
+
+            <xpath expr="//header/button[@name='action_create_invoice'][1]" position="attributes">
+                <attribute name="invisible">state not in ('purchase', 'done') or invoice_status in ('no', 'invoiced') or is_lease_agreement == True</attribute>
+            </xpath>
+            <xpath expr="//header/button[@name='action_create_invoice'][2]" position="attributes">
+                <attribute name="invisible">state not in ('purchase', 'done') or invoice_status not in ('no', 'invoiced') or not order_line or is_lease_agreement == True</attribute>
+            </xpath>
+
+            <xpath expr="//group[@class='oe_subtotal_footer']" position="inside">
+                <field name="average_monthly_amount" widget="monetary" readonly="1"
+                       invisible="is_lease_agreement == False"/>
+            </xpath>
+
+        </field>
+    </record>
+
+    <record id="purchase_order_tree_inherit_rental" model="ir.ui.view">
+        <field name="name">purchase.order.tree.inherit.rental</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_tree"/>
+        <field name="arch" type="xml">
+
+            <field name="amount_total" position="after">
+                <field name="is_lease_agreement" optional="hide" string="Lease"/>
+                <field name="billing_frequency" invisible="is_lease_agreement == False" optional="hide"/>
+                <field name="billing_start_date" invisible="is_lease_agreement == False" optional="hide"/>
+                <field name="rental_end_date" invisible="is_lease_agreement == False" optional="hide"/>
+            </field>
+
+        </field>
+    </record>
+
+    <record id="purchase_order_search_inherit_rental" model="ir.ui.view">
+        <field name="name">purchase.order.search.inherit.rental</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.view_purchase_order_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='order_date']" position="after">
+                <filter string="Billing Frequency" name="billing_frequency"
+                        context="{'group_by': 'billing_frequency'}"/>
+                <filter string="Rental Bill Status" name="rental_bill_status"
+                        context="{'group_by': 'rental_bill_status'}"/>
+                <filter string="Rental End Date" name="rental_end_date"
+                        context="{'group_by': 'rental_end_date'}"/>
+                <filter string="Billing Start Date" name="billing_start_date"
+                        context="{'group_by': 'billing_start_date'}"/>
+            </xpath>
+        </field>
+    </record>
+
+
+</odoo>

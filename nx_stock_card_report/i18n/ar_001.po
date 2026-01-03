@@ -1,0 +1,441 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nx_stock_card_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-30 18:25+0000\n"
+"PO-Revision-Date: 2025-10-30 18:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nx_stock_card_report
+#: model:ir.actions.report,print_report_name:nx_stock_card_report.action_stock_card_report_pdf
+msgid ""
+"'Stock Card Report - [%s]' % (\", "
+"\".join(object.location_ids.mapped('complete_name')))"
+msgstr "'تقرير بطاقة المخزون - [%s]' % (\", \".join(object.location_ids.mapped('complete_name')))"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_buttons
+msgid "<span class=\"fa fa-download\"/>Export"
+msgstr "<span class=\"fa fa-download\"/>تصدير"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_buttons
+msgid "<span class=\"fa fa-print\"/>Print"
+msgstr "<span class=\"fa fa-print\"/>طباعة"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.internal_layout
+msgid "<span class=\"page\"/>/<span class=\"topage\"/>"
+msgstr "<span class=\"page\"/>/<span class=\"topage\"/>"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Balance"
+msgstr "الرصيد"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.stock_card_report_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__create_uid
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__create_uid
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__create_date
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__create_date
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__date
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__date_from
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_report_filters
+msgid "Date From"
+msgstr "التاريخ من"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__date_to
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_report_filters
+msgid "Date To"
+msgstr "التاريخ إلى"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__display_name
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__display_name
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__date_to
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.stock_card_report_wizard_form
+msgid "Export PDF"
+msgstr "تصدير PDF"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.stock_card_report_wizard_form
+msgid "Export XLSX"
+msgstr "تصدير XLSX"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,help:nx_stock_card_report.field_stock_card_report_wizard__location_type
+msgid "Filter locations by type"
+msgstr "تصفية المواقع حسب النوع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__id
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__id
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "In"
+msgstr "وارد"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_report_base
+msgid "Initial"
+msgstr "أولي"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__is_initial
+msgid "Is Initial"
+msgstr "أولي"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__write_uid
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__write_uid
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__write_date
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__write_date
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__location_ids
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__location_id
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Location"
+msgstr "الموقع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__location_dest_id
+msgid "Location Dest"
+msgstr "الموقع الوجهة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__location_type
+msgid "Location Type"
+msgstr "نوع الموقع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__location_ids
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_report_filters
+msgid "Locations"
+msgstr "المواقع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__move_id
+msgid "Move"
+msgstr "الحركة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__move_cost
+msgid "Move Cost"
+msgstr "تكلفة الحركة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__move_value
+msgid "Move Value"
+msgstr "قيمة الحركة"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Out"
+msgstr "صادر"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__date_range_id
+msgid "Period"
+msgstr "الفترة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__picking_id
+msgid "Picking"
+msgstr "الشحنة"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__product_ids
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__product_in
+msgid "Product In"
+msgstr "المنتج الوارد"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__product_out
+msgid "Product Out"
+msgstr "المنتج الصادر"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__product_qty
+msgid "Product Qty"
+msgstr "كمية المنتج"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__product_uom
+msgid "Product Uom"
+msgstr "وحدة قياس المنتج"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__product_uom_qty
+msgid "Product Uom Qty"
+msgstr "الكمية بوحدة القياس"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__product_ids
+msgid "Products"
+msgstr "المنتجات"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Purchase Price"
+msgstr "سعر الشراء"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_view__reference
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__results
+msgid "Results"
+msgstr "النتائج"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Sales Price"
+msgstr "سعر البيع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__show_purchase_price
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__show_purchase_price
+msgid "Show Purchase Price"
+msgstr "عرض سعر الشراء"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_report_stock_card_report__show_sale_price
+msgid "Show Sale Price"
+msgstr "عرض سعر البيع"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__show_sale_price
+msgid "Show Sales Price"
+msgstr "عرض سعر المبيعات"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Source"
+msgstr "المصدر"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,field_description:nx_stock_card_report.field_stock_card_report_wizard__date_from
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: nx_stock_card_report
+#: model:ir.actions.act_window,name:nx_stock_card_report.stock_card_report_action
+#: model:ir.ui.menu,name:nx_stock_card_report.stock_card_report_menu
+msgid "Stock Card"
+msgstr "بطاقة المخزون"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_report_base
+msgid "Stock Card -"
+msgstr "بطاقة المخزون -"
+
+#. module: nx_stock_card_report
+#: model:ir.actions.report,name:nx_stock_card_report.action_stock_card_report_pdf
+msgid "Stock Card PDF"
+msgstr "بطاقة المخزون PDF"
+
+#. module: nx_stock_card_report
+#: model:ir.actions.client,name:nx_stock_card_report.action_report_stock_card_report_html
+#: model:ir.model,name:nx_stock_card_report.model_report_stock_card_report
+msgid "Stock Card Report"
+msgstr "تقرير بطاقة المخزون"
+
+#. module: nx_stock_card_report
+#: model:ir.model,name:nx_stock_card_report.model_stock_card_report_wizard
+msgid "Stock Card Report Wizard"
+msgstr "معالج تقرير بطاقة المخزون"
+
+#. module: nx_stock_card_report
+#: model:ir.model,name:nx_stock_card_report.model_report_nx_stock_card_report_report_stock_card_report_xlsx
+msgid "Stock Card Report XLSX"
+msgstr "تقرير بطاقة المخزون XLSX"
+
+#. module: nx_stock_card_report
+#: model:ir.model,name:nx_stock_card_report.model_stock_card_view
+msgid "Stock Card View"
+msgstr "عرض بطاقة المخزون"
+
+#. module: nx_stock_card_report
+#: model:ir.actions.report,name:nx_stock_card_report.action_stock_card_report_xlsx
+msgid "Stock Card XLSX"
+msgstr "بطاقة المخزون XLSX"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_report_base
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,help:nx_stock_card_report.field_stock_card_view__move_value
+msgid "Total value of the move from valuation layers"
+msgstr "القيمة الإجمالية للحركة من طبقات التقييم"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,help:nx_stock_card_report.field_stock_card_view__move_cost
+msgid "Unit cost of the move computed from valuation layers"
+msgstr "تكلفة الوحدة للحركة محسوبة من طبقات التقييم"
+
+#. module: nx_stock_card_report
+#: model:ir.model.fields,help:nx_stock_card_report.field_report_stock_card_report__results
+msgid "Use compute fields, so there is nothing store in database"
+msgstr "يتم استخدام الحقول المحسوبة، لذلك لا يتم تخزين شيء في قاعدة البيانات"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.report_stock_card_lines_header
+msgid "Value"
+msgstr "القيمة"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.stock_card_report_wizard_form
+msgid "View"
+msgstr "عرض"
+
+#. module: nx_stock_card_report
+#: model_terms:ir.ui.view,arch_db:nx_stock_card_report.stock_card_report_wizard_form
+msgid "or"
+msgstr "أو"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Stock Card"
+msgstr "بطاقة المخزون"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Initial"
+msgstr "أولي"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Date From"
+msgstr "التاريخ من"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Date To"
+msgstr "التاريخ إلى"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Location"
+msgstr "الموقع"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Source"
+msgstr "المصدر"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "In"
+msgstr "وارد"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Out"
+msgstr "صادر"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Balance"
+msgstr "الرصيد"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Value"
+msgstr "القيمة"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Purchase Price"
+msgstr "سعر الشراء"
+
+#. module: nx_stock_card_report
+#: code:addons/nx_stock_card_report/reports/stock_card_report_xlsx.py:0
+msgid "Sales Price"
+msgstr "سعر البيع"
